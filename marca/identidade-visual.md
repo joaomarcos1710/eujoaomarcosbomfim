@@ -13,7 +13,7 @@ Fonte: [briefing.md](briefing.md), seção 6.
 
 Preto, off-white e vermelho dominam. Cor nova só com justificativa.
 
-> ⚠️ **Decisão pendente:** o brand kit "Bomfim" no Canva usa `#000000`, `#FFFFFF`, `#F5F4F2`, `#E5341E` e tons de cinza, sem o azul. São quase as mesmas cores, mas não idênticas. Escolha uma das duas e atualize a outra para não ter duas marcas.
+> ✅ **Paleta oficial (decidido em 28/11/2026):** esta tabela é a marca. O brand kit "Bomfim" no Canva deve ser atualizado para estes HEX (inclusive o azul técnico). Se houver diferença entre o Canva e este arquivo, vale este arquivo.
 
 ## O que a pesquisa diz sobre essa paleta (nov/2026)
 - **Preto + vermelho é a combinação mais usada no fitness.** Barry's e Peloton usam essa dupla para passar intensidade e disciplina. Isso confirma a escolha, mas também é o risco: é fácil parecer mais um perfil de academia, e o briefing pede para evitar justamente isso.
