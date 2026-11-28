@@ -85,10 +85,11 @@ Formatos e valores sob consulta.
 ## 8. Contato
 - E-mail: joaomarcosbomfim@icloud.com
 - WhatsApp: está no kit original (não repetido aqui)
-- Instagram: @eujoaomarcosbomfim
+- Instagram, TikTok e Threads: @eujoaomarcosbomfim
 
 ## Pendências para o kit ficar pronto
-- [ ] Trocar os links `@bomfim1710` (Instagram, Threads, TikTok, Strava) pelos atuais
+- [x] Instagram e TikTok são `@eujoaomarcosbomfim` (conferido nas contas ligadas ao Metricool em 28/11/2026); o Threads usa o mesmo nome do Instagram
+- [ ] Conferir o @ do YouTube (no site, o link aponta para o canal pelo ID) e o endereço do Strava
 - [ ] Trocar o botão "Mídia Kit 2024" por 2026
 - [x] Separar seguidores por rede (Metricool, 28/11/2026); o +5,3% saiu por falta de fonte
 - [ ] Seguidores do Threads (conferir no app)

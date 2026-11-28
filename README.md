@@ -10,7 +10,8 @@ Portfólio da marca **João Marcos | Atleta amador de corrida**.
 | [`marca/posicionamento.md`](marca/posicionamento.md) | Resumo do posicionamento em 1 página |
 | [`marca/identidade-visual.md`](marca/identidade-visual.md) | Paleta, fontes, regras de carrossel e pesquisa de cores |
 | [`conteudo/lancamento.md`](conteudo/lancamento.md) | Os primeiros posts, a bio e o post fixado |
-| [`conteudo/temporada-1-recomeco.md`](conteudo/temporada-1-recomeco.md) | O ciclo de treino contado como série |
+| [`conteudo/serie-no-meu-ritmo.md`](conteudo/serie-no-meu-ritmo.md) | **Série atual de Reels:** para o corredor amador que corre devagar |
+| [`conteudo/temporada-1-recomeco.md`](conteudo/temporada-1-recomeco.md) | Plano anterior, substituído pela série acima |
 | [`conteudo/banco-de-ideias.md`](conteudo/banco-de-ideias.md) | 50 pautas prontas |
 | [`conteudo/ganchos.md`](conteudo/ganchos.md) | Modelos de abertura para Reels |
 | [`conteudo/guia-de-aprendizados.md`](conteudo/guia-de-aprendizados.md) | Dicas de outros criadores, filtradas para o perfil |

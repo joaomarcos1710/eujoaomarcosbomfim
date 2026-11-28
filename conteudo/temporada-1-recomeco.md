@@ -1,4 +1,6 @@
-# Temporada 1: O Recomeço
+# Temporada 1: O Recomeço (substituída)
+
+> **Substituída em 28/11/2026 pela série [No meu ritmo](serie-no-meu-ritmo.md).** Este arquivo fica só como registro da ideia anterior. Não usar como plano.
 
 Ideia tirada da referência "Se eu fosse corredor": o ciclo de treino vira uma história contínua, e o perfil começa pela **próxima prova**, não pelas medalhas.
 
