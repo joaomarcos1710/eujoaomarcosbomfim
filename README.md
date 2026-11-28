@@ -9,6 +9,7 @@ Portfólio da marca **João Marcos | Atleta amador de corrida**.
 | [`marca/briefing.md`](marca/briefing.md) | Briefing completo do projeto. É a referência principal. |
 | [`marca/posicionamento.md`](marca/posicionamento.md) | Resumo do posicionamento em 1 página |
 | [`marca/identidade-visual.md`](marca/identidade-visual.md) | Paleta, fontes, regras de carrossel e pesquisa de cores |
+| [`marca/carrossel/`](marca/carrossel/) | Sistema de carrossel: 3 modelos (Texto, Editorial, Apresentação), tokens e prévias |
 | [`conteudo/lancamento.md`](conteudo/lancamento.md) | Os primeiros posts, a bio e o post fixado |
 | [`conteudo/temporada-1-recomeco.md`](conteudo/temporada-1-recomeco.md) | O ciclo de treino contado como série |
 | [`conteudo/banco-de-ideias.md`](conteudo/banco-de-ideias.md) | 50 pautas prontas |

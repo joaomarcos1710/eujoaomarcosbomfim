@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Texto</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+  :root{--slide-bg:#FFFFFF;--creme:#F5F4F2;--ink:#0E0E0E;--muted:#6B6B68;--accent:#E5341E;--highlight:#FBE2DE;--frame:#E4E4E2;--cinza-claro:#A9A8A4;--sobre-foto:#FFFFFF;--overlay:rgba(14,14,14,0.62)}
+  body{margin:0;padding:16px;display:flex;gap:16px;overflow-x:auto;background:#e9e8e5;font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif}
+  .s{flex:none;width:360px;height:450px;box-sizing:border-box;padding:27px 29px 29px;display:flex;flex-direction:column;color:var(--ink,#0e0e0e);background:var(--slide-bg,#fff)}
+  .s.cr{background:var(--creme,#f5f4f2)}
+  .top,.bot{display:flex;justify-content:space-between;align-items:center;font-size:8px;font-weight:500;color:var(--muted,#6b6b68);letter-spacing:.02em}
+  .bot b{font-weight:700;color:var(--ink,#0e0e0e)}
+  .mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:13px}
+  .lab{align-self:flex-start;font-size:8px;font-weight:700;letter-spacing:.16em;border:1px solid var(--muted,#6b6b68);border-radius:2px;padding:3px 6px;color:var(--muted,#6b6b68)}
+  .h{margin:0;font-size:25px;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+  .c{margin:0;font-size:12.7px;line-height:1.35}
+  .sel{position:relative;display:inline-block;background:var(--highlight,#fbe2de);outline:.7px solid var(--accent,#e5341e);border-radius:1.3px;padding:0 4px;margin:2px 0}
+  .sel::before,.sel::after{content:"";position:absolute;width:4.7px;height:4.7px;background:var(--accent,#e5341e)}
+  .sel::before{left:-2.3px;top:-2.3px}.sel::after{right:-2.3px;bottom:-2.3px}
+  .save{width:10px;height:12px;background:var(--accent,#e5341e);clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+</style></head>
+<body>
+  <div class="s">
+    <div class="top"><span>@eujoaomarcosbomfim</span><span>DIÁRIO DE UM CORREDOR</span></div>
+    <div class="mid"><span class="lab">MEIA MARATONA</span><p class="h">O que eu mudei nos <span class="sel">longões</span> antes da Meia do Rio</p></div>
+    <div class="bot"><span>CORRIDA • DISCIPLINA • FÉ</span><span><b>ARRASTA</b> 1/5</span></div>
+  </div>
+  <div class="s">
+    <div class="top"><span>@eujoaomarcosbomfim</span><span>DIÁRIO DE UM CORREDOR</span></div>
+    <div class="mid"><p class="h">Corri o longão <span class="sel">mais devagar</span></p><p class="c">1 min/km acima do ritmo de prova, por [PREENCHER] semanas. Print do Garmin no próximo slide.</p></div>
+    <div class="bot"><span>CORRIDA • DISCIPLINA • FÉ</span><span><b>ARRASTA</b> 2/5</span></div>
+  </div>
+  <div class="s cr">
+    <div class="top"><span>@eujoaomarcosbomfim</span><span>DIÁRIO DE UM CORREDOR</span></div>
+    <div class="mid"><p class="h"><span class="sel">Salva</span> para o seu próximo longão</p><p class="c">Ou manda para quem vai correr a primeira meia.</p></div>
+    <div class="bot"><span>CORRIDA • DISCIPLINA • FÉ</span><span class="save" role="img" aria-label="Salvar"></span></div>
+  </div>
+</body>
+</html>
