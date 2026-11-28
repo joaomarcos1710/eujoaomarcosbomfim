@@ -10,18 +10,34 @@ Regra: só número real com fonte (Insights, resultado oficial, Strava ou Garmin
 Foto de capa: Meia Maratona do Rio (Rio 21K · Foco & Performance).
 
 ## 2. Números
-| Métrica | Valor | Observação |
+Fonte: Metricool (conta conectada), consultado em 28/11/2026. Engajamento = interações (curtidas, comentários, salvamentos e compartilhamentos) a cada 100 pessoas alcançadas.
+
+**Seguidores por rede (27/11/2026)**
+| Rede | Seguidores | Observação |
 |---|---|---|
-| Seguidores | 4.000+ | Soma das redes. Separar por rede: Instagram [PREENCHER] · Threads [PREENCHER] · TikTok [PREENCHER] |
-| Crescimento | +5,3% por semana | Período de medição: [PREENCHER] |
-| Engajamento | 6% a 15% | Varia por tema (ver abaixo) |
-| Melhor dia | Sexta-feira | Pico de engajamento |
+| TikTok | 2.140 | Maior público hoje |
+| Instagram | 1.092 | |
+| YouTube | 45 | |
+| Threads | [PREENCHER] | O Metricool não está coletando o Threads (retorna 0); conferir no app |
+| **Total sem o Threads** | **3.277** | O "4.000+" do kit antigo só se sustenta se o Threads tiver mais de 720 |
 
-**Engajamento por nicho**
-- Cristão + Ciência: 12% a 15%
-- Esporte & rotina: 6% a 8%
+**Instagram, Reels (30/08 a 27/11/2026)**
+| Métrica | Valor |
+|---|---|
+| Alcance médio por Reel | 1.934 pessoas |
+| Engajamento dos Reels | 11,3% |
+| Visualizações da conta (30/08 a 13/11) | cerca de 180 mil (soma dos valores diários) |
 
-**Post de maior desempenho:** tema Cristão + Ciência, 331 curtidas (30/05).
+Nos 30 dias de 29/10 a 27/11: alcance médio por Reel de 923 e engajamento de 9,3%.
+
+**Reel de maior desempenho:** "Bati meu recorde de passos nesse dia" (25/10/2026): 25.420 pessoas alcançadas, 32.090 visualizações, 2.180 curtidas, 141 comentários e 1.155 compartilhamentos (4,5% de quem viu compartilhou).
+
+**O que saiu do kit por falta de fonte**
+- "+5,3% de crescimento por semana": o Metricool não confirma. De 30/08 a 13/11 o Instagram ganhou cerca de 120 seguidores e perdeu cerca de 70 (saldo perto de +50). Não usar o número antigo.
+- "Engajamento de 6% a 15% por nicho" e "melhor dia: sexta-feira": sem fonte nem período. Só voltam com medição por tema.
+- "Post de 331 curtidas (30/05)": anterior ao período medido; trocado pelo Reel acima.
+
+**Atenção:** o Metricool não tem alcance nem visualizações do Instagram depois de 13/11/2026 (só o número de seguidores). Conferir a conexão do Instagram no Metricool.
 
 ## 3. Pilares de conteúdo
 Corrida de rua · Natação · CrossFit · Comunidade cristã
@@ -29,9 +45,10 @@ Corrida de rua · Natação · CrossFit · Comunidade cristã
 ## 4. Onde eu estou
 | Rede | Status |
 |---|---|
-| Threads | Alcance consistente |
-| Instagram | Conteúdo temático |
-| TikTok | Em crescimento |
+| TikTok | Maior público (2.140) |
+| Instagram | Conteúdo temático; Reels com 11,3% de engajamento |
+| Threads | [PREENCHER] |
+| YouTube | Começando (45) |
 
 ## 5. Calendário 2026
 | Data | Prova | Distância | Status | Tempo |
@@ -73,6 +90,8 @@ Formatos e valores sob consulta.
 ## Pendências para o kit ficar pronto
 - [ ] Trocar os links `@bomfim1710` (Instagram, Threads, TikTok, Strava) pelos atuais
 - [ ] Trocar o botão "Mídia Kit 2024" por 2026
-- [ ] Separar seguidores por rede e dizer o período do +5,3%
+- [x] Separar seguidores por rede (Metricool, 28/11/2026); o +5,3% saiu por falta de fonte
+- [ ] Seguidores do Threads (conferir no app)
+- [ ] Reconectar o Instagram no Metricool (sem dados de alcance desde 13/11)
 - [ ] Tempo oficial da Meia do Rio
 - [ ] Configurar o Mailchimp ou tirar a seção
