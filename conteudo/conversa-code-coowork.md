@@ -30,6 +30,7 @@ Uma não enxerga a outra. O que for decidido em uma só chega na outra se estive
 
 ## Regras que valem nos dois lados
 - O @ é `@eujoaomarcosbomfim` no Instagram, TikTok e Threads.
+- Strava: `strava.com/athletes/eujoaomarcosbomfim` (atleta nº 26334027). O endereço antigo com `bomfim1710` não vale mais.
 - Nunca descrever o João como "ex-sedentário".
 - Nunca inventar história, número ou resultado dele. Dado só com fonte.
 - O João não é profissional de Educação Física: orientação sempre atribuída ("segundo a OMS", "segundo o guia do CREF").
@@ -62,6 +63,6 @@ Ainda sem recados.
 - Contar os detalhes do EP 5 (carrinho de bebê e golden na Meia do Rio, 06/06/2026): em que km, se passaram mais de uma vez, o que sentiu, o tempo final.
 - Informar o número de seguidores do Threads (o Metricool não coleta).
 - Reconectar o Instagram no Metricool: não há dado de alcance depois de 13/11/2026.
-- Confirmar o @ do YouTube e o endereço do Strava.
+- Confirmar o @ do YouTube.
 - Decidir se o teste A/B azul-marinho e amarelo do Sistema de Marca continua (o amarelo dos Stories já foi decidido no PR #11: só em Stories, com texto preto).
 - Aprovar os PRs abertos: #9 e #11 neste repositório e #1 no `Editor-de-Video`.
