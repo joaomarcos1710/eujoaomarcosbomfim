@@ -34,6 +34,7 @@ Uma não enxerga a outra. O que for decidido em uma só chega na outra se estive
 - Nunca inventar história, número ou resultado dele. Dado só com fonte.
 - O João não é profissional de Educação Física: orientação sempre atribuída ("segundo a OMS", "segundo o guia do CREF").
 - Antes de criar qualquer peça visual, ler `marca/identidade-visual.md`. A fonte e a paleta não mudam por tipo de vídeo.
+- Não existe azul na marca. Dado e gráfico vão em preto, off-white e cinza, com um único número em vermelho por peça.
 - De outros criadores, só a ideia e a estrutura. Nunca o roteiro, a piada ou o texto.
 - Bordão da série: "No meu ritmo. Sem medo."
 
@@ -47,7 +48,8 @@ Atualizado em 29/11/2026.
 - **Capas**: linha Editorial da marca (foto real em preto e branco, League Gothic, uma palavra em vermelho). Modelo pronto para os 9 episódios; só o EP 1 e o EP 8 têm foto.
 - **Área segura para texto** em vídeo 1080×1920, válida para Instagram, TikTok e YouTube Shorts: topo 288, base 672, esquerda 120, direita 192.
 - **Mídia kit** preenchido com números do Metricool em 28/11/2026. O TikTok (2.140) é a maior audiência, à frente do Instagram (1.092).
-- **Sistema de Marca** (artifact) alinhado a `marca/identidade-visual.md` em 28/11/2026. Diferença que ficou: o cinza `#8A8A8A` não tem contraste para texto pequeno em fundo claro, então lá o texto pequeno usa `#6B6B68`.
+- **Azul fora do `Editor-de-Video`** (29/11/2026, seguindo o PR #11 deste repositório): saiu `azulDado` de `video/theme.ts`, da folha de fontes, do `CLAUDE.md` e das lições. Entrou `cinzaNoClaro` `#6B6B68` para texto secundário em fundo claro; `#8A8A8A` fica para fundo escuro. Nenhum vídeo ou capa pronto usava o azul. Os temas antigos de Reforma e Chamados (marrom e azul-noite) não são da paleta e não foram mexidos.
+- **Sistema de Marca** (artifact): alinhei em 28/11/2026, ainda com o azul. O PR #11 diz que o Cowork já tirou o azul de lá; não conferi.
 - **Diagnóstico de 41 Reels**: o que mais pesa no alcance é o gancho (quem pula nos primeiros segundos). Humor de nicho e reflexão de corrida rendem mais.
 - **Pedido ao Cowork**: os episódios 2, 3 e 9 ainda não têm fonte. Se pesquisar, grave a fonte com link na tabela de `conteudo/serie-no-meu-ritmo.md`.
 
@@ -61,5 +63,5 @@ Ainda sem recados.
 - Informar o número de seguidores do Threads (o Metricool não coleta).
 - Reconectar o Instagram no Metricool: não há dado de alcance depois de 13/11/2026.
 - Confirmar o @ do YouTube e o endereço do Strava.
-- Decidir se o amarelo dos Stories (`#FFD500`) e o teste A/B azul-marinho e amarelo continuam; nenhum dos dois está na paleta oficial.
-- Aprovar os PRs abertos: #9 neste repositório e #1 no `Editor-de-Video`.
+- Decidir se o teste A/B azul-marinho e amarelo do Sistema de Marca continua (o amarelo dos Stories já foi decidido no PR #11: só em Stories, com texto preto).
+- Aprovar os PRs abertos: #9 e #11 neste repositório e #1 no `Editor-de-Video`.
