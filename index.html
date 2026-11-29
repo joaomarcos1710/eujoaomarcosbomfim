@@ -12,7 +12,7 @@
   /* Paleta oficial (marca/identidade-visual.md) */
   :root{
     --preto:#0B0B0C; --offwhite:#F4F4F1; --vermelho:#E63329;
-    --cinza:#8A8A8A; --azul:#1F6FEB; --linha:#DCDCD7;
+    --cinza:#6B6B68; --cinza-no-escuro:#8A8A8A; --linha:#DCDCD7;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--offwhite);color:var(--preto);font:400 18px/1.6 "Hanken Grotesk",system-ui,sans-serif}
@@ -47,14 +47,14 @@
 
   /* Temporada (bloco escuro) */
   .temporada{background:var(--preto);color:var(--offwhite);border-top:0}
-  .temporada .rotulo{color:var(--cinza)}
+  .temporada .rotulo{color:var(--cinza-no-escuro)}
   .fases{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;margin-top:32px}
   .fase{background:#1a1a1c;padding:20px}
   .fase .display{font-size:34px}
   .fase p{font-size:15px;color:#c9c9c4;margin-top:6px}
   .dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:32px}
-  .dado .valor{font-family:"League Gothic",Impact,sans-serif;font-size:48px;color:var(--azul);line-height:1}
-  .dado .legenda{font-size:13px;color:var(--cinza);letter-spacing:1px;text-transform:uppercase}
+  .dado .valor{font-family:"League Gothic",Impact,sans-serif;font-size:48px;color:var(--offwhite);line-height:1}
+  .dado .legenda{font-size:13px;color:var(--cinza-no-escuro);letter-spacing:1px;text-transform:uppercase}
 
   /* Livro e contato */
   .livro{display:flex;gap:32px;flex-wrap:wrap;align-items:center}
