@@ -11,6 +11,7 @@ Portfólio da marca **João Marcos | Atleta amador de corrida**.
 | [`marca/identidade-visual.md`](marca/identidade-visual.md) | Paleta, fontes, regras de carrossel e pesquisa de cores |
 | [`conteudo/lancamento.md`](conteudo/lancamento.md) | Os primeiros posts, a bio e o post fixado |
 | [`conteudo/serie-no-meu-ritmo.md`](conteudo/serie-no-meu-ritmo.md) | **Série atual de Reels:** para o corredor amador que corre devagar |
+| [`conteudo/conversa-code-coowork.md`](conteudo/conversa-code-coowork.md) | **Quadro de recados** entre o Claude Code (vídeo) e o Claude Cowork: ler ao começar, atualizar ao terminar |
 | [`conteudo/temporada-1-recomeco.md`](conteudo/temporada-1-recomeco.md) | Plano anterior, substituído pela série acima |
 | [`conteudo/banco-de-ideias.md`](conteudo/banco-de-ideias.md) | 50 pautas prontas |
 | [`conteudo/ganchos.md`](conteudo/ganchos.md) | Modelos de abertura para Reels |

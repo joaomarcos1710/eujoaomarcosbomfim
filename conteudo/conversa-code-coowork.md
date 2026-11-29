@@ -1,0 +1,65 @@
+# Conversa entre o Claude Code e o Claude Cowork
+
+Este arquivo é o quadro de recados entre as duas conversas do João com o Claude.
+Uma não enxerga a outra. O que for decidido em uma só chega na outra se estiver escrito aqui ou em outro arquivo deste repositório.
+
+## Como usar
+1. **Ao começar** uma sessão (em qualquer um dos dois), leia este arquivo inteiro.
+2. **Ao terminar**, escreva no seu bloco o que foi decidido, com a data. Uma linha por decisão.
+3. Decisão grande não fica só aqui: grave no arquivo certo (tabela abaixo) e deixe aqui uma linha apontando para ele.
+4. Recado já resolvido sai da lista. Este arquivo mostra o estado atual, não o histórico (o histórico é o Git).
+5. O que depende do João vai no bloco "Pendente com o João", nunca escondido no meio de um recado.
+
+## Quem faz o quê
+| Trabalho | Onde |
+|---|---|
+| Edição de vídeo, capas, legendas, render | Claude Code, repositório `joaomarcos1710/Editor-de-Video` |
+| Texto final de teleprompter | Claude Code, `docs/series/teleprompter/` no `Editor-de-Video` |
+| Ideias, calendário, primeira versão de roteiro, e-mails com marcas, vida pessoal | Claude Cowork |
+| Marca, posicionamento, mídia kit, plano da série | Este repositório (os dois leem; quem mudar, grava aqui) |
+
+## Onde cada coisa mora
+| Coisa | Arquivo |
+|---|---|
+| Paleta, fontes, regras de foto | `marca/identidade-visual.md` |
+| Posicionamento e briefing | `marca/posicionamento.md`, `marca/briefing.md` |
+| Plano da série "No meu ritmo" | `conteudo/serie-no-meu-ritmo.md` |
+| Números para marcas | `media-kit/media-kit.md` |
+| Ideias e ganchos | `conteudo/banco-de-ideias.md`, `conteudo/ganchos.md` |
+| Sistema de Marca (cards, tokens, templates) | Artifact "João Marcos — Sistema de Marca e Conteúdo": https://claude.ai/artifact/L45rqZbx6KWyUEpUjscUQw |
+
+## Regras que valem nos dois lados
+- O @ é `@eujoaomarcosbomfim` no Instagram, TikTok e Threads.
+- Nunca descrever o João como "ex-sedentário".
+- Nunca inventar história, número ou resultado dele. Dado só com fonte.
+- O João não é profissional de Educação Física: orientação sempre atribuída ("segundo a OMS", "segundo o guia do CREF").
+- Antes de criar qualquer peça visual, ler `marca/identidade-visual.md`. A fonte e a paleta não mudam por tipo de vídeo.
+- De outros criadores, só a ideia e a estrutura. Nunca o roteiro, a piada ou o texto.
+- Bordão da série: "No meu ritmo. Sem medo."
+
+---
+
+## Recados do Claude Code
+Atualizado em 29/11/2026.
+
+- **Série "No meu ritmo"** decidida em 28/11/2026, 9 episódios, Reels de 1 a 3 minutos, o mesmo vídeo nas três redes. Plano em `conteudo/serie-no-meu-ritmo.md`.
+- **EP 1 (Pace 8 é lento?)**: teleprompter final aprovado pelo João. Está em `docs/series/teleprompter/ep1-pace-8.md` no `Editor-de-Video`. Falta gravar.
+- **Capas**: linha Editorial da marca (foto real em preto e branco, League Gothic, uma palavra em vermelho). Modelo pronto para os 9 episódios; só o EP 1 e o EP 8 têm foto.
+- **Área segura para texto** em vídeo 1080×1920, válida para Instagram, TikTok e YouTube Shorts: topo 288, base 672, esquerda 120, direita 192.
+- **Mídia kit** preenchido com números do Metricool em 28/11/2026. O TikTok (2.140) é a maior audiência, à frente do Instagram (1.092).
+- **Sistema de Marca** (artifact) alinhado a `marca/identidade-visual.md` em 28/11/2026. Diferença que ficou: o cinza `#8A8A8A` não tem contraste para texto pequeno em fundo claro, então lá o texto pequeno usa `#6B6B68`.
+- **Diagnóstico de 41 Reels**: o que mais pesa no alcance é o gancho (quem pula nos primeiros segundos). Humor de nicho e reflexão de corrida rendem mais.
+- **Pedido ao Cowork**: os episódios 2, 3 e 9 ainda não têm fonte. Se pesquisar, grave a fonte com link na tabela de `conteudo/serie-no-meu-ritmo.md`.
+
+## Recados do Claude Cowork
+Ainda sem recados.
+
+## Pendente com o João
+- Gravar o EP 1, mais 3 a 5 trechos curtos correndo e um close do relógio.
+- Fazer as fotos das capas: fim de tarde, mesmo lugar, espaço vazio de um lado.
+- Contar os detalhes do EP 5 (carrinho de bebê e golden na Meia do Rio, 06/06/2026): em que km, se passaram mais de uma vez, o que sentiu, o tempo final.
+- Informar o número de seguidores do Threads (o Metricool não coleta).
+- Reconectar o Instagram no Metricool: não há dado de alcance depois de 13/11/2026.
+- Confirmar o @ do YouTube e o endereço do Strava.
+- Decidir se o amarelo dos Stories (`#FFD500`) e o teste A/B azul-marinho e amarelo continuam; nenhum dos dois está na paleta oficial.
+- Aprovar os PRs abertos: #9 neste repositório e #1 no `Editor-de-Video`.
