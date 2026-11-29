@@ -18,7 +18,7 @@ Fonte: Metricool (conta conectada), consultado em 28/11/2026. Engajamento = inte
 | TikTok | 2.140 | Maior público hoje |
 | Instagram | 1.092 | |
 | YouTube | 45 | |
-| Threads | [PREENCHER] | O Metricool não está coletando o Threads (retorna 0); conferir no app |
+| Threads | [PREENCHER] | Perfil `threads.com/@eujoaomarcosbomfim` conferido em 29/11/2026: está **privado** e aparece com 0 seguidores para quem não está logado. O Metricool também retorna 0. Conferir o número no app |
 | **Total sem o Threads** | **3.277** | O "4.000+" do kit antigo só se sustenta se o Threads tiver mais de 720 |
 
 **Instagram, Reels (30/08 a 27/11/2026)**
@@ -95,6 +95,7 @@ Formatos e valores sob consulta.
 - [ ] Trocar o botão "Mídia Kit 2024" por 2026
 - [x] Separar seguidores por rede (Metricool, 28/11/2026); o +5,3% saiu por falta de fonte
 - [ ] Seguidores do Threads (conferir no app)
+- [ ] Threads está privado: marca e visitante não veem nada. Abrir o perfil ou tirar o Threads do kit e do site
 - [ ] Reconectar o Instagram no Metricool (sem dados de alcance desde 13/11)
 - [ ] Tempo oficial da Meia do Rio
 - [ ] Configurar o Mailchimp ou tirar a seção
