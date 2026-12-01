@@ -18,8 +18,8 @@ Fonte: Metricool (conta conectada), consultado em 28/11/2026. Engajamento = inte
 | TikTok | 2.140 | Maior público hoje |
 | Instagram | 1.092 | |
 | YouTube | 45 | |
-| Threads | [PREENCHER] | Perfil `threads.com/@eujoaomarcosbomfim` conferido em 29/11/2026: está **privado** e aparece com 0 seguidores para quem não está logado. O Metricool também retorna 0. Conferir o número no app |
-| **Total sem o Threads** | **3.277** | O "4.000+" do kit antigo só se sustenta se o Threads tiver mais de 720 |
+| Threads | 0 | Perfil `threads.com/@eujoaomarcosbomfim` público desde 01/12/2026, ainda sem nenhum post (conferido no perfil). O Metricool também retorna 0 |
+| **Total** | **3.277** | O "4.000+" do kit antigo não se sustenta: o Threads tem 0 |
 
 **Instagram, Reels (30/08 a 27/11/2026)**
 | Métrica | Valor |
@@ -47,7 +47,7 @@ Corrida de rua · Natação · CrossFit · Comunidade cristã
 |---|---|
 | TikTok | Maior público (2.140) |
 | Instagram | Conteúdo temático; Reels com 11,3% de engajamento |
-| Threads | [PREENCHER] |
+| Threads | Perfil aberto em 01/12/2026, ainda sem posts |
 | YouTube | Começando (45) |
 
 ## 5. Calendário 2026
@@ -94,8 +94,8 @@ Formatos e valores sob consulta.
 - [ ] Conferir o @ do YouTube (no site, o link aponta para o canal pelo ID)
 - [ ] Trocar o botão "Mídia Kit 2024" por 2026
 - [x] Separar seguidores por rede (Metricool, 28/11/2026); o +5,3% saiu por falta de fonte
-- [ ] Seguidores do Threads (conferir no app)
-- [ ] Threads está privado: marca e visitante não veem nada. Abrir o perfil ou tirar o Threads do kit e do site
+- [x] Seguidores do Threads: 0 (perfil aberto em 01/12/2026, sem posts)
+- [ ] "Posts no Threads" na seção 6: oferecer só quando o perfil tiver público
 - [ ] Reconectar o Instagram no Metricool (sem dados de alcance desde 13/11)
 - [ ] Tempo oficial da Meia do Rio
 - [ ] Configurar o Mailchimp ou tirar a seção

@@ -67,7 +67,6 @@ Ainda sem recados.
 - Fazer as fotos das capas: fim de tarde, mesmo lugar, espaço vazio de um lado.
 - Responder os espaços dos teleprompters: EP 5 (6 espaços: km, quantas vezes passaram, o que pensou, um fato de antes, tempo final, se há foto), EP 7 (1 situação real de vergonha de correr na rua) e EP 8 (4 espaços: o que mudou no corpo, na cabeça, o motivo de verdade e uma frase final).
 - Confirmar as frases em primeira pessoa dos episódios 2, 3, 4, 6 e 9 (lista no fim de cada arquivo) e a ordem de postagem.
-- Informar o número de seguidores do Threads (o Metricool não coleta) e decidir se o perfil continua privado: em 29/11/2026 ele aparece privado e com 0 seguidores para quem não está logado.
 - Reconectar o Instagram no Metricool: não há dado de alcance depois de 13/11/2026.
 - Confirmar o @ do YouTube.
 - Decidir se o teste A/B azul-marinho e amarelo do Sistema de Marca continua (o amarelo dos Stories já foi decidido no PR #11: só em Stories, com texto preto).
