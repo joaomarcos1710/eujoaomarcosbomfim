@@ -7,7 +7,7 @@ Fonte: [briefing.md](briefing.md), seção 6.
 |---|---|---|---|
 | Base escura | Preto grafite | `#0B0B0C` | Títulos, capas, destaques do Instagram |
 | Base clara | Off-white | `#F4F4F1` | Fundo de carrossel e do site |
-| Destaque | Vermelho intenso | `#E63329` | 1 palavra-chave ou 1 número por peça |
+| Destaque | Vermelho intenso | `#E63329` | 1 palavra-chave ou 1 número por slide, cartão ou tela (ver abaixo) |
 | Texto secundário em fundo claro | Cinza texto | `#6B6B68` | Legendas e texto pequeno sobre off-white ou branco |
 | Texto secundário em fundo escuro | Cinza concreto | `#8A8A8A` | Legendas e texto pequeno sobre preto |
 
@@ -19,6 +19,13 @@ Preto, off-white e vermelho dominam. Cor nova só com justificativa.
 - **Contraste:** `#1F6FEB` dá 4,25:1 sobre o preto e 4,21:1 sobre o off-white. O mínimo da WCAG para texto pequeno é 4,5:1, e rótulo de gráfico é texto pequeno.
 - **Não se separa do vermelho:** as duas cores têm quase a mesma luminosidade (1,07:1 entre elas). Lado a lado num gráfico, uma não se destaca da outra.
 - **Guias de visualização de dados** (Datawrapper, Atlassian) recomendam tudo em cinza e uma única cor no que importa, em vez de uma cor só para dados.
+
+### Quantos vermelhos por peça (decidido em 01/12/2026)
+A conta é por **unidade de leitura**, não pela peça inteira:
+- **Carrossel:** 1 destaque vermelho por slide.
+- **Vídeo:** 1 número ou palavra em vermelho por cartão de texto na tela. Um vídeo com cinco cartões tem cinco vermelhos, um em cada; a barra fina do cartão também pode ser vermelha.
+- **Post estático, capa e story:** 1 destaque vermelho na peça toda.
+- Nunca dois vermelhos disputando no mesmo slide ou cartão, e nunca vermelho em fundo inteiro.
 
 ### Dados e gráficos sem azul
 - Tudo em preto, off-white e cinza. O número ou a barra que importa vai em vermelho, um por peça.
@@ -40,7 +47,7 @@ Preto, off-white e vermelho dominam. Cor nova só com justificativa.
 - **Revisão de 29/11/2026:** a afirmação anterior de que marcas de corrida usam azul elétrico como cor técnica (exemplo da SAYSKY) não teve fonte confirmada na nova pesquisa e foi retirada. Não foi encontrada paleta oficial publicada de nenhuma marca de corrida.
 - **"Cor para homem atleta" não tem base.** Coloração pessoal serve para roupa. O efeito do vermelho no esporte (Hill & Barton, 2005) não se sustentou nas replicações. Os critérios que valem aqui são contraste, diferenciação e a associação local.
 
-**Como fugir da cara de academia:** a base é off-white, não preto. As fotos são em preto e branco, e o vermelho aparece em uma palavra por peça, nunca em fundo inteiro.
+**Como fugir da cara de academia:** a base é off-white, não preto. As fotos são em preto e branco, e o vermelho aparece em uma palavra por slide ou cartão, nunca em fundo inteiro.
 
 **Ponto cego:** no Rio, vermelho e preto juntos lembram o Flamengo na hora. Se você quiser essa associação, ótimo. Se não quiser, mantenha o vermelho pequeno e nunca em listras horizontais.
 
