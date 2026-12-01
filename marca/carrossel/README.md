@@ -4,7 +4,7 @@ Sistema de carrossel do Instagram **@eujoaomarcosbomfim** (João Marcos · atlet
 
 Formato: **1080 × 1350 px (4:5)**. Cores: brand kit "Bomfim" (Canva) com o preto oficial **#0E0E0E**. Fontes: só **League Gothic** (títulos e números) e **Hanken Grotesk** (todo o resto), ambas do Google Fonts. Tokens na tabela no fim desta página.
 
-> ⚠️ Esta proposta usa a paleta do Canva. A paleta de [identidade-visual.md](../identidade-visual.md) (#0B0B0C, #E63329, azul técnico) ainda é diferente: a decisão pendente de lá vale aqui também.
+> ⚠️ Esta proposta usa a paleta do Canva. A paleta de [identidade-visual.md](../identidade-visual.md) (#0B0B0C, #F4F4F1, #E63329, sem azul desde 29/11/2026) é a oficial. Os três modelos desta pasta ainda precisam ser migrados para ela.
 
 ## Regras que valem para os 3 modelos
 

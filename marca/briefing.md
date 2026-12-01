@@ -171,13 +171,15 @@ Não quero um visual excessivamente musculoso, com aparência de perfil exclusiv
 | Base escura               | Preto grafite    | #0B0B0C |
 | Base clara                | Off-white        | #F4F4F1 |
 | Cor principal de destaque | Vermelho intenso | #E63329 |
-| Apoio neutro              | Cinza concreto   | #8A8A8A |
-| Apoio técnico             | Azul elétrico    | #1F6FEB |
+| Texto secundário (claro)  | Cinza texto      | #6B6B68 |
+| Texto secundário (escuro) | Cinza concreto   | #8A8A8A |
 
 Regras de utilização:
 
 - Preto, off-white e vermelho devem dominar a identidade.
-- O azul deve ser utilizado somente em conteúdos técnicos, como pace, cronômetro, frequência cardíaca, métricas e gráficos.
+- Conteúdos técnicos (pace, cronômetro, frequência cardíaca, métricas e gráficos) usam preto, off-white e cinza, com um único dado em vermelho. O azul elétrico saiu da paleta em 29/11/2026 (ver identidade-visual.md).
+- Cinza #6B6B68 em fundo claro e #8A8A8A em fundo escuro.
+- Amarelo #FFD500 só em Stories, como marca-texto com texto preto.
 - Evitar introduzir novas cores sem uma justificativa visual.
 - Priorizar contraste e legibilidade.
 
