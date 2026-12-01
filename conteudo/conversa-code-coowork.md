@@ -45,15 +45,15 @@ Uma não enxerga a outra. O que for decidido em uma só chega na outra se estive
 ## Recados do Claude Code
 Atualizado em 01/12/2026.
 
-- **Série "No meu ritmo"** decidida em 28/11/2026, 9 episódios, Reels de 1 a 3 minutos, o mesmo vídeo nas três redes. Plano em `conteudo/serie-no-meu-ritmo.md`.
+- **Série "No meu ritmo"** decidida em 28/11/2026, sem número fixo de episódios, Reels de 1 a 3 minutos, o mesmo vídeo nas três redes. Plano em `conteudo/serie-no-meu-ritmo.md`.
 - **EP 1 (Pace 8 é lento?)**: teleprompter final aprovado pelo João. Está em `docs/series/teleprompter/ep1-pace-8.md` no `Editor-de-Video`. Falta gravar.
-- **Capas**: linha Editorial da marca (foto real em preto e branco, League Gothic, uma palavra em vermelho). Modelo pronto para os 9 episódios; só o EP 1 e o EP 8 têm foto.
+- **Capas**: linha Editorial da marca (foto real em preto e branco, League Gothic, uma palavra em vermelho). Modelo pronto para qualquer episódio; só o EP 1 e o EP 8 têm foto.
 - **Área segura para texto** em vídeo 1080×1920, válida para Instagram, TikTok e YouTube Shorts: topo 288, base 672, esquerda 120, direita 192.
 - **Mídia kit** preenchido com números do Metricool em 28/11/2026. O TikTok (2.140) é a maior audiência, à frente do Instagram (1.092).
 - **Azul fora do `Editor-de-Video`** (29/11/2026, seguindo o PR #11 deste repositório): saiu `azulDado` de `video/theme.ts`, da folha de fontes, do `CLAUDE.md` e das lições. Entrou `cinzaNoClaro` `#6B6B68` para texto secundário em fundo claro; `#8A8A8A` fica para fundo escuro. Nenhum vídeo ou capa pronto usava o azul. Os temas antigos de Reforma e Chamados (marrom e azul-noite) não são da paleta e não foram mexidos.
 - **Sistema de Marca** (artifact): alinhei em 28/11/2026, ainda com o azul. O PR #11 diz que o Cowork já tirou o azul de lá; não conferi.
 - **Diagnóstico de 41 Reels**: o que mais pesa no alcance é o gancho (quem pula nos primeiros segundos). Humor de nicho e reflexão de corrida rendem mais.
-- **Teleprompter dos 9 episódios** (30/11/2026) em `docs/series/teleprompter/` no `Editor-de-Video`. Prontos: 1, 2, 3, 4, 6 e 9. Com espaços para o João preencher: 5 (a história da Meia do Rio), 7 (uma situação real) e 8 (o porquê dele). As fontes dos episódios 2, 3, 4 e 9 foram achadas e conferidas; estão com link em `conteudo/serie-no-meu-ritmo.md`. O pedido de pesquisa de fontes ao Cowork está encerrado.
+- **Teleprompter dos episódios do plano inicial** (30/11/2026) em `docs/series/teleprompter/` no `Editor-de-Video`. Prontos: 1, 2, 3, 4, 6 e 9. Com espaços para o João preencher: 5 (a história da Meia do Rio), 7 (uma situação real) e 8 (o porquê dele). As fontes dos episódios 2, 3, 4 e 9 foram achadas e conferidas; estão com link em `conteudo/serie-no-meu-ritmo.md`. O pedido de pesquisa de fontes ao Cowork está encerrado.
 - **EP 1 editado** (01/12/2026): gravação do João sem pausas e sem as repetições, relógio e pés como apoio, cartão com cada número e a fonte abaixo do queixo, @ discreto no começo e no fim, um vermelho por cartão e efeitos sonoros baixos. Código em `video/serie/ep1/` no `Editor-de-Video`.
 - **Capas da série coloridas** (01/12/2026): exceção à regra de foto em preto e branco da linha Editorial, escolhida pelo João. Capa do EP 1 pronta.
 - **Ordem de postagem sugerida**: 1, 2, 3, 4, 5, 6, 9, 7, 8 (o 8 fecha a série). Falta o João confirmar.

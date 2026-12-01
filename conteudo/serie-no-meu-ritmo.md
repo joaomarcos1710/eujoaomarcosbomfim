@@ -20,6 +20,7 @@ Não é desafio com resultado nem preparação para uma prova.
 - Não sou treinador: orientação sempre atribuída à fonte ("segundo a OMS", "segundo o guia do CREF").
 
 ## Episódios
+A série não tem número fixo de episódios: continua enquanto houver dúvidas reais do corredor amador. A tabela abaixo é o plano inicial, e não um limite.
 | EP | Situação | Base | Status (30/11/2026) |
 |---|---|---|---|
 | 1 | Pace 8 é lento? | RunRepeat (tabela de percentis) e RUN/Outside 2024 | Teleprompter final |
