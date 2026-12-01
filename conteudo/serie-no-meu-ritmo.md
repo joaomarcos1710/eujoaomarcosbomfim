@@ -16,7 +16,7 @@ Não é desafio com resultado nem preparação para uma prova.
 - Eu falando para a câmera, com imagens de corrida e academia por cima.
 - Estrutura: gancho → promessa que só se cumpre no fim → miolo → revelação → uma chamada para ação.
 - Bordão no fim: **"No meu ritmo. Sem medo."**
-- Capas na linha Editorial da marca: foto real em preto e branco, League Gothic, uma palavra em vermelho.
+- Capas: foto real **colorida** (decisão do João em 01/12/2026, depois de comparar com o preto e branco da linha Editorial), League Gothic, uma palavra em vermelho. Vale para todos os episódios.
 - Não sou treinador: orientação sempre atribuída à fonte ("segundo a OMS", "segundo o guia do CREF").
 
 ## Episódios
