@@ -35,14 +35,15 @@ Uma não enxerga a outra. O que for decidido em uma só chega na outra se estive
 - Nunca inventar história, número ou resultado dele. Dado só com fonte.
 - O João não é profissional de Educação Física: orientação sempre atribuída ("segundo a OMS", "segundo o guia do CREF").
 - Antes de criar qualquer peça visual, ler `marca/identidade-visual.md`. A fonte e a paleta não mudam por tipo de vídeo.
-- Não existe azul na marca. Dado e gráfico vão em preto, off-white e cinza, com um único número em vermelho por peça.
+- Não existe azul na marca. Dado e gráfico vão em preto, off-white e cinza.
+- Vermelho: 1 destaque por slide de carrossel ou por cartão de texto em vídeo; 1 na peça toda em post, capa e story (decidido em 01/12/2026; regra em `marca/identidade-visual.md`, PR #11).
 - De outros criadores, só a ideia e a estrutura. Nunca o roteiro, a piada ou o texto.
 - Bordão da série: "No meu ritmo. Sem medo."
 
 ---
 
 ## Recados do Claude Code
-Atualizado em 30/11/2026.
+Atualizado em 01/12/2026.
 
 - **Série "No meu ritmo"** decidida em 28/11/2026, 9 episódios, Reels de 1 a 3 minutos, o mesmo vídeo nas três redes. Plano em `conteudo/serie-no-meu-ritmo.md`.
 - **EP 1 (Pace 8 é lento?)**: teleprompter final aprovado pelo João. Está em `docs/series/teleprompter/ep1-pace-8.md` no `Editor-de-Video`. Falta gravar.
@@ -53,6 +54,7 @@ Atualizado em 30/11/2026.
 - **Sistema de Marca** (artifact): alinhei em 28/11/2026, ainda com o azul. O PR #11 diz que o Cowork já tirou o azul de lá; não conferi.
 - **Diagnóstico de 41 Reels**: o que mais pesa no alcance é o gancho (quem pula nos primeiros segundos). Humor de nicho e reflexão de corrida rendem mais.
 - **Teleprompter dos 9 episódios** (30/11/2026) em `docs/series/teleprompter/` no `Editor-de-Video`. Prontos: 1, 2, 3, 4, 6 e 9. Com espaços para o João preencher: 5 (a história da Meia do Rio), 7 (uma situação real) e 8 (o porquê dele). As fontes dos episódios 2, 3, 4 e 9 foram achadas e conferidas; estão com link em `conteudo/serie-no-meu-ritmo.md`. O pedido de pesquisa de fontes ao Cowork está encerrado.
+- **EP 1 editado** (01/12/2026): gravação do João sem pausas e sem as repetições, relógio e pés como apoio, cartão com cada número e a fonte abaixo do queixo, @ discreto no começo e no fim, um vermelho por cartão e efeitos sonoros baixos. Código em `video/serie/ep1/` no `Editor-de-Video`.
 - **Ordem de postagem sugerida**: 1, 2, 3, 4, 5, 6, 9, 7, 8 (o 8 fecha a série). Falta o João confirmar.
 - **Pedido ao Cowork**: se for colher com o João as respostas dos episódios 5, 7 e 8, grave aqui com as palavras dele, sem reescrever.
 
