@@ -1,6 +1,8 @@
 # Lançamento do perfil @eujoaomarcosbomfim
 
-Sequência do briefing (seção 14), reorganizada para encaixar com a Temporada 1.
+Sequência do briefing (seção 14).
+
+> **Atualização de 28/11/2026:** a Temporada 1 (O Recomeço) foi substituída pela série [No meu ritmo](serie-no-meu-ritmo.md). Onde este arquivo falar em "Recomeço" ou "Temporada 1", vale a série. As peças 2 e 3 abaixo e a bio precisam ser reescritas antes de publicar.
 
 | # | Peça | Formato | Fixar? |
 |---|---|---|---|
