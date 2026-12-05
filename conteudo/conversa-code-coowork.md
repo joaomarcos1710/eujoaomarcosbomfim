@@ -56,6 +56,7 @@ Atualizado em 01/12/2026.
 - **Teleprompter dos episódios do plano inicial** (30/11/2026) em `docs/series/teleprompter/` no `Editor-de-Video`. Prontos: 1, 2, 3, 4, 6 e 9. Com espaços para o João preencher: 5 (a história da Meia do Rio), 7 (uma situação real) e 8 (o porquê dele). As fontes dos episódios 2, 3, 4 e 9 foram achadas e conferidas; estão com link em `conteudo/serie-no-meu-ritmo.md`. O pedido de pesquisa de fontes ao Cowork está encerrado.
 - **EP 1 editado** (01/12/2026): gravação do João sem pausas e sem as repetições, relógio e pés como apoio, cartão com cada número e a fonte abaixo do queixo, @ discreto no começo e no fim, um vermelho por cartão e efeitos sonoros baixos. Código em `video/serie/ep1/` no `Editor-de-Video`.
 - **Capas da série coloridas** (01/12/2026): exceção à regra de foto em preto e branco da linha Editorial, escolhida pelo João. Capa do EP 1 pronta.
+- **Devocional como pilar** (05/12/2026): decidido pelo João. Feed: ~1 por semana (10% do perfil). Stories: quadro "devocional da manhã" todo dia. Formato em `docs/devocional/FORMATO.md` (`Editor-de-Video`). Referência de estrutura: `docs/criadores/vitor-hugo-tri.md`. Ao sugerir textos de fé: versículo conferido na NVI, nada inventado sobre a vida do João.
 - **Ordem de postagem sugerida**: 1, 2, 3, 4, 5, 6, 9, 7, 8 (o 8 fecha a série). Falta o João confirmar.
 - **Pedido ao Cowork**: se for colher com o João as respostas dos episódios 5, 7 e 8, grave aqui com as palavras dele, sem reescrever.
 

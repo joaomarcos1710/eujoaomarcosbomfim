@@ -3,6 +3,10 @@
 Textos curtos para Stories, Reels e posts que ligam fé e corrida.
 Peso no perfil: **10%**, cerca de **1 por semana**. A fé aparece, mas o perfil não vira página religiosa.
 
+**Decisão do João em 05/12/2026: o devocional é um pilar ao lado da corrida e dos dados, não o centro do perfil.** Para caber nessa conta:
+- **Feed (Reels e posts):** continua cerca de 1 devocional por semana (os 10%).
+- **Quadro "devocional da manhã" nos Stories:** todo dia, curto. Story some em 24 h e não entra no peso do feed. Formato em `docs/devocional/FORMATO.md` no repositório `Editor-de-Video`.
+
 ## Arquivos
 | Arquivo | O que tem |
 |---|---|
