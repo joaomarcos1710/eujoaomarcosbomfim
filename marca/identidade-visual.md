@@ -6,12 +6,12 @@ Fonte: [briefing.md](briefing.md), seção 6.
 | Função | Cor | HEX | Uso |
 |---|---|---|---|
 | Base escura | Preto grafite | `#0B0B0C` | Títulos, capas, destaques do Instagram |
-| Base clara | Off-white | `#F4F4F1` | Fundo de carrossel e do site |
+| Base clara | Off-white | `#F4F4F1` | Fundo do site e fundo sugerido de carrossel |
 | Destaque | Vermelho intenso | `#E63329` | 1 palavra-chave por slide |
 | Apoio neutro | Cinza concreto | `#8A8A8A` | Texto secundário, legendas |
 | Apoio técnico | Azul elétrico | `#1F6FEB` | **Só** dados: pace, tempo, FC, gráficos |
 
-Preto, off-white e vermelho dominam. Cor nova só com justificativa.
+Preto, off-white e vermelho dominam. Cor nova só com justificativa. A exceção é o **fundo do carrossel**, que é livre (ver Regras de carrossel); a paleta continua valendo para texto, destaque e dados.
 
 > ✅ **Paleta oficial (decidido em 28/11/2026):** esta tabela é a marca. O brand kit "Bomfim" no Canva deve ser atualizado para estes HEX (inclusive o azul técnico). Se houver diferença entre o Canva e este arquivo, vale este arquivo.
 
@@ -20,7 +20,7 @@ Preto, off-white e vermelho dominam. Cor nova só com justificativa.
 - **Marcas de corrida usam azul elétrico como cor técnica.** A SAYSKY, marca de corrida dinamarquesa, trabalha com preto, azul elétrico, amarelo, vermelho e off-white. Isso valida o azul só para dados.
 - **3 a 5 cores bastam.** A paleta atual já está nesse limite. Não adicione mais nenhuma.
 
-**Como fugir da cara de academia:** a base é off-white, não preto. As fotos são em preto e branco, e o vermelho aparece em uma palavra por peça, nunca em fundo inteiro.
+**Como fugir da cara de academia:** a base sugerida é off-white, não preto. As fotos são em preto e branco, e o vermelho aparece em uma palavra por peça, nunca em fundo inteiro.
 
 **Ponto cego:** no Rio, vermelho e preto juntos lembram o Flamengo na hora. Se você quiser essa associação, ótimo. Se não quiser, mantenha o vermelho pequeno e nunca em listras horizontais.
 
@@ -39,12 +39,14 @@ Preto, off-white e vermelho dominam. Cor nova só com justificativa.
 3. **Documental:** registro espontâneo da rotina, quase sem texto.
 
 ## Regras de carrossel
-1. No máximo 7 slides.
-2. Fundo claro.
+1. Quantidade de slides livre: quantos o conteúdo pedir.
+2. Fundo livre: off-white é a base sugerida, mas preto, branco, vermelho ou outra cor também valem. Duas exigências: texto legível sobre o fundo (contraste de 4,5:1 no texto pequeno e 3:1 no grande) e nada de gradiente.
 3. Palavras-chave da headline destacadas na capa.
 4. Passo a passo em vez de teoria.
 5. Prova real em todo post: print do Strava/Garmin, foto ou vídeo.
-6. Conteúdo antes da estética.
+6. Conteúdo e estética andam juntos; um não vem antes do outro.
+
+**Com o fundo livre, a identidade fica no que é fixo:** League Gothic + Hanken Grotesk, vermelho em uma palavra só, fotos em preto e branco e o selo @eujoaomarcosbomfim.
 
 ## Dimensões
 | Formato | Tamanho |
