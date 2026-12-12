@@ -185,3 +185,9 @@ button.botao{font:inherit;font-weight:700;cursor:pointer}
 .rodape .rodape-icones{margin-bottom:14px}
 .com-icone{display:flex;align-items:center;gap:8px}
 .com-icone svg{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* Galeria de fotos de treino */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.galeria figure{margin:0;overflow:hidden;background:var(--linha)}
+.galeria img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:560px){.galeria{grid-template-columns:1fr}}
