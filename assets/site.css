@@ -121,7 +121,7 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
 @media (max-width:760px){.sobre{grid-template-columns:1fr}}
 .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
-.tres .valor{font-family:"League Gothic",Impact,sans-serif;font-size:46px;line-height:1}
+.tres .valor{font-family:"League Gothic",Impact,sans-serif;font-size:clamp(34px,9vw,46px);line-height:1}
 .tres .legenda{font-size:14px;margin-top:4px}
 .tres .fonte{font-size:13px;color:var(--cinza);margin-top:2px}
 .projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
@@ -140,3 +140,7 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 .faixa .botao.claro{background:transparent;color:var(--offwhite)}
 .faixa .botao.claro:hover{background:var(--offwhite);color:var(--preto)}
 .faixa a{color:var(--offwhite)}
+
+/* Passos (patrocínio: como funciona) */
+.passos{padding-left:22px;display:grid;gap:10px;font-size:17px}
+.passos strong{font-weight:700}
