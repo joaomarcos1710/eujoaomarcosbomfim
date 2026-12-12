@@ -94,7 +94,7 @@ function linhaProva(p, comLink) {
 
   const org = el("p", { class: "extra" });
   if (p.organizadora) { org.textContent = `Organizadora: ${p.organizadora}`; info.append(org); }
-  if (p.inscricao_via) info.append(el("p", { class: "extra" }, `Inscrição via ${p.inscricao_via}`));
+  if (p.inscricao_via) info.append(el("p", { class: "extra" }, `Inscrição: ${p.inscricao_via}`));
 
   if (p.observacao) info.append(el("p", { class: "extra" }, p.observacao));
   if (!comLink && p.motivo) info.append(el("p", { class: "extra" }, `Por que está aqui: ${p.motivo}`));
@@ -173,7 +173,7 @@ async function iniciar() {
       secao(s.id, String(i + 1).padStart(2, "0"), s.titulo, s.provas, true)));
     if (aConfirmar.length) conteudo.append(secao("a-confirmar", "Por último",
       "Inscrição pelo app ou a confirmar", aConfirmar, false,
-      "Estas provas têm organizadora identificada, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no app ou no site da organização."));
+      "Estas provas têm organizadora ou circuito identificado, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no caminho de inscrição indicado em cada uma."));
     if (!secoes.length && !aConfirmar.length)
       conteudo.append(el("div", { class: "wrap" }, "Nenhuma prova com organizadora confirmada neste mês ainda."));
   } catch (e) {
