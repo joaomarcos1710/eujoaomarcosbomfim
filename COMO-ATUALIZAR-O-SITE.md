@@ -12,7 +12,18 @@ O site tem 6 páginas. Cada uma é uma pasta com um `index.html`:
 | Redes e contato | `redes/` | no próprio `index.html` (número sempre com fonte e data) |
 
 As cores e fontes das páginas internas ficam em `assets/site.css`.
-Onde aparecer `[PREENCHER]`, o dado é seu: troque pelo real ou apague o bloco.
+Onde aparecer `[PREENCHER]` (sempre dentro de um comentário `<!-- -->`), o dado é seu. Esses comentários não aparecem no site publicado.
+
+## Links das redes (use sempre estes)
+| Rede | Link |
+|---|---|
+| Instagram | https://www.instagram.com/eujoaomarcosbomfim/ |
+| TikTok | https://www.tiktok.com/@eujoaomarcosbomfim |
+| YouTube | https://www.youtube.com/@eujoaomarcosbomfim |
+| Threads | https://www.threads.com/@eujoaomarcosbomfim |
+| Strava | https://www.strava.com/athletes/26334027 |
+
+E-mail público: joaomarcos1710@proton.me. Foto da página inicial: `assets/joao.jpg` (sem dados de localização).
 
 ## Calendário: um mês novo
 1. Copie `calendario/dados/2027-01.json` com o nome do mês novo, por exemplo `2027-02.json`.
@@ -26,10 +37,13 @@ Onde aparecer `[PREENCHER]`, o dado é seu: troque pelo real ou apague o bloco.
 4. Em `calendario/dados/indice.json`, acrescente o mês em `"meses"` e troque `"atual"`.
 5. O mês antigo continua acessível em `calendario/?mes=2027-01`.
 
-### Rascunho e publicado
-- `"status": "rascunho"`: aparece tudo, com o aviso "organizadora a identificar".
-- `"status": "publicado"`: a página **esconde sozinha** toda prova com `"organizadora": null`.
-  É a sua regra: prova sem organizadora não entra.
+### Qual prova aparece (regra do João, 12/12/2026)
+A prova aparece se tiver **link oficial de inscrição** (`inscricao`) **ou** **organizadora real** com fonte
+(`organizadora` + `organizadora_fonte`). Plataforma de inscrição (Ticket Sports, App TFSports etc.) não é
+organizadora: vai em `inscricao_via` e, sozinha, não faz a prova aparecer.
+
+- `"status": "rascunho"`: mostra o aviso de prévia no topo.
+- `"status": "publicado"`: tira o aviso.
 
 ## Próximas corridas
 Só entra prova que você decidir mostrar. Dentro de `"provas"` em `proximas-corridas/dados.json`:

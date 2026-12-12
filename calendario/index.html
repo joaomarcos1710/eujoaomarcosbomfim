@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 
@@ -58,9 +59,10 @@
   - Os dados de cada mês ficam em calendario/dados/AAAA-MM.json (ex.: 2027-01.json).
   - calendario/dados/indice.json diz qual mês abrir ("atual").
   - Para abrir outro mês: calendario/?mes=2027-02
-  - Regra do João: prova sem organizadora identificada não entra.
-    Enquanto o mês está com "status": "rascunho", tudo aparece com o aviso "organizadora a identificar".
-    Quando o mês passa para "status": "publicado", a página esconde sozinha as provas sem organizadora.
+  - Regra do João (12/12/2026): a prova aparece se tiver link oficial de inscrição OU organizadora real
+    identificada, com fonte ("organizadora" + "organizadora_fonte"). Plataforma de inscrição (Ticket Sports,
+    App TFSports etc.) não é organizadora: fica em "inscricao_via" e não basta para a prova aparecer.
+  - "status": "rascunho" mostra um aviso de prévia; "publicado" tira o aviso.
 */
 const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
@@ -91,9 +93,8 @@ function linhaProva(p, comLink) {
   info.append(el("h3", {}, p.nome), el("p", { class: "local" }, p.cidade), el("p", { class: "dist" }, p.distancias));
 
   const org = el("p", { class: "extra" });
-  if (p.organizadora) org.textContent = `Organizadora: ${p.organizadora}`;
-  else org.append(el("span", { class: "pendente" }, "Organizadora a identificar"));
-  info.append(org);
+  if (p.organizadora) { org.textContent = `Organizadora: ${p.organizadora}`; info.append(org); }
+  if (p.inscricao_via) info.append(el("p", { class: "extra" }, `Inscrição via ${p.inscricao_via}`));
 
   if (p.observacao) info.append(el("p", { class: "extra" }, p.observacao));
   if (!comLink && p.motivo) info.append(el("p", { class: "extra" }, `Por que está aqui: ${p.motivo}`));
@@ -132,8 +133,9 @@ async function iniciar() {
     const dados = await (await fetch(`dados/${mes}.json`, { cache: "no-store" })).json();
 
     const publicado = dados.status === "publicado";
-    // No modo publicado, só entra prova com organizadora identificada (regra do João)
-    const filtra = lista => publicado ? lista.filter(p => p.organizadora) : lista;
+    // Regra do João: link oficial OU organizadora real com fonte
+    const vale = p => Boolean(p.inscricao) || Boolean(p.organizadora && p.organizadora_fonte);
+    const filtra = lista => lista.filter(vale);
     const secoes = dados.secoes.map(s => ({ ...s, provas: filtra(s.provas) })).filter(s => s.provas.length);
     const aConfirmar = filtra(dados.a_confirmar || []);
 
@@ -150,7 +152,7 @@ async function iniciar() {
     if (!publicado) {
       const av = el("div", { class: "aviso" });
       av.append(el("strong", {}, "Rascunho"),
-        document.createTextNode("As organizadoras ainda estão sendo identificadas. Quando o mês for publicado, prova sem organizadora identificada sai da lista."));
+        document.createTextNode("Esta é uma prévia. As inscrições serão conferidas de novo antes de publicar."));
       document.getElementById("aviso-rascunho").append(av);
     }
 
@@ -171,7 +173,7 @@ async function iniciar() {
       secao(s.id, String(i + 1).padStart(2, "0"), s.titulo, s.provas, true)));
     if (aConfirmar.length) conteudo.append(secao("a-confirmar", "Por último",
       "Inscrição pelo app ou a confirmar", aConfirmar, false,
-      "Estas provas existem, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no app ou no site da organização."));
+      "Estas provas têm organizadora identificada, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no app ou no site da organização."));
     if (!secoes.length && !aConfirmar.length)
       conteudo.append(el("div", { class: "wrap" }, "Nenhuma prova com organizadora confirmada neste mês ainda."));
   } catch (e) {

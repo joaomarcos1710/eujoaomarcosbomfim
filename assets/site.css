@@ -63,7 +63,8 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 /* Avisos */
 .aviso{border:1px solid var(--linha-forte);background:#fff;padding:14px 16px;font-size:15px;margin-top:20px}
 .aviso strong{display:block;margin-bottom:2px}
-.preencher{border:1px dashed var(--linha-forte);padding:14px 16px;color:var(--cinza);font-size:15px}
+/* [PREENCHER]: fica no código para o João ver, mas não aparece no site publicado */
+.preencher{display:none}
 
 /* Lista de provas */
 .provas{list-style:none}
@@ -75,7 +76,7 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 .prova h3{font-size:18px;line-height:1.3;margin:0}
 .prova .local{font-size:15px;margin-top:2px}
 .prova .dist{font-size:15px;margin-top:2px}
-.prova .extra{font-size:14px;color:var(--cinza);margin-top:6px}
+.prova .extra{font-size:15px;color:var(--cinza);margin-top:6px}
 .prova .acoes{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .pendente{font-size:13px;font-weight:600;background:var(--tag);padding:3px 8px}
 
@@ -96,3 +97,46 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 
 .rodape{padding:28px 0 40px;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha)}
 .rodape p+p{margin-top:6px}
+
+/* ---------- Página inicial ---------- */
+.hero{padding:40px 0 48px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.hero .ola{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
+.hero h1{font-size:clamp(68px,13vw,132px);margin-top:10px}
+.hero .papel{font-size:20px;font-weight:600;margin-top:10px}
+.hero .lema{margin-top:10px;font-weight:700;letter-spacing:4px;font-size:14px}
+.hero .apresenta{margin-top:18px;font-size:18px;max-width:520px}
+.hero .acoes-home{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero .redes-mini{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;font-size:15px;font-weight:600}
+.hero .redes-mini a{text-decoration:none;border-bottom:1px solid var(--linha-forte)}
+/* foto com a forma vermelha atrás (forma, nunca fundo inteiro) */
+.retrato{position:relative;max-width:400px;justify-self:end;width:100%}
+.retrato::before{content:"";position:absolute;top:-18px;right:-18px;width:72%;height:88%;background:var(--vermelho);z-index:0}
+.retrato img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .retrato{justify-self:start;max-width:320px;margin:8px 0 0 0}
+  .retrato::before{top:-12px;right:-12px}
+}
+.sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:760px){.sobre{grid-template-columns:1fr}}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.tres .valor{font-family:"League Gothic",Impact,sans-serif;font-size:46px;line-height:1}
+.tres .legenda{font-size:14px;margin-top:4px}
+.tres .fonte{font-size:13px;color:var(--cinza);margin-top:2px}
+.projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.projeto{display:block;text-decoration:none;border:1px solid var(--linha-forte);background:#fff}
+.projeto .capa{background:var(--preto);color:var(--offwhite);padding:22px 18px;min-height:120px;display:flex;align-items:flex-end}
+.projeto .capa .display{font-size:40px}
+.projeto .corpo{padding:14px 18px 18px}
+.projeto .corpo p{font-size:15px}
+.projeto .corpo .ir{margin-top:10px;font-weight:700;font-size:14px}
+.projeto:hover .capa,.projeto:focus-visible .capa{background:#1c1c1e}
+.faixa{background:var(--preto);color:var(--offwhite);padding:44px 0;border-top:0}
+.faixa .rotulo{color:var(--cinza-escuro)}
+.faixa h2{font-size:clamp(44px,9vw,72px);margin:6px 0 12px}
+.faixa .botao{background:var(--offwhite);color:var(--preto);border-color:var(--offwhite)}
+.faixa .botao:hover,.faixa .botao:focus-visible{background:var(--preto);color:var(--offwhite)}
+.faixa .botao.claro{background:transparent;color:var(--offwhite)}
+.faixa .botao.claro:hover{background:var(--offwhite);color:var(--preto)}
+.faixa a{color:var(--offwhite)}

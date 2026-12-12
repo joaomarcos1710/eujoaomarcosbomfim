@@ -14,6 +14,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "7,5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://esportecorrida.com.br/v3/evento.php?evt=2917",
           "conferido_em": "2026-12-11"
         },
@@ -23,6 +24,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "3 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://esportecorrida.com.br/v3/evento.php?evt=2931",
           "conferido_em": "2026-12-11"
         },
@@ -32,6 +34,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "4 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://esportecorrida.com.br/v3/evento.php?evt=2928",
           "conferido_em": "2026-12-11"
         },
@@ -41,6 +44,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.sympla.com.br/evento/2-edicao-errejota-run-quinta-da-boa-vista/3674959",
           "conferido_em": "2026-12-11"
         },
@@ -50,6 +54,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/All+Running+summer+run+musal-88743",
           "conferido_em": "2026-12-11"
         },
@@ -59,6 +64,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km / 10 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/corrida-de-sao-sebastiao-2027-88593",
           "conferido_em": "2026-12-12"
         },
@@ -68,6 +74,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "3 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://esportecorrida.com.br/v3/evento.php?evt=2949",
           "conferido_em": "2026-12-11"
         },
@@ -77,6 +84,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 5 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/corrida-e-caminhada-nostalgia-mickey-e-minnie-steamboat-willie-1928-88273",
           "conferido_em": "2026-12-12"
         },
@@ -86,6 +94,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/verao-carioca-run-2027-88141",
           "conferido_em": "2026-12-11"
         },
@@ -95,6 +104,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "4 km corrida / 3 km caminhada / kids 1,5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/corrida-samba-parque-de-madureira-carnaval-89046",
           "conferido_em": "2026-12-11"
         },
@@ -104,6 +114,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/e-88744",
           "conferido_em": "2026-12-11"
         },
@@ -113,6 +124,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/gratid%C3%A3o+run+5k+-+7%C2%AA+edi%C3%A7%C3%A3o+-+corrida+e+caminhada-88991",
           "conferido_em": "2026-12-11"
         },
@@ -122,6 +134,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "4 km corrida / 4 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.correinscricoes.com.br/eventos/rio-maravilha-etapa-verao-2027-a21e4c",
           "conferido_em": "2026-12-11"
         },
@@ -131,6 +144,7 @@
           "cidade": "Rio de Janeiro/RJ",
           "distancias": "5 km corrida / 5 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://biib.run/race/run-west-zone2027-mendanha-etapa-verao-rio-de-janeiro-brasil-8d",
           "conferido_em": "2026-12-11"
         }
@@ -146,6 +160,7 @@
           "cidade": "Duque de Caxias/RJ",
           "distancias": "5 km corrida / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://esportecorrida.com.br/v3/evento.php?evt=2934",
           "conferido_em": "2026-12-11"
         },
@@ -155,6 +170,7 @@
           "cidade": "Cabo Frio/RJ",
           "distancias": "5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://mi.minhasinscricoes.com.br/Evento/EnergiaemMovimento-EtapaCaboFrio2027",
           "conferido_em": "2026-12-11"
         },
@@ -164,6 +180,7 @@
           "cidade": "Niterói/RJ",
           "distancias": "10 km / 5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/sun-race-niteroi-edicao-10-anos-87669",
           "conferido_em": "2026-12-12"
         },
@@ -173,6 +190,7 @@
           "cidade": "Macaé/RJ",
           "distancias": "5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/alta-fest-2027-89118",
           "conferido_em": "2026-12-11"
         },
@@ -182,6 +200,7 @@
           "cidade": "Niterói/RJ",
           "distancias": "10 km / 5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/corrida-viradouro-2027-87528",
           "conferido_em": "2026-12-11"
         },
@@ -191,6 +210,7 @@
           "cidade": "Duque de Caxias/RJ",
           "distancias": "10 km / 5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/GRANDE+RIO+RUN+-89005",
           "conferido_em": "2026-12-11"
         },
@@ -200,6 +220,7 @@
           "cidade": "Macaé/RJ",
           "distancias": "10 km / 5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/+LIVE+BE+RUN+-+1%C2%AA+ETAPA-86901",
           "conferido_em": "2026-12-11"
         },
@@ -209,6 +230,7 @@
           "cidade": "Niterói/RJ",
           "distancias": "10 km / 5 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/femme-fest-run-86619",
           "conferido_em": "2026-12-12"
         },
@@ -218,6 +240,7 @@
           "cidade": "Angra dos Reis/RJ",
           "distancias": "5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/GYM+RUN+2027-88755",
           "conferido_em": "2026-12-11"
         },
@@ -227,6 +250,7 @@
           "cidade": "São João da Barra/RJ",
           "distancias": "5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/j3-wellness-day-89053",
           "conferido_em": "2026-12-11"
         },
@@ -236,6 +260,7 @@
           "cidade": "Arraial do Cabo/RJ",
           "distancias": "6 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/CORRIDA+SUMMER+NIGHT+RUN+-88555",
           "conferido_em": "2026-12-11"
         }
@@ -251,6 +276,7 @@
           "cidade": "Americana/SP",
           "distancias": "21 km / 10 km / 5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://chelso.com.br/site/meia-maratona-de-americana/",
           "conferido_em": "2026-12-11"
         },
@@ -260,6 +286,7 @@
           "cidade": "São Paulo/SP",
           "distancias": "12 km / 6 km / 3 km caminhada",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://ticketsports.com.br/Evento/88713/Cadastro",
           "conferido_em": "2026-12-11"
         },
@@ -269,10 +296,11 @@
           "cidade": "Ribeirão Preto/SP",
           "distancias": "10 km / 5 km / 3 km caminhada / kids",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/MARATONA+OFICIAL+DE+RIBEIR%C3%83O+PRETO+PIRACANJUBA+PROFORCE+2027-86058",
-          "conferido_em": "2026-12-11",
           "evento": "ribeirao-preto-2027",
-          "observacao": "Evento único de dois dias (sábado 23/01 e domingo 24/01)"
+          "observacao": "Evento único de dois dias (sábado 23/01 e domingo 24/01)",
+          "conferido_em": "2026-12-11"
         },
         {
           "nome": "20ª Meia Maratona Internacional de São Paulo",
@@ -280,6 +308,7 @@
           "cidade": "São Paulo/SP",
           "distancias": "21,097 km / 10 km / 5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.yescom.com.br/meiasp/2027/index.html",
           "conferido_em": "2026-12-11"
         },
@@ -289,6 +318,7 @@
           "cidade": "Holambra/SP",
           "distancias": "10 km / 5 km / 5 km caminhada / 1,5 km caminhada / kids",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/garden-run-corrida-campos-de-flores-88377",
           "conferido_em": "2026-12-11"
         },
@@ -298,10 +328,11 @@
           "cidade": "Ribeirão Preto/SP",
           "distancias": "42 km / 21 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/MARATONA+OFICIAL+DE+RIBEIR%C3%83O+PRETO+PIRACANJUBA+PROFORCE+2027-86058",
-          "conferido_em": "2026-12-11",
           "evento": "ribeirao-preto-2027",
-          "observacao": "Evento único de dois dias (sábado 23/01 e domingo 24/01)"
+          "observacao": "Evento único de dois dias (sábado 23/01 e domingo 24/01)",
+          "conferido_em": "2026-12-11"
         },
         {
           "nome": "XXIX Troféu Cidade de São Paulo Drogasil",
@@ -309,9 +340,10 @@
           "cidade": "São Paulo/SP",
           "distancias": "10 km / 6,1 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.trofeucidadedesaopaulo.com.br",
-          "conferido_em": "2026-12-11",
-          "observacao": "Site oficial, inscrição no próprio site"
+          "observacao": "Site oficial, inscrição no próprio site",
+          "conferido_em": "2026-12-11"
         },
         {
           "nome": "Maratona do Vinho",
@@ -319,6 +351,7 @@
           "cidade": "Bento Gonçalves/RS",
           "distancias": "42 km / 21 km / 7 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.esportif.com.br/evento/MARATONAVINHO",
           "conferido_em": "2026-12-11"
         },
@@ -328,6 +361,7 @@
           "cidade": "Curitiba/PR",
           "distancias": "10 km / 5 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/batel+run+2027-88945",
           "conferido_em": "2026-12-11"
         },
@@ -337,6 +371,7 @@
           "cidade": "Guaratuba/PR",
           "distancias": "10 km / 5 km / kids",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.ticketsports.com.br/e/corridas-sanepar-2027-guaratuba-89103",
           "conferido_em": "2026-12-11"
         },
@@ -346,6 +381,7 @@
           "cidade": "João Pessoa/PB",
           "distancias": "21 km / 10 km / 5 km / kids",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://corridasnarua.com.br/ir/meia-maratona-do-trevo-10-km-joao-pessoa-27D2B3",
           "conferido_em": "2026-12-11"
         }
@@ -361,6 +397,7 @@
           "cidade": "Las Vegas, EUA",
           "distancias": "maratona / meia maratona / 7,02 mi",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://vegasmarathon.com/register",
           "conferido_em": "2026-12-11"
         },
@@ -370,6 +407,7 @@
           "cidade": "Dubai, Emirados Árabes Unidos",
           "distancias": "42,195 km / 10 km / 4 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.dubaimarathon.org/race-info/how-to-register/",
           "conferido_em": "2026-12-11"
         },
@@ -379,6 +417,7 @@
           "cidade": "Tempe, EUA",
           "distancias": "meia maratona / 10 km (5 km no sábado 16/01)",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.runrocknroll.com/events/arizona",
           "conferido_em": "2026-12-11"
         },
@@ -388,6 +427,7 @@
           "cidade": "Baton Rouge, EUA",
           "distancias": "maratona / meia maratona (5 km e Quarter no sábado 16/01)",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://runsignup.com/Race/LA/BatonRouge/TheLouisianaMarathon",
           "conferido_em": "2026-12-11"
         },
@@ -397,6 +437,7 @@
           "cidade": "Puerto Montt, Chile",
           "distancias": "21 km / 10 km / 3 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.21kpuertomontt.cl",
           "conferido_em": "2026-12-11"
         },
@@ -406,6 +447,7 @@
           "cidade": "Ras Al Khaimah, Emirados Árabes Unidos",
           "distancias": "21,1 km / 10 km / 5 km / 2 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://rakhalfmarathon.com/race-info/how-to-register/",
           "conferido_em": "2026-12-11"
         },
@@ -415,9 +457,10 @@
           "cidade": "Funchal, Portugal",
           "distancias": "42,195 km / 21,1 km / 8,3 km",
           "organizadora": null,
+          "organizadora_fonte": null,
           "inscricao": "https://www.madeiramarathon.com",
-          "conferido_em": "2026-12-12",
-          "observacao": "Inscrição pelo botão Registration do site oficial"
+          "observacao": "Inscrição pelo botão Registration do site oficial",
+          "conferido_em": "2026-12-12"
         }
       ]
     }
@@ -429,9 +472,11 @@
       "cidade": "Rio de Janeiro/RJ (Ilha de Paquetá)",
       "distancias": "5 km corrida / 3 km caminhada",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Só o PDF do regulamento foi localizado",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — capital"
+      "secao_origem": "Rio — capital",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Corre Angra",
@@ -439,9 +484,11 @@
       "cidade": "Angra dos Reis/RJ",
       "distancias": "5 km",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": "App TFSports",
       "motivo": "Inscrição pelo app TFSports",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Correr pra Música – Etapa Macaé",
@@ -449,9 +496,11 @@
       "cidade": "Macaé/RJ",
       "distancias": "10 km / 5 km / 2,5 km caminhada",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": "App TFSports",
       "motivo": "Inscrição pelo app TFSports",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Hungara Running – Corrida e Caminhada",
@@ -459,9 +508,11 @@
       "cidade": "Niterói/RJ",
       "distancias": "9 km / 4 km / 2 km caminhada",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": "Ticket Sports",
       "motivo": "Inscrição via Ticket Sports, evento 88711; URL direta não localizada",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Royal Night Run",
@@ -469,9 +520,11 @@
       "cidade": "Três Rios/RJ",
       "distancias": "5 km",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Site do Circuito do Aço, link direto não localizado",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Circuito CPN – Fantasy Run",
@@ -479,9 +532,11 @@
       "cidade": "Niterói/RJ",
       "distancias": "10 km / 5 km / 5 km caminhada / kids",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": "site do Circuito CPN (SiUni)",
       "motivo": "Inscrição no site do Circuito CPN / SiUni",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Circuito Energia em Movimento – Petrópolis",
@@ -489,9 +544,11 @@
       "cidade": "Petrópolis/RJ",
       "distancias": "5 km",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Só a home do circuito foi localizada",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Rio — interior"
+      "secao_origem": "Rio — interior",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Santander Track&Fields Run Series – Shopping Vila Olímpia I",
@@ -499,9 +556,11 @@
       "cidade": "São Paulo/SP",
       "distancias": "21 km / 10 km / 5 km",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": "App TFSports",
       "motivo": "Inscrição só pelo app TFSports",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Brasil"
+      "secao_origem": "Brasil",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Circuito do Sol – São Paulo",
@@ -509,9 +568,11 @@
       "cidade": "São Paulo/SP",
       "distancias": "15 km / 10 km / 5 km (15 km não confirmado em fonte oficial)",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Só a home circuitodosol.com.br",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Brasil"
+      "secao_origem": "Brasil",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "Summer Run 2027 – Palhoça",
@@ -519,9 +580,11 @@
       "cidade": "Palhoça/SC",
       "distancias": "10 km / 5 km / 3 km",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Ticket Sports 88420 só localizado no espelho stag",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Brasil"
+      "secao_origem": "Brasil",
+      "conferido_em": "2026-12-11"
     },
     {
       "nome": "4ª Princesas Run",
@@ -529,9 +592,12 @@
       "cidade": "São Paulo/SP",
       "distancias": "5 km / 5 km caminhada",
       "organizadora": null,
+      "organizadora_fonte": null,
+      "inscricao_via": null,
       "motivo": "Regulamento indica eventiabr.com.br; página Ticket Sports 89090 localizada sem URL de produção confirmada",
-      "conferido_em": "2026-12-11",
-      "secao_origem": "Brasil"
+      "secao_origem": "Brasil",
+      "conferido_em": "2026-12-11"
     }
-  ]
+  ],
+  "regra": "Aparece a prova com link oficial de inscrição OU com organizadora real identificada (com fonte). Plataforma de inscrição não é organizadora: vai em inscricao_via. Decisão do João, 12/12/2026."
 }

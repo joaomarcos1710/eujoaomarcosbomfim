@@ -4,177 +4,122 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>João Marcos | Atleta amador de corrida</title>
-<meta name="description" content="Corredor amador de rua do Rio de Janeiro. Corrida, disciplina e fé, com números reais.">
+<meta name="description" content="Corredor amador de rua do Rio de Janeiro. Calendário de corridas do mês, séries, livro e contato para marcas.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="João Marcos | Atleta amador de corrida">
+<meta property="og:description" content="Calendário de corridas do mês, séries, livro e contato para marcas. CORRIDA • DISCIPLINA • FÉ">
+<meta property="og:image" content="https://joaomarcos1710.github.io/eujoaomarcosbomfim/assets/og.jpg">
+<meta property="og:url" content="https://joaomarcos1710.github.io/eujoaomarcosbomfim/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://joaomarcos1710.github.io/eujoaomarcosbomfim/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  /* Paleta oficial (marca/identidade-visual.md) */
-  :root{
-    --preto:#0B0B0C; --offwhite:#F4F4F1; --vermelho:#E63329;
-    --cinza:#8A8A8A; --azul:#1F6FEB; --linha:#DCDCD7;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--offwhite);color:var(--preto);font:400 18px/1.6 "Hanken Grotesk",system-ui,sans-serif}
-  a{color:inherit}
-  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-  .display{font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;line-height:.9;letter-spacing:.5px}
-  .vermelho{color:var(--vermelho)}
-  .rotulo{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
-
-  /* Topo */
-  header{padding:20px 0;border-bottom:1px solid var(--linha)}
-  header .wrap{display:flex;justify-content:space-between;align-items:center}
-  header nav a{margin-left:20px;font-size:15px;font-weight:600;text-decoration:none}
-  header nav a:hover{color:var(--vermelho)}
-  @media (max-width:560px){header nav{display:none}}
-
-  /* Abertura */
-  .hero{padding:72px 0 64px}
-  .hero h1{font-size:clamp(72px,16vw,168px);line-height:1;margin-top:24px}
-  .assinatura{margin-top:16px;font-weight:700;letter-spacing:4px;font-size:15px}
-  .hero p.lead{margin-top:28px;max-width:560px;font-size:21px}
-  /* Botões principais (no celular é por aqui que se navega, o menu do topo some) */
-  .principais{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .principais .botao{margin-top:0}
-  .principais .botao.claro{background:transparent;color:var(--preto);border:1px solid var(--preto)}
-  .principais .botao.claro:hover{background:var(--preto);color:var(--offwhite)}
-  .destaque-cal{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between}
-
-  section{padding:64px 0;border-top:1px solid var(--linha)}
-  section h2{font-size:clamp(48px,9vw,84px);margin:8px 0 24px}
-
-  /* Sobre */
-  .modalidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:32px}
-  .card{background:#fff;border:1px solid var(--linha);padding:20px}
-  .card .num{font-family:"League Gothic",Impact,sans-serif;font-size:40px;color:var(--vermelho);line-height:1}
-  .card h3{font-size:18px;margin:8px 0 4px}
-  .card p{font-size:15px;color:#3a3a3a}
-
-  /* Temporada (bloco escuro) */
-  .temporada{background:var(--preto);color:var(--offwhite);border-top:0}
-  .temporada .rotulo{color:var(--cinza)}
-  .fases{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;margin-top:32px}
-  .fase{background:#1a1a1c;padding:20px}
-  .fase .display{font-size:34px}
-  .fase p{font-size:15px;color:#c9c9c4;margin-top:6px}
-  .dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:32px}
-  .dado .valor{font-family:"League Gothic",Impact,sans-serif;font-size:48px;color:var(--azul);line-height:1}
-  .dado .legenda{font-size:13px;color:var(--cinza);letter-spacing:1px;text-transform:uppercase}
-
-  /* Livro e contato */
-  .livro{display:flex;gap:32px;flex-wrap:wrap;align-items:center}
-  .livro .texto{flex:1 1 320px}
-  .botao{display:inline-block;margin-top:20px;padding:14px 22px;background:var(--preto);color:var(--offwhite);text-decoration:none;font-weight:700;letter-spacing:1px}
-  .botao:hover{background:var(--vermelho)}
-  .redes{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-  .redes a{display:block;padding:10px 16px;border:1px solid var(--preto);text-decoration:none;font-weight:600}
-  .redes a:hover{background:var(--preto);color:var(--offwhite)}
-  footer{padding:32px 0;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha)}
-  blockquote{font-size:24px;font-weight:600;border-left:4px solid var(--vermelho);padding-left:20px;margin-top:32px;max-width:640px}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
-<header>
+<header class="topo">
   <div class="wrap">
-    <strong>@eujoaomarcosbomfim</strong>
-    <nav><a href="calendario/">Calendário</a><a href="proximas-corridas/">Próximas corridas</a><a href="patrocinio/">Patrocínio</a><a href="conteudo/">Conteúdo</a><a href="redes/">Redes e contato</a></nav>
+    <a class="marca" href="./">@eujoaomarcosbomfim</a>
+    <nav aria-label="Páginas do site">
+      <a href="./" aria-current="page">Início</a>
+      <a href="calendario/">Calendário</a>
+      <a href="proximas-corridas/">Próximas corridas</a>
+      <a href="patrocinio/">Patrocínio</a>
+      <a href="conteudo/">Conteúdo</a>
+      <a href="redes/">Redes e contato</a>
+    </nav>
   </div>
 </header>
 
 <main>
-  <div class="hero">
+  <section class="hero">
     <div class="wrap">
-      <p class="rotulo">Atleta amador de corrida · Rio de Janeiro</p>
-      <h1 class="display">João <span class="vermelho">Marcos</span></h1>
-      <p class="assinatura">CORRIDA • DISCIPLINA • FÉ</p>
-      <p class="lead">Corro meia maratona, treino CrossFit e estou aprendendo a nadar. Aqui eu documento a jornada com números reais, nos dias bons e nos ruins.</p>
-      <div class="principais">
-        <a class="botao" href="calendario/">Calendário de corridas</a>
-        <a class="botao claro" href="proximas-corridas/">Próximas corridas</a>
-        <a class="botao claro" href="patrocinio/">Patrocínio</a>
-        <a class="botao claro" href="conteudo/">Conteúdo</a>
-        <a class="botao claro" href="redes/">Redes e contato</a>
-      </div>
-      <!-- [PREENCHER] Foto real sua aqui (salve em assets/ e use <img src="assets/NOME.jpg" alt="João Marcos correndo">) -->
-    </div>
-  </div>
-
-  <section id="calendario">
-    <div class="wrap destaque-cal">
       <div>
-        <p class="rotulo">Novo todo mês</p>
-        <h2 class="display">Calendário de <span class="vermelho">corridas</span></h2>
-        <p>As provas do mês no Rio, no Brasil e no mundo, cada uma com o link oficial de inscrição.</p>
+        <p class="ola">Olá, eu sou</p>
+        <h1 class="display">João Marcos</h1>
+        <p class="papel">Atleta amador de corrida · Rio de Janeiro</p>
+        <p class="lema">CORRIDA • DISCIPLINA • FÉ</p>
+        <p class="apresenta">Corro meia maratona, treino CrossFit e estou aprendendo a nadar. Aqui eu documento a jornada com números reais, nos dias bons e nos ruins, e todo mês junto as provas de corrida do Rio, do Brasil e do mundo num calendário só.</p>
+        <div class="acoes-home">
+          <a class="botao" href="calendario/">Calendário de corridas</a>
+          <a class="botao claro" href="patrocinio/">Patrocínio</a>
+          <a class="botao claro" href="redes/#contato">Contato</a>
+        </div>
+        <p class="redes-mini">
+          <a href="https://www.instagram.com/eujoaomarcosbomfim/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.youtube.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.strava.com/athletes/26334027" target="_blank" rel="noopener">Strava</a>
+        </p>
       </div>
-      <a class="botao" href="calendario/">Ver as provas do mês</a>
+      <div class="retrato">
+        <img src="assets/joao.jpg" width="880" height="1100" alt="João Marcos de braços cruzados, com relógio de corrida no pulso">
+      </div>
     </div>
-    <!-- [PREENCHER] Outros projetos que você quiser mostrar no portfólio entram aqui -->
   </section>
 
-  <section id="sobre">
+  <section class="bloco" id="sobre">
+    <div class="wrap sobre">
+      <div>
+        <p class="rotulo">Sobre</p>
+        <h2 class="display">Uma jornada real</h2>
+        <p>Não sou atleta profissional nem treinador. Sou um cara que concilia trabalho, família e treino, como a maioria de quem me acompanha. É dessa perspectiva que eu falo.</p>
+        <p>"Não corro para ser melhor que os outros. Corro para ser melhor do que fui ontem."</p>
+      </div>
+      <div>
+        <!-- Números reais e datados. Para atualizar: troque valor, legenda e fonte com a data da coleta. -->
+        <div class="tres">
+          <div><div class="valor">21 km</div><div class="legenda">Meia Maratona do Rio concluída</div><div class="fonte">06/06/2026</div></div>
+          <div><div class="valor">2.140</div><div class="legenda">seguidores no TikTok</div><div class="fonte">Metricool, 27/11/2026</div></div>
+          <div><div class="valor">1.092</div><div class="legenda">seguidores no Instagram</div><div class="fonte">Metricool, 27/11/2026</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="projetos">
     <div class="wrap">
-      <p class="rotulo">01 · Sobre</p>
-      <h2 class="display">Uma jornada <span class="vermelho">real</span></h2>
-      <p>Não sou atleta profissional nem treinador. Sou um cara que concilia trabalho, família e treino, como a maioria de quem me acompanha. É dessa perspectiva que eu falo.</p>
-      <div class="modalidades">
-        <div class="card"><div class="num">01</div><h3>Corrida</h3><p>O centro de tudo. Foco em meia maratona.</p></div>
-        <div class="card"><div class="num">02</div><h3>CrossFit e musculação</h3><p>A base de força que sustenta os quilômetros.</p></div>
-        <div class="card"><div class="num">03</div><h3>Natação</h3><p>A etapa nova. Ainda aprendendo.</p></div>
+      <p class="rotulo">Projetos</p>
+      <h2 class="display">O que eu faço</h2>
+      <div class="projetos">
+        <a class="projeto" href="calendario/">
+          <div class="capa"><span class="display">Calendário de corridas</span></div>
+          <div class="corpo"><p>As provas do mês no Rio, no Brasil e no mundo, cada uma com o link oficial de inscrição.</p><p class="ir">Ver as provas</p></div>
+        </a>
+        <a class="projeto" href="conteudo/">
+          <div class="capa"><span class="display">No meu ritmo</span></div>
+          <div class="corpo"><p>Série para o corredor amador que corre devagar e tem vergonha do próprio pace.</p><p class="ir">Ver as séries</p></div>
+        </a>
+        <a class="projeto" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">
+          <div class="capa"><span class="display">Entre Luzes e Sombras</span></div>
+          <div class="corpo"><p>Meu livro, <em>A Jornada de Lia</em>.</p><p class="ir">Ver na Amazon</p></div>
+        </a>
+        <a class="projeto" href="patrocinio/">
+          <div class="capa"><span class="display">Para marcas</span></div>
+          <div class="corpo"><p>Publicidade, parcerias e vídeos sob demanda, com números de fonte conferida.</p><p class="ir">Ver o mídia kit</p></div>
+        </a>
       </div>
-      <blockquote>"Não corro para ser melhor que os outros. Corro para ser melhor do que fui ontem."</blockquote>
     </div>
   </section>
 
-  <section id="temporada" class="temporada">
+  <section class="faixa" id="contato">
     <div class="wrap">
-      <p class="rotulo">02 · Temporada 1</p>
-      <h2 class="display">O <span class="vermelho">Recomeço</span></h2>
-      <p>Fiquei parado desde setembro. A Temporada 1 é a volta, contada semana a semana no Diário de um Corredor.</p>
-      <div class="fases">
-        <div class="fase"><div class="display">Base</div><p>O retorno. Pace sem filtro.</p></div>
-        <div class="fase"><div class="display">Construção</div><p>Volume, longões e dias ruins.</p></div>
-        <div class="fase"><div class="display">Polimento</div><p>Último treino forte.</p></div>
-        <div class="fase"><div class="display">Largada</div><p>O resultado, com contexto.</p></div>
+      <p class="rotulo">Vamos conversar</p>
+      <h2 class="display">Tem uma ideia para a gente correr junto?</h2>
+      <p>Marcas, convites para provas e parcerias: me chama.</p>
+      <div class="acoes-home" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+        <a class="botao" href="https://www.instagram.com/eujoaomarcosbomfim/" target="_blank" rel="noopener">Mensagem no Instagram</a>
+        <a class="botao claro" href="mailto:joaomarcos1710@proton.me">joaomarcos1710@proton.me</a>
       </div>
-      <!-- Troque "em breve" pelos dados reais quando tiver (ver conteudo/temporada-1-recomeco.md) -->
-      <div class="dados">
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Prova-alvo</div></div>
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Km na temporada</div></div>
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Meta de tempo</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="livro">
-    <div class="wrap livro">
-      <div class="texto">
-        <p class="rotulo">03 · Além da corrida</p>
-        <h2 class="display">Entre Luzes <span class="vermelho">e Sombras</span></h2>
-        <p>Também escrevo. <em>Entre Luzes e Sombras: A Jornada de Lia</em> é o meu livro.</p>
-        <a class="botao" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">Ver na Amazon</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="contato">
-    <div class="wrap">
-      <p class="rotulo">04 · Acompanhe</p>
-      <h2 class="display">Vem <span class="vermelho">junto</span></h2>
-      <ul class="redes">
-        <li><a href="https://instagram.com/eujoaomarcosbomfim" target="_blank" rel="noopener">Instagram</a></li>
-        <!-- Atualize os links abaixo se o @ mudar também nessas redes -->
-        <li><a href="https://youtube.com/@bomfim1710" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://tiktok.com/@bomfim1710" target="_blank" rel="noopener">TikTok</a></li>
-        <li><a href="https://threads.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">Threads</a></li>
-      </ul>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">João Marcos · CORRIDA • DISCIPLINA • FÉ · Não é sobre chegar primeiro. É sobre continuar evoluindo.</div>
+<footer class="rodape">
+  <div class="wrap"><p>João Marcos · CORRIDA • DISCIPLINA • FÉ · Não é sobre chegar primeiro. É sobre continuar evoluindo.</p></div>
 </footer>
 
 </body>
