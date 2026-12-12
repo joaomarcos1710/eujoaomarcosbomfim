@@ -1,0 +1,95 @@
+/* Estilo das páginas internas do site (calendário, próximas corridas, patrocínio, conteúdo).
+   Paleta e fontes do design system "João Marcos — Sistema de Marca" (decidido em 12/12/2026).
+   Regras: um destaque vermelho por tela, nunca gradiente, nunca vermelho como fundo inteiro. */
+:root{
+  --preto:#0B0B0C;
+  --offwhite:#F4F4F1;
+  --vermelho:#E63329;        /* destaque grande (títulos) */
+  --vermelho-texto:#C72A16;  /* vermelho em texto pequeno */
+  --cinza:#6B6B68;           /* texto secundário em fundo claro */
+  --cinza-escuro:#8A8A8A;    /* texto secundário em fundo escuro */
+  --tag:#FBE2DE;             /* fundo de etiquetas */
+  --linha:#E4E4E2;           /* só divisórias */
+  --linha-forte:#A9A8A4;     /* só divisórias */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--offwhite);color:var(--preto);font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.display{font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:.5px;font-weight:400}
+.vermelho{color:var(--vermelho)}
+.rotulo{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Topo com navegação */
+.topo{border-bottom:1px solid var(--linha);background:var(--offwhite);position:sticky;top:0;z-index:10}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.topo .marca{font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap}
+.topo nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.topo nav::-webkit-scrollbar{display:none}
+.topo nav a{font-size:14px;font-weight:600;text-decoration:none;padding:6px 10px;white-space:nowrap}
+.topo nav a[aria-current="page"]{border-bottom:2px solid var(--preto)}
+@media (max-width:640px){
+  .topo .wrap{flex-direction:column;align-items:flex-start;gap:6px}
+  .topo nav{width:100%;margin-left:-10px}
+}
+
+/* Abertura de cada página */
+.abertura{padding:44px 0 28px}
+.abertura h1{font-size:clamp(56px,14vw,112px);margin-top:12px}
+.abertura .sub{margin-top:14px;font-size:19px;max-width:620px}
+.abertura .meta{margin-top:10px;font-size:15px;color:var(--cinza)}
+
+section.bloco{padding:36px 0;border-top:1px solid var(--linha)}
+section.bloco h2{font-size:clamp(40px,9vw,64px);margin:6px 0 18px}
+section.bloco h3{font-size:18px;margin:18px 0 6px}
+section.bloco p+p{margin-top:12px}
+
+/* Botões */
+.botao{display:inline-block;padding:13px 20px;background:var(--preto);color:var(--offwhite);text-decoration:none;font-weight:700;letter-spacing:.5px;border:1px solid var(--preto)}
+.botao:hover,.botao:focus-visible{background:var(--offwhite);color:var(--preto)}
+.botao.claro{background:transparent;color:var(--preto)}
+.botao.claro:hover,.botao.claro:focus-visible{background:var(--preto);color:var(--offwhite)}
+.botao.pequeno{padding:9px 14px;font-size:14px}
+a:focus-visible,.botao:focus-visible{outline:3px solid var(--vermelho-texto);outline-offset:2px}
+
+/* Etiquetas e índice */
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;list-style:none}
+.tag{display:inline-block;background:var(--tag);color:var(--preto);font-size:14px;font-weight:600;padding:6px 12px;text-decoration:none}
+a.tag:hover{background:var(--preto);color:var(--offwhite)}
+
+/* Avisos */
+.aviso{border:1px solid var(--linha-forte);background:#fff;padding:14px 16px;font-size:15px;margin-top:20px}
+.aviso strong{display:block;margin-bottom:2px}
+.preencher{border:1px dashed var(--linha-forte);padding:14px 16px;color:var(--cinza);font-size:15px}
+
+/* Lista de provas */
+.provas{list-style:none}
+.prova{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--linha)}
+.prova:first-child{border-top:0}
+.data{text-align:center}
+.data .dia{font-family:"League Gothic",Impact,sans-serif;font-size:44px;line-height:1}
+.data .semana{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cinza)}
+.prova h3{font-size:18px;line-height:1.3;margin:0}
+.prova .local{font-size:15px;margin-top:2px}
+.prova .dist{font-size:15px;margin-top:2px}
+.prova .extra{font-size:14px;color:var(--cinza);margin-top:6px}
+.prova .acoes{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pendente{font-size:13px;font-weight:600;background:var(--tag);padding:3px 8px}
+
+/* Grade de números (patrocínio) */
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin-top:8px}
+.numero{background:var(--preto);color:var(--offwhite);padding:18px}
+.numero .valor{font-family:"League Gothic",Impact,sans-serif;font-size:48px;line-height:1}
+.numero .legenda{font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--cinza-escuro);margin-top:4px}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.cartao{border:1px solid var(--linha-forte);padding:18px;background:#fff}
+.cartao .num{font-family:"League Gothic",Impact,sans-serif;font-size:34px;line-height:1}
+.cartao h3{margin:6px 0 6px}
+.cartao ul{padding-left:18px;font-size:15px}
+.cartao p{font-size:15px}
+
+.rodape{padding:28px 0 40px;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha)}
+.rodape p+p{margin-top:6px}

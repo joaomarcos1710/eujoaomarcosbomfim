@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário de corridas | João Marcos</title>
+<meta name="description" content="Provas de corrida de rua do mês no Rio, no Brasil e no mundo, com o link oficial de inscrição de cada uma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="../">@eujoaomarcosbomfim</a>
+    <nav aria-label="Páginas do site">
+      <a href="../">Início</a>
+      <a href="./" aria-current="page">Calendário</a>
+      <a href="../proximas-corridas/">Próximas corridas</a>
+      <a href="../patrocinio/">Patrocínio</a>
+      <a href="../conteudo/">Conteúdo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="abertura">
+    <div class="wrap">
+      <p class="rotulo">Rio · Brasil · Mundo</p>
+      <h1 class="display">Calendário de <span class="vermelho">corridas</span></h1>
+      <p class="sub" id="mes-titulo">Carregando o mês…</p>
+      <p class="meta" id="resumo"></p>
+      <div id="aviso-rascunho"></div>
+      <nav aria-label="Seções do calendário"><ul class="tags" id="indice"></ul></nav>
+    </div>
+  </div>
+
+  <div id="conteudo">
+    <noscript>
+      <div class="wrap"><p class="aviso">Esta página precisa de JavaScript ligado para mostrar as provas.</p></div>
+    </noscript>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p id="nota-rodape">Informações sujeitas a alteração. Confira data, horário, preço e regras no regulamento oficial de cada prova antes de se inscrever.</p>
+    <p>João Marcos · CORRIDA • DISCIPLINA • FÉ</p>
+  </div>
+</footer>
+
+<script>
+/*
+  Como esta página funciona
+  - Os dados de cada mês ficam em calendario/dados/AAAA-MM.json (ex.: 2027-01.json).
+  - calendario/dados/indice.json diz qual mês abrir ("atual").
+  - Para abrir outro mês: calendario/?mes=2027-02
+  - Regra do João: prova sem organizadora identificada não entra.
+    Enquanto o mês está com "status": "rascunho", tudo aparece com o aviso "organizadora a identificar".
+    Quando o mês passa para "status": "publicado", a página esconde sozinha as provas sem organizadora.
+*/
+const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+
+// "2027-01-20" -> { dia: "20", semana: "qua", br: "20/01/2027" }, sem depender do fuso do celular
+function lerData(iso) {
+  const [a, m, d] = iso.split("-").map(Number);
+  const dt = new Date(Date.UTC(a, m - 1, d));
+  return { dia: String(d).padStart(2, "0"), semana: SEMANA[dt.getUTCDay()],
+           br: `${String(d).padStart(2, "0")}/${String(m).padStart(2, "0")}/${a}` };
+}
+
+// Cria um elemento com texto (textContent evita que qualquer texto do JSON vire HTML)
+function el(tag, attrs = {}, texto) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (texto !== undefined) e.textContent = texto;
+  return e;
+}
+
+function linhaProva(p, comLink) {
+  const li = el("li", { class: "prova" });
+  const d = lerData(p.data);
+  const data = el("div", { class: "data" });
+  data.append(el("div", { class: "dia" }, d.dia), el("div", { class: "semana" }, d.semana));
+  data.append(el("span", { class: "sr-only" }, d.br));
+
+  const info = el("div");
+  info.append(el("h3", {}, p.nome), el("p", { class: "local" }, p.cidade), el("p", { class: "dist" }, p.distancias));
+
+  const org = el("p", { class: "extra" });
+  if (p.organizadora) org.textContent = `Organizadora: ${p.organizadora}`;
+  else org.append(el("span", { class: "pendente" }, "Organizadora a identificar"));
+  info.append(org);
+
+  if (p.observacao) info.append(el("p", { class: "extra" }, p.observacao));
+  if (!comLink && p.motivo) info.append(el("p", { class: "extra" }, `Por que está aqui: ${p.motivo}`));
+
+  const acoes = el("div", { class: "acoes" });
+  if (comLink && p.inscricao) {
+    const a = el("a", { class: "botao pequeno", href: p.inscricao, target: "_blank", rel: "noopener",
+                         "aria-label": `Inscrição oficial: ${p.nome}` }, "Inscrição oficial");
+    acoes.append(a);
+  }
+  acoes.append(el("span", { class: "extra" }, `Conferido em ${lerData(p.conferido_em).br}`));
+  info.append(acoes);
+
+  li.append(data, info);
+  return li;
+}
+
+function secao(id, rotulo, titulo, provas, comLink, intro) {
+  const s = el("section", { class: "bloco", id });
+  const w = el("div", { class: "wrap" });
+  w.append(el("p", { class: "rotulo" }, rotulo), el("h2", { class: "display" }, titulo));
+  if (intro) w.append(el("p", {}, intro));
+  const ul = el("ul", { class: "provas" });
+  [...provas].sort((a, b) => a.data.localeCompare(b.data)).forEach(p => ul.append(linhaProva(p, comLink)));
+  w.append(ul);
+  s.append(w);
+  return s;
+}
+
+async function iniciar() {
+  const conteudo = document.getElementById("conteudo");
+  try {
+    const indice = await (await fetch("dados/indice.json", { cache: "no-store" })).json();
+    const pedido = new URLSearchParams(location.search).get("mes");
+    const mes = indice.meses.some(m => m.id === pedido) ? pedido : indice.atual;
+    const dados = await (await fetch(`dados/${mes}.json`, { cache: "no-store" })).json();
+
+    const publicado = dados.status === "publicado";
+    // No modo publicado, só entra prova com organizadora identificada (regra do João)
+    const filtra = lista => publicado ? lista.filter(p => p.organizadora) : lista;
+    const secoes = dados.secoes.map(s => ({ ...s, provas: filtra(s.provas) })).filter(s => s.provas.length);
+    const aConfirmar = filtra(dados.a_confirmar || []);
+
+    document.title = `Calendário de corridas · ${dados.titulo} | João Marcos`;
+    document.getElementById("mes-titulo").textContent = dados.titulo;
+    if (dados.nota) document.getElementById("nota-rodape").textContent = dados.nota;
+
+    // Conta eventos, não linhas: um evento de dois dias (campo "evento") conta uma vez
+    const eventos = new Set(secoes.flatMap(s => s.provas.map(p => p.evento || p.nome)));
+    const partes = [`${eventos.size} eventos com link oficial de inscrição`];
+    if (aConfirmar.length) partes.push(`${aConfirmar.length} a confirmar`);
+    if (eventos.size || aConfirmar.length) document.getElementById("resumo").textContent = partes.join(" · ");
+
+    if (!publicado) {
+      const av = el("div", { class: "aviso" });
+      av.append(el("strong", {}, "Rascunho"),
+        document.createTextNode("As organizadoras ainda estão sendo identificadas. Quando o mês for publicado, prova sem organizadora identificada sai da lista."));
+      document.getElementById("aviso-rascunho").append(av);
+    }
+
+    const indiceEl = document.getElementById("indice");
+    secoes.forEach(s => {
+      const li = el("li");
+      li.append(el("a", { class: "tag", href: `#${s.id}` }, `${s.titulo} (${s.provas.length})`));
+      indiceEl.append(li);
+    });
+    if (aConfirmar.length) {
+      const li = el("li");
+      li.append(el("a", { class: "tag", href: "#a-confirmar" }, `A confirmar (${aConfirmar.length})`));
+      indiceEl.append(li);
+    }
+
+    conteudo.innerHTML = "";
+    secoes.forEach((s, i) => conteudo.append(
+      secao(s.id, String(i + 1).padStart(2, "0"), s.titulo, s.provas, true)));
+    if (aConfirmar.length) conteudo.append(secao("a-confirmar", "Por último",
+      "Inscrição pelo app ou a confirmar", aConfirmar, false,
+      "Estas provas existem, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no app ou no site da organização."));
+    if (!secoes.length && !aConfirmar.length)
+      conteudo.append(el("div", { class: "wrap" }, "Nenhuma prova com organizadora confirmada neste mês ainda."));
+  } catch (e) {
+    conteudo.innerHTML = "";
+    const w = el("div", { class: "wrap" });
+    w.append(el("p", { class: "aviso" }, "Não foi possível carregar as provas agora. Tente de novo em instantes."));
+    conteudo.append(w);
+    console.error(e);
+  }
+}
+iniciar();
+</script>
+</body>
+</html>

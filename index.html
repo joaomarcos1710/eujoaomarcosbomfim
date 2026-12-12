@@ -34,6 +34,12 @@
   .hero h1{font-size:clamp(72px,16vw,168px);line-height:1;margin-top:24px}
   .assinatura{margin-top:16px;font-weight:700;letter-spacing:4px;font-size:15px}
   .hero p.lead{margin-top:28px;max-width:560px;font-size:21px}
+  /* Botões principais (no celular é por aqui que se navega, o menu do topo some) */
+  .principais{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .principais .botao{margin-top:0}
+  .principais .botao.claro{background:transparent;color:var(--preto);border:1px solid var(--preto)}
+  .principais .botao.claro:hover{background:var(--preto);color:var(--offwhite)}
+  .destaque-cal{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between}
 
   section{padding:64px 0;border-top:1px solid var(--linha)}
   section h2{font-size:clamp(48px,9vw,84px);margin:8px 0 24px}
@@ -73,7 +79,7 @@
 <header>
   <div class="wrap">
     <strong>@eujoaomarcosbomfim</strong>
-    <nav><a href="#sobre">Sobre</a><a href="#temporada">Temporada</a><a href="#contato">Contato</a></nav>
+    <nav><a href="calendario/">Calendário</a><a href="proximas-corridas/">Próximas corridas</a><a href="patrocinio/">Patrocínio</a><a href="conteudo/">Conteúdo</a></nav>
   </div>
 </header>
 
@@ -84,8 +90,27 @@
       <h1 class="display">João <span class="vermelho">Marcos</span></h1>
       <p class="assinatura">CORRIDA • DISCIPLINA • FÉ</p>
       <p class="lead">Corro meia maratona, treino CrossFit e estou aprendendo a nadar. Aqui eu documento a jornada com números reais, nos dias bons e nos ruins.</p>
+      <div class="principais">
+        <a class="botao" href="calendario/">Calendário de corridas</a>
+        <a class="botao claro" href="proximas-corridas/">Próximas corridas</a>
+        <a class="botao claro" href="patrocinio/">Patrocínio</a>
+        <a class="botao claro" href="conteudo/">Conteúdo</a>
+      </div>
+      <!-- [PREENCHER] Foto real sua aqui (salve em assets/ e use <img src="assets/NOME.jpg" alt="João Marcos correndo">) -->
     </div>
   </div>
+
+  <section id="calendario">
+    <div class="wrap destaque-cal">
+      <div>
+        <p class="rotulo">Novo todo mês</p>
+        <h2 class="display">Calendário de <span class="vermelho">corridas</span></h2>
+        <p>As provas do mês no Rio, no Brasil e no mundo, cada uma com o link oficial de inscrição.</p>
+      </div>
+      <a class="botao" href="calendario/">Ver as provas do mês</a>
+    </div>
+    <!-- [PREENCHER] Outros projetos que você quiser mostrar no portfólio entram aqui -->
+  </section>
 
   <section id="sobre">
     <div class="wrap">

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<title>Próximas corridas | João Marcos</title>
+<meta name="description" content="As próximas provas que o João Marcos vai correr.">
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="../">@eujoaomarcosbomfim</a>
+    <nav aria-label="Páginas do site">
+      <a href="../">Início</a>
+      <a href="../calendario/">Calendário</a>
+      <a href="../proximas-corridas/" aria-current="page">Próximas corridas</a>
+      <a href="../patrocinio/">Patrocínio</a>
+      <a href="../conteudo/">Conteúdo</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="abertura">
+    <div class="wrap">
+      <p class="rotulo">Onde eu vou largar</p>
+      <h1 class="display">Próximas <span class="vermelho">corridas</span></h1>
+      <p class="sub">As provas que eu confirmei que vou correr. Se você também vai, me chama no Instagram.</p>
+    </div>
+  </div>
+  <section class="bloco">
+    <div class="wrap">
+      <ul class="provas" id="lista"></ul>
+      <p class="preencher" id="vazio" hidden>Em breve. As próximas provas entram aqui quando eu confirmar a inscrição.</p>
+    </div>
+  </section>
+</main>
+<footer class="rodape">
+  <div class="wrap"><p>João Marcos · CORRIDA • DISCIPLINA • FÉ</p></div>
+</footer>
+<script>
+/*
+  As provas desta página ficam em proximas-corridas/dados.json.
+  Cada prova é um bloco assim (copie, cole dentro de "provas" e troque os dados):
+    { "nome": "Nome oficial da prova", "data": "2027-03-07", "cidade": "Cidade/UF",
+      "distancia": "21 km", "link": "https://site-oficial-da-prova", "meta": "opcional" }
+  Só entra prova que você decidir mostrar. Lista vazia = aparece "Em breve".
+*/
+const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+function el(tag, attrs = {}, texto) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (texto !== undefined) e.textContent = texto;
+  return e;
+}
+fetch("dados.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  const lista = document.getElementById("lista");
+  const provas = (d.provas || []).sort((a, b) => a.data.localeCompare(b.data));
+  if (!provas.length) { document.getElementById("vazio").hidden = false; return; }
+  provas.forEach(p => {
+    const [a, m, dia] = p.data.split("-").map(Number);
+    const sem = SEMANA[new Date(Date.UTC(a, m - 1, dia)).getUTCDay()];
+    const li = el("li", { class: "prova" });
+    const data = el("div", { class: "data" });
+    data.append(el("div", { class: "dia" }, String(dia).padStart(2, "0")),
+                el("div", { class: "semana" }, sem),
+                el("div", { class: "semana" }, `${String(m).padStart(2, "0")}/${a}`));
+    const info = el("div");
+    info.append(el("h3", {}, p.nome), el("p", { class: "local" }, p.cidade), el("p", { class: "dist" }, p.distancia));
+    if (p.meta) info.append(el("p", { class: "extra" }, p.meta));
+    if (p.link) {
+      const ac = el("div", { class: "acoes" });
+      ac.append(el("a", { class: "botao pequeno claro", href: p.link, target: "_blank", rel: "noopener" }, "Site oficial da prova"));
+      info.append(ac);
+    }
+    li.append(data, info);
+    lista.append(li);
+  });
+}).catch(() => { document.getElementById("vazio").hidden = false; });
+</script>
+</body>
+</html>
