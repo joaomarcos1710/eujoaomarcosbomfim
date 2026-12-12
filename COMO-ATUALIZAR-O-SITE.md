@@ -20,6 +20,7 @@ Onde aparecer `[PREENCHER]` (sempre dentro de um comentário `<!-- -->`), o dado
 | Instagram | https://www.instagram.com/eujoaomarcosbomfim/ |
 | TikTok | https://www.tiktok.com/@eujoaomarcosbomfim |
 | YouTube | https://www.youtube.com/@eujoaomarcosbomfim |
+| Facebook | https://www.facebook.com/eujoaomarcosbomfim |
 | Threads | https://www.threads.com/@eujoaomarcosbomfim |
 | Strava | https://www.strava.com/athletes/26334027 |
 

@@ -176,3 +176,12 @@ button.botao{font:inherit;font-weight:700;cursor:pointer}
 
 /* Seleção de texto na cor da marca */
 ::selection{background:#FBE2DE;color:#0B0B0C}
+
+/* Ícones das redes (Simple Icons, CC0), em uma cor só: herdam a cor do texto */
+.redes-icones{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.redes-icones .icone{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:var(--preto);border:1px solid var(--linha-forte);text-decoration:none}
+.redes-icones .icone svg{width:20px;height:20px;fill:currentColor}
+.redes-icones .icone:hover,.redes-icones .icone:focus-visible{background:var(--preto);color:var(--offwhite);border-color:var(--preto)}
+.rodape .rodape-icones{margin-bottom:14px}
+.com-icone{display:flex;align-items:center;gap:8px}
+.com-icone svg{width:20px;height:20px;fill:currentColor;flex:none}
