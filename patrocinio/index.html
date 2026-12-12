@@ -41,6 +41,7 @@
         <div class="acoes-home">
           <a class="botao" href="#parceria">Como trabalhar juntos</a>
           <a class="botao claro" href="#contato">Falar comigo</a>
+          <button type="button" class="botao claro" onclick="window.print()">Salvar PDF</button>
         </div>
       </div>
       <div class="retrato">
@@ -115,6 +116,12 @@
       <!-- Decisão do João (12/12/2026): sem cotas nem regras fixas de patrocínio. Cada parceria é combinada com a marca. -->
       <p>Não tenho pacote fechado. Cada parceria é combinada com a marca, do jeito que fizer sentido para os dois lados.</p>
       <p>Alguns caminhos possíveis: conteúdo no Instagram, no TikTok e no YouTube, o produto na minha rotina de treino e nas provas, presença no calendário de corridas do mês ou vídeos para a marca publicar nos próprios canais.</p>
+      <h3>O que a marca recebe</h3>
+      <ul style="padding-left:18px;font-size:16px">
+        <li>A marca no conteúdo de quem corre de verdade, com treino, prova e rotina reais.</li>
+        <li>Espaço no calendário de corridas, um serviço que as pessoas salvam e voltam a consultar.</li>
+        <li>Os links de cada publicação e as métricas das próprias redes ao fim da parceria.</li>
+      </ul>
     </div>
   </section>
 
@@ -137,8 +144,9 @@
       <h2 class="display">Fale comigo</h2>
       <p>Para marcas, parcerias e convites.</p>
       <div class="acoes-home" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
-        <a class="botao" href="https://www.instagram.com/eujoaomarcosbomfim/" target="_blank" rel="noopener">Mensagem no Instagram</a>
+        <a class="botao cta" href="https://www.instagram.com/eujoaomarcosbomfim/" target="_blank" rel="noopener">Mensagem no Instagram</a>
         <a class="botao claro" href="mailto:joaomarcos1710@proton.me">joaomarcos1710@proton.me</a>
+        <button type="button" class="botao claro" data-copiar="joaomarcos1710@proton.me">Copiar e-mail</button>
       </div>
       <!-- [PREENCHER] Quando tiver o PDF do mídia kit, salve em assets/ e coloque o botão aqui. WhatsApp só se o João decidir publicar. -->
     </div>
@@ -167,5 +175,6 @@
   }).catch(()=>{document.getElementById("temporada-vazia").hidden=false;});
 })();
 </script>
+<script src="../assets/copiar.js"></script>
 </body>
 </html>

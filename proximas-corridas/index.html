@@ -39,6 +39,13 @@
       <p class="aviso" id="vazio" hidden>Em breve. As próximas provas entram aqui quando eu confirmar a inscrição.</p>
     </div>
   </section>
+  <section class="bloco" id="progressao" hidden>
+    <div class="wrap">
+      <p class="rotulo">Progressão</p>
+      <h2 class="display">Onde estou e aonde vou</h2>
+      <div class="tres" id="progressao-itens"></div>
+    </div>
+  </section>
 </main>
 <footer class="rodape">
   <div class="wrap"><p>João Marcos · CORRIDA • DISCIPLINA • FÉ</p></div>
@@ -50,6 +57,13 @@
     { "nome": "Nome oficial da prova", "data": "2027-03-07", "cidade": "Cidade/UF",
       "distancia": "21 km", "link": "https://site-oficial-da-prova", "meta": "opcional" }
   Só entra prova que você decidir mostrar. Lista vazia = aparece "Em breve".
+  Progressão: fica escondida enquanto "progressao" for null. Quando houver marca e meta reais:
+    "progressao": [
+      { "rotulo": "Marca atual na meia", "valor": "1h59m00", "fonte": "Resultado oficial, Meia do Rio, 06/06/2026" },
+      { "rotulo": "Meta intermediária", "valor": "...", "fonte": "..." },
+      { "rotulo": "Meta do ciclo", "valor": "...", "fonte": "..." }
+    ]
+  (os valores acima são só o formato: troque pelos seus, com fonte.)
 */
 const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 function el(tag, attrs = {}, texto) {
@@ -59,6 +73,15 @@ function el(tag, attrs = {}, texto) {
   return e;
 }
 fetch("dados.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  if (Array.isArray(d.progressao) && d.progressao.length) {
+    const box = document.getElementById("progressao-itens");
+    d.progressao.forEach(x => {
+      const c = el("div");
+      c.append(el("div", { class: "valor" }, x.valor), el("div", { class: "legenda" }, x.rotulo), el("div", { class: "fonte" }, x.fonte || ""));
+      box.append(c);
+    });
+    document.getElementById("progressao").hidden = false;
+  }
   const lista = document.getElementById("lista");
   const provas = (d.provas || []).sort((a, b) => a.data.localeCompare(b.data));
   if (!provas.length) { document.getElementById("vazio").hidden = false; return; }

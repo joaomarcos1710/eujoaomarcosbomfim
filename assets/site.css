@@ -144,3 +144,32 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 /* Passos (patrocínio: como funciona) */
 .passos{padding-left:22px;display:grid;gap:10px;font-size:17px}
 .passos strong{font-weight:700}
+
+/* Filtros do calendário */
+.filtros{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:20px}
+.filtros label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--cinza)}
+.filtros input,.filtros select{font:inherit;font-size:16px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--preto);background:#fff;border:1px solid var(--linha-forte);padding:10px 12px;min-height:44px;border-radius:0}
+.filtros input:focus-visible,.filtros select:focus-visible{outline:3px solid var(--vermelho-texto);outline-offset:1px}
+@media (max-width:640px){.filtros{grid-template-columns:1fr 1fr}.filtros label:first-child{grid-column:1/-1}}
+button.botao{font:inherit;font-weight:700;cursor:pointer}
+
+/* Faixa preta entre números e projetos (página inicial) */
+.ticker{background:var(--preto);color:var(--offwhite);padding:14px 0;font-family:"League Gothic",Impact,sans-serif;font-size:24px;letter-spacing:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Botão de ação principal em vermelho: usar um por tela, numa tela sem outro vermelho */
+.botao.cta,.faixa .botao.cta{background:var(--vermelho);border-color:var(--vermelho);color:#fff}
+.botao.cta:hover,.botao.cta:focus-visible,.faixa .botao.cta:hover{background:var(--offwhite);border-color:var(--offwhite);color:var(--preto)}
+.ficha{font-size:14px;margin-top:10px;color:var(--cinza)}
+.ficha strong{color:var(--preto)}
+
+/* Versão para imprimir ou salvar em PDF (botão Salvar PDF do patrocínio) */
+@media print{
+  .topo,.rodape,.acoes-home,button,.ticker{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .faixa{background:#fff;color:var(--preto)}
+  .faixa a{color:var(--preto)}
+  .numero{background:#fff;color:var(--preto);border:1px solid var(--linha-forte)}
+  .retrato::before{display:none}
+  .hero .wrap{grid-template-columns:2fr 1fr}
+  section.bloco,.faixa{break-inside:avoid;padding:16px 0}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:10pt;color:var(--cinza)}
+}

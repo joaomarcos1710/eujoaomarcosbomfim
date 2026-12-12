@@ -36,6 +36,16 @@
       <p class="meta" id="resumo"></p>
       <div id="aviso-rascunho"></div>
       <nav aria-label="Seções do calendário"><ul class="tags" id="indice"></ul></nav>
+      <form class="filtros" id="filtros" role="search" onsubmit="return false">
+        <label><span>Buscar</span><input type="search" id="f-texto" placeholder="Nome da prova ou cidade" autocomplete="off"></label>
+        <label><span>Região</span><select id="f-regiao">
+          <option value="">Todas</option><option value="rio-capital">Rio, capital</option><option value="rio-interior">Interior do RJ</option><option value="brasil">Brasil</option><option value="mundo">Mundo</option>
+        </select></label>
+        <label><span>Distância</span><select id="f-dist">
+          <option value="">Todas</option><option value="ate5">Até 5 km</option><option value="6a15">6 a 15 km</option><option value="meia">Meia maratona</option><option value="maratona">Maratona</option>
+        </select></label>
+      </form>
+      <p class="meta" id="contador" aria-live="polite"></p>
     </div>
   </div>
 
@@ -44,6 +54,17 @@
       <div class="wrap"><p class="aviso">Esta página precisa de JavaScript ligado para mostrar as provas.</p></div>
     </noscript>
   </div>
+  <section class="bloco" id="faltou">
+    <div class="wrap">
+      <p class="rotulo">Ajude a completar</p>
+      <h2 class="display">Faltou alguma prova?</h2>
+      <p>Manda o nome da prova e o link oficial da inscrição. Eu confiro na fonte antes de colocar no calendário.</p>
+      <p style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <a class="botao pequeno" href="mailto:joaomarcos1710@proton.me?subject=Faltou%20uma%20prova%20no%20calend%C3%A1rio">Mandar por e-mail</a>
+        <button type="button" class="botao pequeno claro" data-copiar="joaomarcos1710@proton.me">Copiar e-mail</button>
+      </p>
+    </div>
+  </section>
 </main>
 
 <footer class="rodape">
@@ -124,6 +145,25 @@ function secao(id, rotulo, titulo, provas, comLink, intro) {
   return s;
 }
 
+// Distância: lê o texto de "distancias" e devolve as faixas que a prova tem
+function faixas(txt) {
+  let t = (txt || "").toLowerCase();
+  const f = new Set();
+  if (/meia[ -]maratona|half/.test(t)) f.add("meia");
+  t = t.replace(/meia[ -]maratona/g, "");
+  if (/maratona|marathon/.test(t)) f.add("maratona");
+  for (const m of t.matchAll(/(\d+(?:,\d+)?)\s*(km|mi)\b/g)) {
+    let km = parseFloat(m[1].replace(",", "."));
+    if (m[2] === "mi") km *= 1.609;
+    if (km <= 5) f.add("ate5"); else if (km <= 15) f.add("6a15");
+    else if (km < 30) f.add("meia"); else f.add("maratona");
+  }
+  return f;
+}
+// Para a busca: sem acento e em minúsculas
+const plano = x => (x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const ORIGEM = { "Rio — capital": "rio-capital", "Rio — interior": "rio-interior", "Brasil": "brasil", "Mundo": "mundo" };
+
 async function iniciar() {
   const conteudo = document.getElementById("conteudo");
   try {
@@ -135,19 +175,19 @@ async function iniciar() {
     const publicado = dados.status === "publicado";
     // Regra do João: link oficial OU organizadora real com fonte
     const vale = p => Boolean(p.inscricao) || Boolean(p.organizadora && p.organizadora_fonte);
-    const filtra = lista => lista.filter(vale);
-    const secoes = dados.secoes.map(s => ({ ...s, provas: filtra(s.provas) })).filter(s => s.provas.length);
-    const aConfirmar = filtra(dados.a_confirmar || []);
+    const todasSecoes = dados.secoes.map(s => ({ ...s, provas: s.provas.filter(vale) }));
+    const todasConfirmar = (dados.a_confirmar || []).filter(vale).map(p => ({ ...p, regiao: ORIGEM[p.secao_origem] || "" }));
+    const total = todasSecoes.reduce((n, s) => n + s.provas.length, 0) + todasConfirmar.length;
 
     document.title = `Calendário de corridas · ${dados.titulo} | João Marcos`;
     document.getElementById("mes-titulo").textContent = dados.titulo;
     if (dados.nota) document.getElementById("nota-rodape").textContent = dados.nota;
 
     // Conta eventos, não linhas: um evento de dois dias (campo "evento") conta uma vez
-    const eventos = new Set(secoes.flatMap(s => s.provas.map(p => p.evento || p.nome)));
+    const eventos = new Set(todasSecoes.flatMap(s => s.provas.map(p => p.evento || p.nome)));
     const partes = [`${eventos.size} eventos com link oficial de inscrição`];
-    if (aConfirmar.length) partes.push(`${aConfirmar.length} a confirmar`);
-    if (eventos.size || aConfirmar.length) document.getElementById("resumo").textContent = partes.join(" · ");
+    if (todasConfirmar.length) partes.push(`${todasConfirmar.length} a confirmar`);
+    if (eventos.size || todasConfirmar.length) document.getElementById("resumo").textContent = partes.join(" · ");
 
     if (!publicado) {
       const av = el("div", { class: "aviso" });
@@ -156,26 +196,51 @@ async function iniciar() {
       document.getElementById("aviso-rascunho").append(av);
     }
 
-    const indiceEl = document.getElementById("indice");
-    secoes.forEach(s => {
-      const li = el("li");
-      li.append(el("a", { class: "tag", href: `#${s.id}` }, `${s.titulo} (${s.provas.length})`));
-      indiceEl.append(li);
-    });
-    if (aConfirmar.length) {
-      const li = el("li");
-      li.append(el("a", { class: "tag", href: "#a-confirmar" }, `A confirmar (${aConfirmar.length})`));
-      indiceEl.append(li);
-    }
+    const fTexto = document.getElementById("f-texto"), fRegiao = document.getElementById("f-regiao"), fDist = document.getElementById("f-dist");
+    const passa = (p, regiao) => {
+      const q = plano(fTexto.value.trim());
+      if (q && !plano(`${p.nome} ${p.cidade}`).includes(q)) return false;
+      if (fRegiao.value && fRegiao.value !== regiao) return false;
+      if (fDist.value && !faixas(p.distancias).has(fDist.value)) return false;
+      return true;
+    };
 
-    conteudo.innerHTML = "";
-    secoes.forEach((s, i) => conteudo.append(
-      secao(s.id, String(i + 1).padStart(2, "0"), s.titulo, s.provas, true)));
-    if (aConfirmar.length) conteudo.append(secao("a-confirmar", "Por último",
-      "Inscrição pelo app ou a confirmar", aConfirmar, false,
-      "Estas provas têm organizadora ou circuito identificado, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no caminho de inscrição indicado em cada uma."));
-    if (!secoes.length && !aConfirmar.length)
-      conteudo.append(el("div", { class: "wrap" }, "Nenhuma prova com organizadora confirmada neste mês ainda."));
+    function desenhar() {
+      const secoes = todasSecoes.map(s => ({ ...s, provas: s.provas.filter(p => passa(p, s.id)) })).filter(s => s.provas.length);
+      const aConfirmar = todasConfirmar.filter(p => passa(p, p.regiao));
+      const mostradas = secoes.reduce((n, s) => n + s.provas.length, 0) + aConfirmar.length;
+      const filtrando = fTexto.value.trim() || fRegiao.value || fDist.value;
+      document.getElementById("contador").textContent = filtrando ? `${mostradas} de ${total} provas` : `${total} provas`;
+
+      const indiceEl = document.getElementById("indice");
+      indiceEl.innerHTML = "";
+      secoes.forEach(s => {
+        const li = el("li");
+        li.append(el("a", { class: "tag", href: `#${s.id}` }, `${s.titulo} (${s.provas.length})`));
+        indiceEl.append(li);
+      });
+      if (aConfirmar.length) {
+        const li = el("li");
+        li.append(el("a", { class: "tag", href: "#a-confirmar" }, `A confirmar (${aConfirmar.length})`));
+        indiceEl.append(li);
+      }
+
+      conteudo.innerHTML = "";
+      secoes.forEach((s, i) => conteudo.append(
+        secao(s.id, String(i + 1).padStart(2, "0"), s.titulo, s.provas, true)));
+      if (aConfirmar.length) conteudo.append(secao("a-confirmar", "Por último",
+        "Inscrição pelo app ou a confirmar", aConfirmar, false,
+        "Estas provas têm organizadora ou circuito identificado, mas ainda não achamos o link direto da inscrição oficial. Busque pelo nome no caminho de inscrição indicado em cada uma."));
+      if (!mostradas) {
+        const w = el("div", { class: "wrap" });
+        w.append(el("p", { class: "aviso" }, filtrando ? "Nenhuma prova com esses filtros." : "Nenhuma prova confirmada neste mês ainda."));
+        conteudo.append(w);
+      }
+    }
+    fTexto.addEventListener("input", desenhar);
+    fRegiao.addEventListener("change", desenhar);
+    fDist.addEventListener("change", desenhar);
+    desenhar();
   } catch (e) {
     conteudo.innerHTML = "";
     const w = el("div", { class: "wrap" });
@@ -186,5 +251,6 @@ async function iniciar() {
 }
 iniciar();
 </script>
+<script src="../assets/copiar.js"></script>
 </body>
 </html>
