@@ -1,6 +1,6 @@
 # Como atualizar o site
 
-O site tem 5 páginas. Cada uma é uma pasta com um `index.html`:
+O site tem 6 páginas. Cada uma é uma pasta com um `index.html`:
 
 | Página | Pasta | Onde ficam os dados |
 |---|---|---|
@@ -9,6 +9,7 @@ O site tem 5 páginas. Cada uma é uma pasta com um `index.html`:
 | Próximas corridas | `proximas-corridas/` | `proximas-corridas/dados.json` |
 | Patrocínio | `patrocinio/` | no próprio `index.html` |
 | Conteúdo | `conteudo/` | no próprio `index.html` |
+| Redes e contato | `redes/` | no próprio `index.html` (número sempre com fonte e data) |
 
 As cores e fontes das páginas internas ficam em `assets/site.css`.
 Onde aparecer `[PREENCHER]`, o dado é seu: troque pelo real ou apague o bloco.

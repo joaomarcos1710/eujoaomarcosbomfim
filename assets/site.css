@@ -79,6 +79,9 @@ a.tag:hover{background:var(--preto);color:var(--offwhite)}
 .prova .acoes{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .pendente{font-size:13px;font-weight:600;background:var(--tag);padding:3px 8px}
 
+/* Lista de redes: coluna mais larga para os números */
+.redes-lista .prova{grid-template-columns:96px 1fr}
+
 /* Grade de números (patrocínio) */
 .numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;margin-top:8px}
 .numero{background:var(--preto);color:var(--offwhite);padding:18px}
