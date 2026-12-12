@@ -173,3 +173,6 @@ button.botao{font:inherit;font-weight:700;cursor:pointer}
   section.bloco,.faixa{break-inside:avoid;padding:16px 0}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:10pt;color:var(--cinza)}
 }
+
+/* Seleção de texto na cor da marca */
+::selection{background:#FBE2DE;color:#0B0B0C}
