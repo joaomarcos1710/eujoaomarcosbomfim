@@ -13,7 +13,7 @@ Fonte: [briefing.md](briefing.md), seção 6.
 
 Preto, off-white e vermelho dominam. Cor nova só com justificativa. A exceção é o **fundo do carrossel**, que é livre (ver Regras de carrossel); a paleta continua valendo para texto, destaque e dados.
 
-> ✅ **Paleta oficial (decidido em 28/11/2026):** esta tabela é a marca. O brand kit "Bomfim" no Canva deve ser atualizado para estes HEX (inclusive o azul técnico). Se houver diferença entre o Canva e este arquivo, vale este arquivo.
+> ✅ **Paleta oficial (decidido em 28/11/2026):** esta tabela é a marca. As artes são feitas no Claude Design, que deve usar estes HEX (inclusive o azul técnico). Se houver diferença entre o Claude Design e este arquivo, vale este arquivo.
 
 ## O que a pesquisa diz sobre essa paleta (nov/2026)
 - **Preto + vermelho é a combinação mais usada no fitness.** Barry's e Peloton usam essa dupla para passar intensidade e disciplina. Isso confirma a escolha, mas também é o risco: é fácil parecer mais um perfil de academia, e o briefing pede para evitar justamente isso.
