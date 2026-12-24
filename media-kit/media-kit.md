@@ -32,9 +32,9 @@ Sem soma entre redes: parte das pessoas segue em mais de uma.
 
 ## Recordes pessoais (Garmin Connect)
 - 5 km: 33:18 (6:40/km), 30/04/2026
-- 10 km: 1:11:52 (7:11/km), 16/08/2026
+- 10 km: 1:11:52 (7:11/km), 16/08/2026, melhor trecho de 10 km numa atividade de 10,09 km
 - 15 km: sem recorde registrado
-- 21 km: 2:47:04 (7:55/km), 06/06/2026
+- 21 km: 2:47:04 (7:55/km), 06/06/2026. A atividade inteira tem 21,35 km e 2:49:02.
 
 ## 4. Parcerias
 Quem quiser trabalhar comigo envia a proposta por e-mail. Eu avalio e respondo. Nenhuma parceria ou permuta anterior, aberto a entregas-piloto. Todo conteúdo pago leva identificação de publicidade.
