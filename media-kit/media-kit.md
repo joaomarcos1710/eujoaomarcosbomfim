@@ -1,6 +1,6 @@
 # Mídia kit: João Marcos
 
-Atualizado em 24/12/2026. Os números vêm do Metricool (Instagram) e do Garmin Connect. A versão para marcas é o PDF `public/assets/midia-kit-corrida.pdf`, com os mesmos números do site. Esta versão em texto substitui a de 25/11/2026, cujos números (4.000+ somados, +5,3% por semana, engajamento de 6% a 15%) não se confirmaram.
+Atualizado em 24/12/2026. Os números vêm do Metricool (Instagram) e do Garmin Connect. A versão principal é o site, com os mesmos números. Esta versão em texto substitui a de 25/11/2026, cujos números (4.000+ somados, +5,3% por semana, engajamento de 6% a 15%) não se confirmaram.
 
 ## 1. Apresentação
 **Corrida de rua · Rio de Janeiro**
@@ -26,8 +26,15 @@ Sem soma entre redes: parte das pessoas segue em mais de uma.
 | Data | Prova | Distância | Status |
 |---|---|---|---|
 | 06/06/2026 | Meia Maratona do Rio de Janeiro | 21 km | Concluída, 2:49:02 no Garmin (21,35 km, 7:55/km, FC média 138) |
+| 16/08/2026 | 28ª Meia Maratona Int'l do Rio | 10 km | Concluída |
 | 06/12/2026 | Circuito CAIXA Rio | | Concluída |
 | 31/12/2026 | Corrida de Vera Cruz, Rio de Janeiro | 15 km | Inscrito |
+
+## Recordes pessoais (Garmin Connect)
+- 5 km: 33:18 (6:40/km), 30/04/2026
+- 10 km: 1:11:52 (7:11/km), 16/08/2026
+- 15 km: sem recorde registrado
+- 21 km: 2:47:04 (7:55/km), 06/06/2026
 
 ## 4. Parcerias
 Quem quiser trabalhar comigo envia a proposta por e-mail. Eu avalio e respondo. Nenhuma parceria ou permuta anterior, aberto a entregas-piloto. Todo conteúdo pago leva identificação de publicidade.
