@@ -1,80 +1,48 @@
 # Mídia kit: João Marcos
 
-Fonte: página "Site — João Marcos" no Sistema de Marca (Claude Design), atualizada em 25/11/2026.
-Regra: só número real com fonte (Insights, resultado oficial, Strava ou Garmin). Sem dado, fica `[PREENCHER]`.
+Atualizado em 24/12/2026. Os números vêm do Metricool (Instagram) e do Garmin Connect. A versão para marcas é o PDF `public/assets/midia-kit-corrida.pdf`, com os mesmos números do site. Esta versão em texto substitui a de 25/11/2026, cujos números (4.000+ somados, +5,3% por semana, engajamento de 6% a 15%) não se confirmaram.
 
 ## 1. Apresentação
-**Esporte & Performance · Rio de Janeiro**
-> Olá, sou o **João**, atleta de corrida, natação e CrossFit.
+**Corrida de rua · Rio de Janeiro**
+Corredor amador. Documento treinos, provas e o que uso para correr, com números reais.
+Corrida • Disciplina • Fé
+Um dia de cada vez, no meu ritmo. Sem medo.
 
-Foto de capa: Meia Maratona do Rio (Rio 21K · Foco & Performance).
+## 2. Números (Instagram, Reels de corrida de 01 a 09/12/2026)
+- Engajamento médio: 4,9% (443 interações ÷ 9.003 pessoas alcançadas, 7 Reels, orgânico).
+- Média por Reel de corrida: 1.615 views e 1.286 pessoas alcançadas.
+- Melhor Reel de corrida: Mostrador Garmin de Natal, 8,2% de engajamento e 68 compartilhamentos.
+- Alcance geral, fora de corrida: um Reel de humor sobre o Rio teve 1,58 mi de views e levou o Instagram de 1.102 para 1.739 seguidores (04 a 21/12).
 
-## 2. Números
-| Métrica | Valor | Observação |
+| Rede | Seguidores | Data |
 |---|---|---|
-| Seguidores | 4.000+ | Soma das redes. Separar por rede: Instagram [PREENCHER] · Threads [PREENCHER] · TikTok [PREENCHER] |
-| Crescimento | +5,3% por semana | Período de medição: [PREENCHER] |
-| Engajamento | 6% a 15% | Varia por tema (ver abaixo) |
-| Melhor dia | Sexta-feira | Pico de engajamento |
+| Instagram | 1.739 | 21/12/2026 |
+| TikTok | 2.180 | 20/12/2026 |
+| YouTube | 26 inscritos (19.065 views totais no canal) | 23/12/2026 |
 
-**Engajamento por nicho**
-- Cristão + Ciência: 12% a 15%
-- Esporte & rotina: 6% a 8%
+Sem soma entre redes: parte das pessoas segue em mais de uma.
 
-**Post de maior desempenho:** tema Cristão + Ciência, 331 curtidas (30/05).
+## 3. Provas
+| Data | Prova | Distância | Status |
+|---|---|---|---|
+| 06/06/2026 | Meia Maratona do Rio de Janeiro | 21 km | Concluída, 2:49:02 no Garmin (21,35 km, 7:55/km, FC média 138) |
+| 06/12/2026 | Circuito CAIXA Rio | | Concluída |
+| 31/12/2026 | Corrida de Vera Cruz, Rio de Janeiro | 15 km | Inscrito |
 
-## 3. Pilares de conteúdo
-Corrida de rua · Natação · CrossFit · Comunidade cristã
+## 4. Para marcas: como trabalhar juntos
+**Para a minha audiência**
+- Piloto: 1 Reel + 3 stories com link ou cupom rastreável.
+- Review real: teste em km rodados com ficha fixa (conforto, durabilidade, custo-benefício), vídeo e carrossel.
+- Cobertura de prova: pré, dia e pós-prova. Testada em 2 Reels no Circuito CAIXA Rio, sem parceria.
 
-## 4. Onde eu estou
-| Rede | Status |
-|---|---|
-| Threads | Alcance consistente |
-| Instagram | Conteúdo temático |
-| TikTok | Em crescimento |
+**Para os canais da marca**
+- UGC: vídeos de corredor amador real para a marca usar nos próprios canais. Direitos de uso, prazo e revisões definidos na proposta.
 
-## 5. Calendário 2026
-| Data | Prova | Distância | Status | Tempo |
-|---|---|---|---|---|
-| 06/06/2026 | Meia Maratona do Rio de Janeiro | 21 km | Concluída | [PREENCHER] |
-| [PREENCHER] | Próxima prova | [PREENCHER] | Próxima | — |
+Valores sob consulta. Nenhuma parceria ou permuta anterior. Todo conteúdo pago leva identificação de publicidade.
 
-Convite para marcas: ativação em prova (camiseta, conteúdo da prova ou bastidores do treino).
+## 5. Calendário de Corridas do RJ
+Projeto próprio em desenvolvimento: 589 provas mapeadas, edição de janeiro de 2027 em revisão. Ainda não publicado, sem dados de acesso.
 
-## 6. Para marcas: como trabalhar juntos
-**01 · Publicidade:** conteúdo patrocinado para um público de esporte e fé.
-- Reels e Stories no Instagram
-- Vídeos no TikTok
-- Posts no Threads
-- Relatório de alcance e engajamento
-
-**02 · Parcerias & brand deals:** colaboração de longo prazo, com o produto na rotina de treinos e provas.
-- Embaixador de marca
-- Uso do produto em treinos e provas
-- Co-criação de campanhas
-- Conteúdo orgânico recorrente
-
-**03 · UGC:** vídeos sob demanda para a marca publicar nos próprios canais.
-- Vídeos a partir do briefing da marca
-- Várias versões e roteiros
-- Depoimentos e unboxing
-- Entrega ágil
-
-Formatos e valores sob consulta.
-
-## 7. Newsletter
-"Treinos, provas & bastidores no seu e-mail." Formulário do Mailchimp ainda sem configurar (faltam usuário, U_ID e LIST_ID).
-
-## 8. Contato
+## 6. Contato
 - E-mail: joaomarcosbomfim@icloud.com
-- WhatsApp: está no kit original (não repetido aqui)
 - Instagram / YouTube / TikTok / Threads: @eujoaomarcosbomfim
-- Strava: https://strava.app.link/VSFW2xmV58b
-- Garmin Connect: https://connect.garmin.com/modern/profile/52dbbdd1-d24c-44d6-8e2c-c0df96ddc863
-
-## Pendências para o kit ficar pronto
-- [x] Trocar todos os links antigos por `@eujoaomarcosbomfim` (Instagram, YouTube, TikTok, Threads)
-- [ ] Trocar o botão "Mídia Kit 2024" por 2026
-- [ ] Separar seguidores por rede e dizer o período do +5,3%
-- [ ] Tempo oficial da Meia do Rio
-- [ ] Configurar o Mailchimp ou tirar a seção

@@ -185,6 +185,14 @@
     color:var(--cinza);
   }
 
+  .grupo-titulo{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);margin:28px 0 8px}
+  .grupo-titulo:first-child{margin-top:0}
+  .subsec{margin-top:80px;padding-top:40px;border-top:1px solid var(--linha)}
+  .subsec h3.display{font-size:clamp(32px,4.5vw,48px);margin-top:8px}
+  .subsec .intro{margin-top:12px;font-size:16px;color:var(--cinza);max-width:680px}
+  .redes-nota{margin-top:10px;font-size:13px;color:var(--cinza)}
+  .calendario-txt{max-width:680px;margin-top:20px;font-size:17px;color:var(--cinza);line-height:1.6}
+
   /* 01 · Faixa de 3 números principais (grupo ímpar para foco) */
   .numeros-faixa{
     background:var(--papel);
@@ -360,41 +368,6 @@
     transition:color 160ms var(--ease);
   }
   .link-discreto:hover{color:var(--vermelho)}
-  .print-preview{
-    margin-top:16px;
-    display:none;
-    align-items:flex-start;
-    gap:16px;
-  }
-  .print-preview.ativo{display:flex}
-  .print-thumb-btn{
-    padding:0;
-    border:1px solid var(--linha);
-    overflow:hidden;
-    flex-shrink:0;
-    transition:opacity 160ms var(--ease);
-  }
-  .print-thumb-btn:hover{opacity:.88}
-  .print-thumb-btn img{
-    display:block;
-    width:180px;
-    height:120px;
-    object-fit:cover;
-  }
-  .print-caption{
-    font-size:13px;
-    color:var(--cinza);
-  }
-  .print-caption button{
-    display:inline-block;
-    margin-top:8px;
-    font-size:13px;
-    font-weight:600;
-    color:var(--vermelho);
-    text-decoration:underline;
-    text-underline-offset:3px;
-    min-height:36px;
-  }
 
   /* 03 · Bloco escuro: Prova real (Garmin) + Temporada 1 */
   .temporada{
@@ -635,63 +608,18 @@
     gap:12px 24px;
   }
 
-  /* Lightbox para visualização de prints anexados */
-  .lightbox{
-    position:fixed;
-    inset:0;
-    background:rgba(11,11,12,.88);
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:24px;
-    z-index:100;
-  }
-  .lightbox.aberto{display:flex}
-  .lightbox-inner{
-    max-width:900px;
-    width:100%;
-    background:var(--preto);
-    border:1px solid var(--linha-escura);
-    padding:20px;
-    color:var(--offwhite);
-  }
-  .lightbox-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:16px;
-    margin-bottom:16px;
-  }
-  .lightbox-close{
-    min-width:44px;
-    min-height:44px;
-    color:var(--offwhite);
-    font-size:20px;
-    font-weight:700;
-    border:1px solid var(--linha-escura);
-  }
-  .lightbox-close:hover{background:var(--vermelho);border-color:var(--vermelho)}
-  .lightbox img{
-    display:block;
-    max-width:100%;
-    max-height:72vh;
-    margin:0 auto;
-    object-fit:contain;
-  }
-
   @media (max-width:900px){
     .kpi-grid{grid-template-columns:1fr;gap:36px}
     .case-topo{grid-template-columns:1fr;gap:28px}
     .case-etapas{grid-template-columns:1fr;gap:18px}
     .garmin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .fases{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .duas-colunas,.contato-grid,.docs-layout{grid-template-columns:1fr;gap:40px}
-    .docs-lista{border-right:0;border-bottom:1px solid var(--linha);max-height:260px}
-    .pdf-viewer iframe{height:520px}
+    .duas-colunas,.contato-grid{grid-template-columns:1fr;gap:40px}
   }
   @media (max-width:640px){
     .wrap{padding:0 20px}
-    header nav{display:none}
+    header .wrap{flex-wrap:wrap;gap:12px 16px}
+    header nav{order:3;width:100%;gap:20px;overflow-x:auto;padding-bottom:2px}
     .hero{padding:56px 0 48px}
     section{padding:64px 0}
     .numeros-faixa{padding:56px 0}
@@ -714,6 +642,7 @@
     <nav aria-label="Navegação principal">
       <a href="#numeros">Números</a>
       <a href="#cases">Cases</a>
+      <a href="#sobre">Parcerias</a>
       <a href="#temporada">Prova real</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -728,78 +657,235 @@
       <p class="kicker">Atleta amador de corrida<span class="sep">·</span>Rio de Janeiro</p>
       <h1 class="display">João <span class="vermelho">Marcos</span></h1>
       <p class="assinatura">Corrida • Disciplina • Fé</p>
-      <p class="hero-lead">Mostro como um corredor amador decide qual tênis comprar, o que levar na prova e em qual corrida se inscrever. Documento a jornada com números reais — um dia de cada vez, no meu ritmo. Sem medo.</p>
+      <p class="hero-lead">Corredor amador no Rio de Janeiro. Documento treinos, provas e o que uso para correr, com números reais. Um dia de cada vez, no meu ritmo. Sem medo.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#cases">Ver cases e provas</a>
-        <a class="btn-secondary" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Abrir Mídia Kit (PDF)</a>
+        <a class="btn-secondary" href="public/assets/midia-kit-corrida.pdf" target="_blank" rel="noopener">Abrir Mídia Kit (PDF)</a>
       </div>
      </div>
-     <img class="hero-foto" src="/public/assets/img/joao-meia-rio-pb.jpg" alt="João Marcos correndo a Meia Maratona do Rio, foto em preto e branco" width="1080" height="1350">
+     <img class="hero-foto" src="public/assets/img/joao-meia-rio-pb.jpg" alt="João Marcos correndo a Meia Maratona do Rio, foto em preto e branco" width="1080" height="1350">
     </div>
   </div>
 
-  <!-- 01 · Faixa de números no topo: 3 métricas-chave (grupo ímpar) -->
+  <!-- 01 · Faixa de números no topo: 3 métricas-chave de conteúdo de corrida -->
   <section id="numeros" class="numeros-faixa">
     <div class="wrap">
       <div class="sec-head">
-        <p class="kicker">01 · Números verificados<span class="sep">·</span>Fonte: Metricool e Instagram Insights (24/09 a 22/12/2026)</p>
+        <p class="kicker">01 · Números verificados<span class="sep">·</span>Fonte: Metricool (Instagram), Reels de 01 a 09/12/2026</p>
         <h2 class="display">Alcance <span class="vermelho">real</span> em corrida</h2>
       </div>
 
       <div class="kpi-grid">
         <article class="kpi">
-          <div class="kpi-valor num">+58%</div>
-          <p class="kpi-legenda">de seguidores no Instagram em 17 dias</p>
-          <p class="kpi-medicao">Base subiu de 1.102 para 1.739 entre 04 e 21/12/2026. Cerca de dois terços vieram em 05 e 06/12, com um Reel de humor sobre o Rio (1,58 mi de views).</p>
-        </article>
-
-        <article class="kpi">
           <div class="kpi-valor num">4,9%</div>
           <p class="kpi-legenda">engajamento médio em corrida</p>
-          <p class="kpi-medicao">442 interações ÷ 8.983 pessoas alcançadas em 7 Reels de corrida (01 a 09/12/2026), somente orgânico.</p>
+          <p class="kpi-medicao">443 interações ÷ 9.003 pessoas alcançadas em 7 Reels de corrida (01 a 09/12/2026), somente orgânico.</p>
         </article>
 
         <article class="kpi">
-          <div class="kpi-valor num">1.609</div>
-          <p class="kpi-legenda">views médias por Reels de corrida</p>
-          <p class="kpi-medicao">Média de 1.283 pessoas alcançadas nos 7 Reels de corrida do período. Sem contabilizar o vídeo viral de humor (1,58 MI).</p>
+          <div class="kpi-valor num">1.615</div>
+          <p class="kpi-legenda">views médias por Reel de corrida</p>
+          <p class="kpi-medicao">Média de 1.286 pessoas alcançadas por Reel nos mesmos 7 Reels. Não inclui o Reel de humor sobre o Rio (1,58 mi de views).</p>
+        </article>
+
+        <article class="kpi">
+          <div class="kpi-valor num">68</div>
+          <p class="kpi-legenda">compartilhamentos no melhor Reel de corrida</p>
+          <p class="kpi-medicao">Mostrador Garmin de Natal, publicado em 08/12/2026, com 1.299 pessoas alcançadas.</p>
         </article>
       </div>
 
       <div class="audiencia-redes">
         <div>
-          <strong>Audiência por rede:</strong>
+          <strong>Seguidores por rede:</strong>
           Instagram <span class="num">1.739</span> (21/12)<span class="sep">·</span>
-          TikTok <span class="num">2.180</span> (20/12, vídeo com 94 mil views)<span class="sep">·</span>
-          YouTube <span class="num">19.065</span> views totais (canal criado em 20/11)
+          TikTok <span class="num">2.180</span> (20/12)<span class="sep">·</span>
+          YouTube <span class="num">26</span> inscritos (23/12)
         </div>
-        <div class="num"><strong>3.945+</strong> contas somadas</div>
+        <div>YouTube: <span class="num">19.065</span> views totais no canal, contadas à parte.</div>
       </div>
+      <p class="redes-nota">Contagens em datas diferentes e sem soma: parte das pessoas me segue em mais de uma rede.</p>
     </div>
   </section>
 
-  <!-- 02 · Cases em sequência: número em destaque + antes/depois + evidência abaixo -->
+  <!-- 02 · Cases: corrida primeiro, alcance geral por último -->
   <section id="cases">
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">02 · Cases orgânicos<span class="sep">·</span>Objetivo, ação, resultado e aprendizado</p>
         <h2 class="display">Conteúdo que gera <span class="vermelho">resposta</span></h2>
-        <p class="intro">Cada bloco traz o resultado principal em destaque, o comparativo lado a lado e o registro da fonte no período medido.</p>
+        <p class="intro">Três conteúdos de corrida com o resultado em destaque, o comparativo lado a lado, a fonte e o link do Reel.</p>
       </div>
 
       <div class="cases-lista">
-        <!-- Case 1 -->
+        <article class="case-bloco" data-case="garmin">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">8,2%</div>
+              <p class="case-legenda">de engajamento e 68 compartilhamentos em 1 Reel de utilidade</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 01<span class="sep">·</span>Utilidade e equipamento<span class="sep">·</span>08/12/2026</p>
+              <h3>Mostrador Garmin de Natal</h3>
+
+              <div class="antes-depois" aria-label="Comparativo">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Média dos 7 Reels de corrida (inclui este)</div>
+                  <div class="ad-valor num">4,9% engajamento</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Reel Mostrador Garmin</div>
+                  <div class="ad-valor num">8,2% · 68 envios</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Testar conteúdo prático para quem já usa relógio esportivo no dia a dia.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Reel curto e direto mostrando o mostrador temático no Garmin, sem roteiro publicitário.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Dica prática gera envio direto: foi o maior número de compartilhamentos entre os Reels de corrida do período.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Fonte: Metricool</strong><span class="sep">·</span>publicado em 08/12/2026<span class="sep">·</span><span class="num">1.962</span> views<span class="sep">·</span><span class="num">1.299</span> alcance<span class="sep">·</span><span class="num">107</span> interações<span class="sep">·</span><span class="num">68</span> compartilhamentos<span class="sep">·</span><span class="num">4</span> salvamentos
+            </div>
+            <div class="evidencia-acoes">
+              <a class="link-discreto" href="https://www.instagram.com/reel/Dgs3JMCzx4G/" target="_blank" rel="noopener">Ver o Reel</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="case-bloco" data-case="pace8">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">8,7%</div>
+              <p class="case-legenda">de engajamento em 1 Reel de dados para quem corre no pace 8</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 02<span class="sep">·</span>Dados e utilidade<span class="sep">·</span>01/12/2026</p>
+              <h3>Pace 8: 5 km em 40 minutos</h3>
+
+              <div class="antes-depois" aria-label="Comparativo">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Média dos 7 Reels de corrida (inclui este)</div>
+                  <div class="ad-valor num">4,9% engajamento</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Reel Pace 8</div>
+                  <div class="ad-valor num">8,7% · 97 interações</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Mostrar onde um ritmo de 8 min/km se encaixa nos tempos de quem corre prova de 5 km.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Reel com dados de duas fontes públicas (RunRepeat e Revista RUN), citadas na legenda.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Teve a maior taxa de engajamento do período, mas só 1 envio e 5 salvamentos. Gerou reação, menos repasse.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Fonte: Metricool</strong><span class="sep">·</span>publicado em 01/12/2026<span class="sep">·</span><span class="num">1.380</span> views<span class="sep">·</span><span class="num">1.115</span> alcance<span class="sep">·</span><span class="num">97</span> interações<span class="sep">·</span><span class="num">5</span> salvamentos<span class="sep">·</span><span class="num">1</span> envio
+            </div>
+            <div class="evidencia-acoes">
+              <a class="link-discreto" href="https://www.instagram.com/reel/DgbGZJYxsC0/" target="_blank" rel="noopener">Ver o Reel</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="case-bloco" data-case="caixa">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">4.039</div>
+              <p class="case-legenda">views em 2 Reels orgânicos de cobertura do Circuito CAIXA Rio</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 03<span class="sep">·</span>Cobertura de prova<span class="sep">·</span>06/12/2026</p>
+              <h3>Circuito CAIXA Rio: véspera e dia de prova</h3>
+
+              <div class="antes-depois" aria-label="Comparativo">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Média por Reel nos outros 5 Reels de corrida</div>
+                  <div class="ad-valor num">1.453 views · 1.147 alcance</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Média por Reel nos 2 Reels da cobertura</div>
+                  <div class="ad-valor num">2.020 views · 1.635 alcance</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Demonstrar na prática o formato de cobertura de prova oferecido a marcas.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Registro documental na véspera e no dia da corrida no Rio, sem contrato.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Os 2 Reels da cobertura tiveram, em média, 39% mais views que os outros 5 Reels de corrida do período. A amostra é pequena: serve de indício, não de prova.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Fonte: Metricool</strong><span class="sep">·</span>publicado em 06/12/2026<span class="sep">·</span><span class="num">2</span> Reels<span class="sep">·</span><span class="num">3.269</span> alcance<span class="sep">·</span><span class="num">115</span> interações<span class="sep">·</span>sem parceria paga ou permuta
+            </div>
+            <div class="evidencia-acoes">
+              <a class="link-discreto" href="https://www.instagram.com/reel/Dglv1oix6Mv/" target="_blank" rel="noopener">Ver Reel 1</a>
+              <a class="link-discreto" href="https://www.instagram.com/reel/Dgms65PAuSO/" target="_blank" rel="noopener">Ver Reel 2</a>
+              
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="subsec">
+        <p class="kicker">Alcance geral<span class="sep">·</span>Fora do nicho de corrida</p>
+        <h3 class="display">O Reel que <span class="vermelho">cresceu</span> o perfil</h3>
+        <p class="intro">Não uso este resultado como prova de audiência de corrida. Ele mostra que o perfil consegue distribuição quando o conteúdo conversa com a cidade.</p>
+        <div class="cases-lista">
         <article class="case-bloco" data-case="crescimento">
           <div class="case-topo">
             <div class="case-destaque">
               <div class="case-num num">+58%</div>
-              <p class="case-legenda">de seguidores com um Reel sobre o Rio</p>
+              <p class="case-legenda">de seguidores no Instagram com um Reel sobre o Rio</p>
             </div>
             <div class="case-corpo">
-              <p class="case-meta">CASE 01<span class="sep">·</span>INSTAGRAM<span class="sep">·</span>04 a 21/12/2026</p>
-              <h3>+58% de seguidores com um Reel sobre o Rio</h3>
+              <p class="case-meta">Alcance geral<span class="sep">·</span>fora de corrida<span class="sep">·</span>04 a 21/12/2026</p>
+              <h3>Um Reel de humor sobre o Rio trouxe gente nova</h3>
 
-              <div class="antes-depois" aria-label="Comparativo antes e depois">
+              <div class="antes-depois" aria-label="Comparativo">
                 <div class="ad-col">
                   <div class="ad-rotulo">Antes (04/12/2026)</div>
                   <div class="ad-valor num">1.102 seguidores</div>
@@ -814,7 +900,7 @@
               <div class="case-etapas">
                 <div>
                   <p class="etapa-titulo">O que foi feito</p>
-                  <p class="etapa-texto">Um Reel de humor sobre o Rio de Janeiro, publicado em 05/12/2026.</p>
+                  <p class="etapa-texto">Um Reel de humor sobre o Rio de Janeiro, publicado em 05/12/2026. Não é conteúdo de corrida.</p>
                 </div>
                 <div>
                   <p class="etapa-titulo">Resultado</p>
@@ -830,116 +916,85 @@
 
           <div class="evidencia">
             <div class="evidencia-info">
-              <strong>Fonte: Metricool</strong><span class="sep">·</span>Período: 04/12 a 21/12/2026<span class="sep">·</span>+637 seguidores líquidos
+              <strong>Fonte: Metricool</strong><span class="sep">·</span>Período: 04/12 a 21/12/2026<span class="sep">·</span>+637 seguidores líquidos<span class="sep">·</span><span class="num">133.356</span> interações no Reel
             </div>
             <div class="evidencia-acoes">
-              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
+              <a class="link-discreto" href="https://www.instagram.com/reel/DgkjtHBR5gS/" target="_blank" rel="noopener">Ver o Reel</a>
+              
             </div>
           </div>
-          <div id="preview-crescimento" class="print-preview" aria-live="polite"></div>
         </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Case 2 -->
-        <article class="case-bloco" data-case="garmin">
-          <div class="case-topo">
-            <div class="case-destaque">
-              <div class="case-num num">8,2%</div>
-              <p class="case-legenda">de engajamento e 68 compartilhamentos em 1 Reels de utilidade</p>
-            </div>
-            <div class="case-corpo">
-              <p class="case-meta">Case 02<span class="sep">·</span>Utilidade e equipamento<span class="sep">·</span>08/12/2026</p>
-              <h3>Mostrador Garmin de Natal</h3>
+  <!-- 03 · Como trabalhar juntos: dois grupos de entrega -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">03 · Parcerias</p>
+        <h2 class="display">Como trabalhar <span class="vermelho">juntos</span></h2>
+      </div>
 
-              <div class="antes-depois" aria-label="Comparativo em relação à média">
-                <div class="ad-col">
-                  <div class="ad-rotulo">Média dos 7 Reels de corrida</div>
-                  <div class="ad-valor num">4,9% engajamento</div>
-                </div>
-                <div class="ad-seta" aria-hidden="true">→</div>
-                <div class="ad-col depois">
-                  <div class="ad-rotulo">Reels Mostrador Garmin</div>
-                  <div class="ad-valor num">8,2% · 68 envios</div>
-                </div>
+      <div class="duas-colunas">
+        <div>
+          <p class="grupo-titulo">Para a minha audiência</p>
+          <ul class="lista-formatos">
+            <li>
+              <div class="idx num">01</div>
+              <div>
+                <h3>Piloto</h3>
+                <p>1 Reel + 3 stories com link ou cupom rastreável, para testar a resposta da audiência.</p>
               </div>
-
-              <div class="case-etapas">
-                <div>
-                  <p class="etapa-titulo">Objetivo</p>
-                  <p class="etapa-texto">Testar conteúdo prático voltado para quem já usa relógio esportivo no dia a dia.</p>
-                </div>
-                <div>
-                  <p class="etapa-titulo">Ação</p>
-                  <p class="etapa-texto">Reels curto e direto mostrando o mostrador temático no Garmin, sem roteiro publicitário.</p>
-                </div>
-                <div>
-                  <p class="etapa-titulo">Aprendizado</p>
-                  <p class="etapa-texto">Dica prática gera envio direto: foi o maior número de compartilhamentos entre os vídeos de corrida.</p>
-                </div>
+            </li>
+            <li>
+              <div class="idx num">02</div>
+              <div>
+                <h3>Review real</h3>
+                <p>Teste em quilômetros rodados com ficha fixa (conforto, durabilidade, custo-benefício), vídeo e carrossel.</p>
               </div>
+            </li>
+            <li>
+              <div class="idx num">03</div>
+              <div>
+                <h3>Cobertura de prova</h3>
+                <p>Pré, dia e pós-prova em Reels, stories e carrossel. Formato que testei em 2 Reels no Circuito CAIXA Rio, sem parceria.</p>
+              </div>
+            </li>
+          </ul>
+
+          <p class="grupo-titulo">Para os canais da marca</p>
+          <ul class="lista-formatos">
+            <li>
+              <div class="idx num">04</div>
+              <div>
+                <h3>UGC</h3>
+                <p>Vídeos de corredor amador real para a marca usar nos próprios canais. Direitos de uso, prazo e revisões definidos na proposta.</p>
+              </div>
+            </li>
+          </ul>
+          <p class="contato-nota" style="margin-top:20px">Valores sob consulta: envio uma proposta conforme o briefing.</p>
+        </div>
+
+        <aside class="coluna-sobre">
+          <h3>Uma jornada real</h3>
+          <p>Concilio trabalho, família e treino com acompanhamento de treinador. Todo conteúdo pago leva identificação clara de publicidade.</p>
+
+          <div class="modalidades-lista">
+            <div class="mod-item">
+              <strong>Força para correr melhor</strong>
+              <span>CrossFit e musculação sustentam o volume de quilômetros.</span>
             </div>
           </div>
 
-          <div class="evidencia">
-            <div class="evidencia-info">
-              <strong>Evidência (Metricool &amp; Insights):</strong> publicado em 08/12/2026<span class="sep">·</span><span class="num">1.951</span> views<span class="sep">·</span><span class="num">1.297</span> alcance<span class="sep">·</span><span class="num">68</span> compartilhamentos<span class="sep">·</span><span class="num">4</span> salvamentos
-            </div>
-            <div class="evidencia-acoes">
-              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
-            </div>
+          <div class="livro-bloco">
+            <p class="kicker">Além da corrida</p>
+            <h3 style="margin-top:6px">Entre Luzes e Sombras</h3>
+            <p>Também escrevo. <em>Entre Luzes e Sombras: A Jornada de Lia</em> é o meu livro publicado na Amazon.</p>
+            <a class="btn-secondary" style="margin-top:16px" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">Ver livro na Amazon</a>
           </div>
-          <div id="preview-garmin" class="print-preview" aria-live="polite"></div>
-        </article>
-
-        <!-- Case 3 -->
-        <article class="case-bloco" data-case="caixa">
-          <div class="case-topo">
-            <div class="case-destaque">
-              <div class="case-num num">4.031</div>
-              <p class="case-legenda">views em 2 Reels orgânicos de cobertura do Circuito CAIXA Rio</p>
-            </div>
-            <div class="case-corpo">
-              <p class="case-meta">Case 03<span class="sep">·</span>Cobertura de prova<span class="sep">·</span>06/12/2026</p>
-              <h3>Circuito CAIXA Rio: véspera e dia de prova</h3>
-
-              <div class="antes-depois" aria-label="Comparativo com média de um Reels">
-                <div class="ad-col">
-                  <div class="ad-rotulo">Média por Reels nos 7 Reels de corrida</div>
-                  <div class="ad-valor num">1.609 views · 1.283 alcance</div>
-                </div>
-                <div class="ad-seta" aria-hidden="true">→</div>
-                <div class="ad-col depois">
-                  <div class="ad-rotulo">Média por Reels nos 2 Reels da cobertura</div>
-                  <div class="ad-valor num">2.016 views · 1.634 alcance</div>
-                </div>
-              </div>
-
-              <div class="case-etapas">
-                <div>
-                  <p class="etapa-titulo">Objetivo</p>
-                  <p class="etapa-texto">Demonstrar na prática o formato de cobertura de prova (pré, largada e pós) oferecido a marcas.</p>
-                </div>
-                <div>
-                  <p class="etapa-titulo">Ação</p>
-                  <p class="etapa-texto">Registro documental na retirada de kit/véspera e no dia da corrida no Rio, sem contrato.</p>
-                </div>
-                <div>
-                  <p class="etapa-titulo">Aprendizado</p>
-                  <p class="etapa-texto">A cobertura teve média de views 25% acima dos outros Reels de corrida. A amostra é de 2 Reels: serve de indício, não de prova.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="evidencia">
-            <div class="evidencia-info">
-              <strong>Evidência (Instagram Insights):</strong> publicado em 06/12/2026<span class="sep">·</span><span class="num">2</span> Reels<span class="sep">·</span><span class="num">3.267</span> alcance<span class="sep">·</span><span class="num">115</span> interações<span class="sep">·</span>sem parceria paga ou permuta
-            </div>
-            <div class="evidencia-acoes">
-              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
-            </div>
-          </div>
-          <div id="preview-caixa" class="print-preview" aria-live="polite"></div>
-        </article>
+        </aside>
       </div>
     </div>
   </section>
@@ -948,9 +1003,9 @@
   <section id="temporada" class="temporada">
     <div class="wrap">
       <div class="sec-head">
-        <p class="kicker">03 · Prova real<span class="sep">·</span>Registro Garmin Connect</p>
+        <p class="kicker">04 · Prova real<span class="sep">·</span>Registro Garmin Connect</p>
         <h2 class="display">Números de <span class="vermelho">asfalto</span></h2>
-        <p class="intro">Não sou atleta de elite nem treinador. Meus tempos são de corredor amador real — o mesmo público que forma a maioria nas largadas de rua.</p>
+        <p class="intro">Não sou atleta de elite nem treinador. Meus tempos são de corredor amador real.</p>
       </div>
 
       <div class="garmin-grid">
@@ -994,7 +1049,7 @@
           <tr>
             <td>Corrida de Vera Cruz, Rio de Janeiro, 15 km</td>
             <td class="num">31/12/2026</td>
-            <td class="muted">Próxima prova</td>
+            <td class="muted">Próxima prova · inscrito</td>
           </tr>
         </tbody>
       </table>
@@ -1027,92 +1082,22 @@
     </div>
   </section>
 
-  <!-- 04 · Formatos para marcas + Jornada e Livro -->
-  <section id="sobre">
+  <!-- 05 · Calendário de Corridas do RJ: projeto em desenvolvimento -->
+  <section id="calendario">
     <div class="wrap">
       <div class="sec-head">
-        <p class="kicker">04 · Parcerias e jornada</p>
-        <h2 class="display">Como trabalhar <span class="vermelho">juntos</span></h2>
+        <p class="kicker">05 · Projeto próprio<span class="sep">·</span>Em desenvolvimento</p>
+        <h2 class="display">Calendário de Corridas <span class="vermelho">do RJ</span></h2>
       </div>
-
-      <div class="duas-colunas">
-        <div>
-          <ul class="lista-formatos">
-            <li>
-              <div class="idx num">01</div>
-              <div>
-                <h3>Piloto</h3>
-                <p>1 Reels + 3 stories com link ou cupom rastreável para testar resposta da audiência.</p>
-              </div>
-            </li>
-            <li>
-              <div class="idx num">02</div>
-              <div>
-                <h3>Review real</h3>
-                <p>Teste em quilômetros rodados com ficha fixa (conforto, durabilidade, custo-benefício), vídeo e carrossel.</p>
-              </div>
-            </li>
-            <li>
-              <div class="idx num">03</div>
-              <div>
-                <h3>Cobertura de prova</h3>
-                <p>Pré, dia e pós-prova em Reels, stories e carrossel — formato já validado no Circuito CAIXA Rio.</p>
-              </div>
-            </li>
-            <li>
-              <div class="idx num">04</div>
-              <div>
-                <h3>UGC</h3>
-                <p>Vídeos de corredor amador real para a marca utilizar nos próprios canais e campanhas.</p>
-              </div>
-            </li>
-            <li>
-              <div class="idx num">05</div>
-              <div>
-                <h3>Calendário de Corridas do RJ</h3>
-                <p>Projeto próprio com 589 provas levantadas (edição jan/2027 em revisão). Espaços para "Prova do mês" e "Kit de largada".</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-
-        <aside class="coluna-sobre">
-          <h3>Uma jornada real</h3>
-          <p>Concilio trabalho, família e treino com acompanhamento de treinador, como a maioria de quem me acompanha. Todo conteúdo pago leva identificação clara de publicidade.</p>
-
-          <div class="modalidades-lista">
-            <div class="mod-item">
-              <strong>Corrida de rua</strong>
-              <span>O centro de tudo, com foco em 10 km e meia maratona.</span>
-            </div>
-            <div class="mod-item">
-              <strong>CrossFit e musculação</strong>
-              <span>A base de força que sustenta o volume de quilômetros.</span>
-            </div>
-            <div class="mod-item">
-              <strong>Natação</strong>
-              <span>Etapa nova na rotina, aprendendo um passo de cada vez.</span>
-            </div>
-          </div>
-
-          <div class="livro-bloco">
-            <p class="kicker">Além da corrida</p>
-            <h3 style="margin-top:6px">Entre Luzes e Sombras</h3>
-            <p>Também escrevo. <em>Entre Luzes e Sombras: A Jornada de Lia</em> é o meu livro publicado na Amazon.</p>
-            <a class="btn-secondary" style="margin-top:16px" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">Ver livro na Amazon</a>
-          </div>
-        </aside>
-      </div>
-
-      <p class="frase-editorial">“Não corro para ser melhor que os outros. Corro para ser melhor do que fui ontem.”</p>
+      <p class="calendario-txt">Levantamento das provas de rua no Rio de Janeiro: 589 provas mapeadas, com a edição de janeiro de 2027 em revisão. Ainda não foi publicado, então não há dados de acesso nem de audiência.</p>
     </div>
   </section>
 
-  <!-- 05 · Contato fácil de achar -->
+  <!-- 06 · Contato fácil de achar -->
   <section id="contato">
     <div class="wrap">
       <div class="sec-head">
-        <p class="kicker">05 · Contato e redes</p>
+        <p class="kicker">06 · Contato e redes</p>
         <h2 class="display">Vem <span class="vermelho">junto</span></h2>
       </div>
 
@@ -1124,7 +1109,7 @@
           </p>
           <div class="contato-acoes">
             <button type="button" id="btn-copiar-email" class="btn-primary">Copiar e-mail</button>
-            <a class="btn-secondary" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Baixar Mídia Kit (PDF)</a>
+            <a class="btn-secondary" href="public/assets/midia-kit-corrida.pdf" target="_blank" rel="noopener">Baixar Mídia Kit (PDF)</a>
           </div>
           <p class="contato-nota">Aberto a entregas-piloto e parcerias alinhadas à rotina real de corrida de rua.</p>
         </div>
@@ -1214,20 +1199,6 @@
   </div>
 </footer>
 
-<!-- Input oculto para anexar prints reais do Insights em prévia local -->
-<input type="file" id="input-print" accept="image/*" hidden>
-
-<!-- Lightbox para visualizar print anexado em tela cheia -->
-<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização do print">
-  <div class="lightbox-inner">
-    <div class="lightbox-head">
-      <span id="lightbox-titulo" class="kicker" style="color:#E5E5E0">Print do Insights</span>
-      <button type="button" id="lightbox-fechar" class="lightbox-close" aria-label="Fechar visualização">✕</button>
-    </div>
-    <img id="lightbox-img" src="" alt="Print anexado do Insights">
-  </div>
-</div>
-
 <script>
   // Copiar e-mail com feedback imediato
   const btnCopiar = document.getElementById('btn-copiar-email');
@@ -1242,83 +1213,6 @@
       }
     });
   }
-
-  // Prévia local de prints do Insights abaixo de cada case
-  const inputPrint = document.getElementById('input-print');
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-  const lightboxTitulo = document.getElementById('lightbox-titulo');
-  const lightboxFechar = document.getElementById('lightbox-fechar');
-  let activePreviewId = null;
-
-  document.querySelectorAll('.btn-anexar').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      activePreviewId = btn.getAttribute('data-target');
-      inputPrint.value = '';
-      inputPrint.click();
-    });
-  });
-
-  inputPrint.addEventListener('change', () => {
-    const file = inputPrint.files && inputPrint.files[0];
-    if (!file || !activePreviewId) return;
-    const container = document.getElementById(activePreviewId);
-    if (!container) return;
-
-    const url = URL.createObjectURL(file);
-    container.innerHTML = '';
-
-    const thumbBtn = document.createElement('button');
-    thumbBtn.type = 'button';
-    thumbBtn.className = 'print-thumb-btn';
-    thumbBtn.setAttribute('aria-label', 'Ampliar print anexado');
-
-    const img = document.createElement('img');
-    img.src = url;
-    img.alt = 'Print do Insights anexado para prévia';
-    thumbBtn.appendChild(img);
-
-    thumbBtn.addEventListener('click', () => {
-      lightboxImg.src = url;
-      lightboxTitulo.textContent = file.name;
-      lightbox.classList.add('aberto');
-      lightboxFechar.focus();
-    });
-
-    const caption = document.createElement('div');
-    caption.className = 'print-caption';
-    const nome = document.createElement('div');
-    nome.textContent = 'Print anexado (prévia local): ' + file.name + ' — clique na imagem para ampliar.';
-    const btnRemover = document.createElement('button');
-    btnRemover.type = 'button';
-    btnRemover.textContent = 'Remover print';
-    btnRemover.addEventListener('click', () => {
-      URL.revokeObjectURL(url);
-      container.innerHTML = '';
-      container.classList.remove('ativo');
-    });
-
-    caption.appendChild(nome);
-    caption.appendChild(btnRemover);
-    container.appendChild(thumbBtn);
-    container.appendChild(caption);
-    container.classList.add('ativo');
-  });
-
-  function fecharLightbox() {
-    lightbox.classList.remove('aberto');
-  }
-
-  lightboxFechar.addEventListener('click', fecharLightbox);
-  lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) fecharLightbox();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightbox.classList.contains('aberto')) {
-      fecharLightbox();
-    }
-  });
-
 </script>
 
 </body>
