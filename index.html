@@ -18,9 +18,9 @@
     --offwhite:#F4F4F1;
     --papel:#FFFFFF;
     --vermelho:#E63329;
-    --azul:#1F6FEB;
-    --azul-escuro:#1658C7;
-    --azul-sobre-escuro:#58A6FF;
+    --azul:#0B0B0C;
+    --azul-escuro:#E63329;
+    --azul-sobre-escuro:#F4F4F1;
     --cinza:#5E5E5B;
     --cinza-claro:#A3A39E;
     --linha:#D8D8D2;
@@ -38,7 +38,7 @@
   }
   a{color:inherit}
   button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  a:focus-visible,button:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--vermelho);outline-offset:3px}
 
   .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
   .display{
@@ -112,6 +112,9 @@
 
   /* Abertura */
   .hero{padding:88px 0 72px}
+  .hero-grid{display:grid;grid-template-columns:1fr minmax(220px,340px);gap:48px;align-items:center}
+  .hero-foto{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block}
+  @media (max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-foto{max-width:320px}}
   .hero h1{
     font-size:clamp(76px,13vw,156px);
     line-height:.92;
@@ -894,7 +897,8 @@
 
 <main>
   <div class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+     <div>
       <p class="kicker">Atleta amador de corrida<span class="sep">·</span>Rio de Janeiro</p>
       <h1 class="display">João <span class="vermelho">Marcos</span></h1>
       <p class="assinatura">Corrida • Disciplina • Fé</p>
@@ -903,6 +907,8 @@
         <a class="btn-primary" href="#cases">Ver cases e provas</a>
         <a class="btn-secondary" href="#previas">Ver prévia de tudo</a>
       </div>
+     </div>
+     <img class="hero-foto" src="/public/assets/img/joao-meia-rio-pb.jpg" alt="João Marcos correndo a Meia Maratona do Rio, foto em preto e branco" width="1080" height="1350">
     </div>
   </div>
 
@@ -917,8 +923,8 @@
       <div class="kpi-grid">
         <article class="kpi">
           <div class="kpi-valor num">+58%</div>
-          <p class="kpi-legenda">crescimento no Instagram em 17 dias</p>
-          <p class="kpi-medicao">Base subiu de 1.102 para 1.739 seguidores orgânicos entre 04 e 21/12/2026, sem anúncios pagos.</p>
+          <p class="kpi-legenda">de seguidores no Instagram em 17 dias</p>
+          <p class="kpi-medicao">Base subiu de 1.102 para 1.739 entre 04 e 21/12/2026. Cerca de dois terços vieram em 05 e 06/12, com um Reel de humor sobre o Rio (1,58 mi de views).</p>
         </article>
 
         <article class="kpi">
@@ -961,11 +967,11 @@
           <div class="case-topo">
             <div class="case-destaque">
               <div class="case-num num">+58%</div>
-              <p class="case-legenda">de crescimento na base do Instagram em 17 dias, 100% orgânico</p>
+              <p class="case-legenda">de seguidores no Instagram em 17 dias, puxados por um Reel sobre o Rio</p>
             </div>
             <div class="case-corpo">
               <p class="case-meta">Case 01<span class="sep">·</span>Crescimento de audiência<span class="sep">·</span>04 a 21/12/2026</p>
-              <h3>Retomada editorial com rotina real de corredor</h3>
+              <h3>Um Reel de humor sobre o Rio trouxe gente nova</h3>
 
               <div class="antes-depois" aria-label="Comparativo antes e depois">
                 <div class="ad-col">
@@ -981,16 +987,16 @@
 
               <div class="case-etapas">
                 <div>
-                  <p class="etapa-titulo">Objetivo</p>
-                  <p class="etapa-texto">Atrair corredores amadores do RJ com conteúdo útil, sem promessas de performance de elite.</p>
+                  <p class="etapa-titulo">O que foi feito</p>
+                  <p class="etapa-texto">Humor com a cidade, publicado em 05/12/2026. Não foi conteúdo de corrida.</p>
                 </div>
                 <div>
-                  <p class="etapa-titulo">Ação</p>
-                  <p class="etapa-texto">Sequência de Reels de corrida (utilidade, pace real, volta aos longões e prova de rua).</p>
+                  <p class="etapa-titulo">Resultado</p>
+                  <p class="etapa-texto">1,58 mi de views. Em 05 e 06/12 chegaram 412 seguidores novos, cerca de dois terços do ganho do período.</p>
                 </div>
                 <div>
                   <p class="etapa-titulo">Aprendizado</p>
-                  <p class="etapa-texto">Falar da rotina real com números transparentes retém o público que corre nos mesmos ritmos.</p>
+                  <p class="etapa-texto">Esse público não veio pela corrida. O próximo passo é medir quantos ficam com o conteúdo de treino e prova.</p>
                 </div>
               </div>
             </div>
@@ -998,10 +1004,9 @@
 
           <div class="evidencia">
             <div class="evidencia-info">
-              <strong>Evidência (Instagram Insights):</strong> período 04/12 a 21/12/2026<span class="sep">·</span>+637 seguidores líquidos<span class="sep">·</span>sem tráfego pago
+              <strong>Evidência (Instagram Insights):</strong> Metricool, período 04/12 a 21/12/2026<span class="sep">·</span>+637 seguidores líquidos
             </div>
             <div class="evidencia-acoes">
-              <button type="button" class="link-discreto btn-anexar" data-target="preview-crescimento">Anexar print do Insights</button>
               <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
             </div>
           </div>
@@ -1053,7 +1058,6 @@
               <strong>Evidência (Metricool &amp; Insights):</strong> publicado em 08/12/2026<span class="sep">·</span><span class="num">1.951</span> views<span class="sep">·</span><span class="num">1.297</span> alcance<span class="sep">·</span><span class="num">68</span> compartilhamentos<span class="sep">·</span><span class="num">4</span> salvamentos
             </div>
             <div class="evidencia-acoes">
-              <button type="button" class="link-discreto btn-anexar" data-target="preview-garmin">Anexar print do Insights</button>
               <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
             </div>
           </div>
@@ -1073,13 +1077,13 @@
 
               <div class="antes-depois" aria-label="Comparativo com média de um Reels">
                 <div class="ad-col">
-                  <div class="ad-rotulo">Média de 1 Reels de corrida</div>
+                  <div class="ad-rotulo">Média por Reels nos 7 Reels de corrida</div>
                   <div class="ad-valor num">1.609 views · 1.283 alcance</div>
                 </div>
                 <div class="ad-seta" aria-hidden="true">→</div>
                 <div class="ad-col depois">
-                  <div class="ad-rotulo">Cobertura em 2 dias (2 Reels)</div>
-                  <div class="ad-valor num">4.031 views · 3.267 alcance</div>
+                  <div class="ad-rotulo">Média por Reels nos 2 Reels da cobertura</div>
+                  <div class="ad-valor num">2.016 views · 1.634 alcance</div>
                 </div>
               </div>
 
@@ -1094,7 +1098,7 @@
                 </div>
                 <div>
                   <p class="etapa-titulo">Aprendizado</p>
-                  <p class="etapa-texto">Narrativa contínua de véspera + largada multiplica o alcance e valida o formato para ativações de prova.</p>
+                  <p class="etapa-texto">A cobertura teve média de views 25% acima dos outros Reels de corrida. A amostra é de 2 Reels: serve de indício, não de prova.</p>
                 </div>
               </div>
             </div>
@@ -1105,7 +1109,6 @@
               <strong>Evidência (Instagram Insights):</strong> publicado em 06/12/2026<span class="sep">·</span><span class="num">2</span> Reels<span class="sep">·</span><span class="num">3.267</span> alcance<span class="sep">·</span><span class="num">115</span> interações<span class="sep">·</span>sem parceria paga ou permuta
             </div>
             <div class="evidencia-acoes">
-              <button type="button" class="link-discreto btn-anexar" data-target="preview-caixa">Anexar print do Insights</button>
               <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
             </div>
           </div>
