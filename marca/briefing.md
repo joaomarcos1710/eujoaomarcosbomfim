@@ -442,10 +442,10 @@ Quero um resultado que tenha personalidade, coerência e qualidade visual, sem p
 
 **JOÃO MARCOS**
 
-**CORRIDA • DISCIPLINA • FÉ**
+**Corrida • Disciplina • Fé**
 
 Atleta amador em constante evolução.
 
 Uma jornada real de esporte, desafios, aprendizados e propósito.
 
-**Não é sobre chegar primeiro. É sobre continuar evoluindo.**
+**Um dia de cada vez, no meu ritmo. Sem medo.**

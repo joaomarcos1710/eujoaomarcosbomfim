@@ -5,151 +5,1315 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>João Marcos | Atleta amador de corrida</title>
 <meta name="description" content="Corredor amador de rua do Rio de Janeiro. Corrida, disciplina e fé, com números reais.">
+<meta property="og:title" content="João Marcos | Atleta amador de corrida">
+<meta property="og:description" content="Corredor amador de rua do Rio de Janeiro. Corrida, disciplina e fé, com números reais.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* Paleta oficial (marca/identidade-visual.md) */
+  /* Paleta oficial (marca/identidade-visual.md) com contraste WCAG AA */
   :root{
-    --preto:#0B0B0C; --offwhite:#F4F4F1; --vermelho:#E63329;
-    --cinza:#8A8A8A; --azul:#1F6FEB; --linha:#DCDCD7;
+    --preto:#0B0B0C;
+    --superficie-escura:#151517;
+    --offwhite:#F4F4F1;
+    --papel:#FFFFFF;
+    --vermelho:#E63329;
+    --azul:#1F6FEB;
+    --azul-escuro:#1658C7;
+    --azul-sobre-escuro:#58A6FF;
+    --cinza:#5E5E5B;
+    --cinza-claro:#A3A39E;
+    --linha:#D8D8D2;
+    --linha-escura:#27272B;
+    --ease:cubic-bezier(0.16, 1, 0.3, 1);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--offwhite);color:var(--preto);font:400 18px/1.6 "Hanken Grotesk",system-ui,sans-serif}
-  a{color:inherit}
-  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-  .display{font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;line-height:.9;letter-spacing:.5px}
-  .vermelho{color:var(--vermelho)}
-  .rotulo{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cinza)}
 
-  /* Topo */
-  header{padding:20px 0;border-bottom:1px solid var(--linha)}
-  header .wrap{display:flex;justify-content:space-between;align-items:center}
-  header nav a{margin-left:20px;font-size:15px;font-weight:600;text-decoration:none}
-  header nav a:hover{color:var(--vermelho)}
-  @media (max-width:560px){header nav{display:none}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--offwhite);
+    color:var(--preto);
+    font:400 16px/1.65 "Hanken Grotesk",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .display{
+    font-family:"League Gothic",Impact,sans-serif;
+    text-transform:uppercase;
+    line-height:.92;
+    letter-spacing:.4px;
+    text-wrap:balance;
+  }
+  .num{font-variant-numeric:tabular-nums}
+  .vermelho{color:var(--vermelho)}
+  .azul{color:var(--azul)}
+  .kicker{
+    font-size:13px;
+    font-weight:600;
+    color:var(--cinza);
+    letter-spacing:.02em;
+  }
+  .sep{margin:0 8px;color:var(--cinza-claro)}
+
+  /* Topo — contrato limpo de 3 zonas em 1 linha */
+  header{
+    padding:20px 0;
+    border-bottom:1px solid var(--linha);
+  }
+  header .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:32px;
+  }
+  .brand{
+    font-weight:700;
+    font-size:16px;
+    text-decoration:none;
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+  header nav{
+    display:flex;
+    align-items:center;
+    gap:28px;
+  }
+  header nav a{
+    font-size:14px;
+    font-weight:600;
+    color:var(--cinza);
+    text-decoration:none;
+    white-space:nowrap;
+    flex-shrink:0;
+    padding:8px 0;
+    transition:color 160ms var(--ease);
+  }
+  header nav a:hover{color:var(--preto);text-decoration:underline;text-underline-offset:6px}
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:40px;
+    padding:8px 18px;
+    background:var(--preto);
+    color:var(--offwhite);
+    font-size:14px;
+    font-weight:600;
+    text-decoration:none;
+    white-space:nowrap;
+    flex-shrink:0;
+    transition:background-color 160ms var(--ease);
+  }
+  .nav-cta:hover{background:var(--vermelho)}
 
   /* Abertura */
-  .hero{padding:72px 0 64px}
-  .hero h1{font-size:clamp(72px,16vw,168px);line-height:1;margin-top:24px}
-  .assinatura{margin-top:16px;font-weight:700;letter-spacing:4px;font-size:15px}
-  .hero p.lead{margin-top:28px;max-width:560px;font-size:21px}
+  .hero{padding:88px 0 72px}
+  .hero h1{
+    font-size:clamp(76px,13vw,156px);
+    line-height:.92;
+    margin-top:18px;
+  }
+  .assinatura{
+    margin-top:20px;
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:.08em;
+    color:var(--preto);
+  }
+  .hero-lead{
+    margin-top:28px;
+    max-width:640px;
+    font-size:20px;
+    line-height:1.55;
+    color:#262628;
+  }
+  .hero-actions{
+    margin-top:32px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    align-items:center;
+  }
+  .btn-primary{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:46px;
+    padding:12px 24px;
+    background:var(--preto);
+    color:var(--offwhite);
+    text-decoration:none;
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+    transition:background-color 160ms var(--ease);
+  }
+  .btn-primary:hover{background:var(--vermelho)}
+  .btn-secondary{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:46px;
+    padding:12px 24px;
+    border:1px solid var(--preto);
+    color:var(--preto);
+    text-decoration:none;
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+    transition:background-color 160ms var(--ease),color 160ms var(--ease);
+  }
+  .btn-secondary:hover{background:var(--preto);color:var(--offwhite)}
 
-  section{padding:64px 0;border-top:1px solid var(--linha)}
-  section h2{font-size:clamp(48px,9vw,84px);margin:8px 0 24px}
+  /* Seções com ritmo de respiro */
+  section{padding:88px 0;border-top:1px solid var(--linha)}
+  .sec-head{max-width:680px}
+  .sec-head h2{
+    font-size:clamp(48px,7vw,80px);
+    margin-top:10px;
+  }
+  .sec-head p.intro{
+    margin-top:16px;
+    font-size:17px;
+    color:var(--cinza);
+  }
 
-  /* Sobre */
-  .modalidades{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:32px}
-  .card{background:#fff;border:1px solid var(--linha);padding:20px}
-  .card .num{font-family:"League Gothic",Impact,sans-serif;font-size:40px;color:var(--vermelho);line-height:1}
-  .card h3{font-size:18px;margin:8px 0 4px}
-  .card p{font-size:15px;color:#3a3a3a}
+  /* 01 · Faixa de 3 números principais (grupo ímpar para foco) */
+  .numeros-faixa{
+    background:var(--papel);
+    padding:80px 0;
+  }
+  .kpi-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:48px;
+    margin-top:48px;
+  }
+  .kpi{
+    padding-top:24px;
+    border-top:1px solid var(--linha);
+  }
+  .kpi-valor{
+    font-family:"League Gothic",Impact,sans-serif;
+    font-size:clamp(68px,8.5vw,108px);
+    line-height:.92;
+    color:var(--azul);
+    font-variant-numeric:tabular-nums;
+  }
+  .kpi-legenda{
+    margin-top:14px;
+    font-size:18px;
+    font-weight:700;
+    color:var(--preto);
+    line-height:1.35;
+  }
+  .kpi-medicao{
+    margin-top:8px;
+    font-size:14px;
+    color:var(--cinza);
+    line-height:1.55;
+  }
+  .audiencia-redes{
+    margin-top:56px;
+    padding-top:24px;
+    border-top:1px solid var(--linha);
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:16px 32px;
+    font-size:14px;
+    color:var(--cinza);
+  }
+  .audiencia-redes strong{color:var(--preto);font-weight:700}
 
-  /* Temporada (bloco escuro) */
-  .temporada{background:var(--preto);color:var(--offwhite);border-top:0}
-  .temporada .rotulo{color:var(--cinza)}
-  .fases{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2px;margin-top:32px}
-  .fase{background:#1a1a1c;padding:20px}
-  .fase .display{font-size:34px}
-  .fase p{font-size:15px;color:#c9c9c4;margin-top:6px}
-  .dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:32px}
-  .dado .valor{font-family:"League Gothic",Impact,sans-serif;font-size:48px;color:var(--azul);line-height:1}
-  .dado .legenda{font-size:13px;color:var(--cinza);letter-spacing:1px;text-transform:uppercase}
+  /* 02 · Cases em sequência — hierarquia clara de 3 escalas + evidência abaixo */
+  .cases-lista{
+    margin-top:56px;
+    display:flex;
+    flex-direction:column;
+    gap:64px;
+  }
+  .case-bloco{
+    background:var(--papel);
+    border:1px solid var(--linha);
+    padding:40px;
+  }
+  .case-topo{
+    display:grid;
+    grid-template-columns:minmax(220px,320px) minmax(0,1fr);
+    gap:40px;
+    align-items:start;
+  }
+  .case-destaque .case-num{
+    font-family:"League Gothic",Impact,sans-serif;
+    font-size:clamp(72px,8vw,104px);
+    line-height:.9;
+    color:var(--azul);
+    font-variant-numeric:tabular-nums;
+  }
+  .case-destaque .case-legenda{
+    margin-top:12px;
+    font-size:15px;
+    color:var(--cinza);
+    line-height:1.45;
+  }
 
-  /* Livro e contato */
-  .livro{display:flex;gap:32px;flex-wrap:wrap;align-items:center}
-  .livro .texto{flex:1 1 320px}
-  .botao{display:inline-block;margin-top:20px;padding:14px 22px;background:var(--preto);color:var(--offwhite);text-decoration:none;font-weight:700;letter-spacing:1px}
-  .botao:hover{background:var(--vermelho)}
-  .redes{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-  .redes a{display:block;padding:10px 16px;border:1px solid var(--preto);text-decoration:none;font-weight:600}
+  /* Antes -> Depois lado a lado */
+  .antes-depois{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    gap:16px;
+    align-items:center;
+    padding:18px 0 24px;
+    border-bottom:1px solid var(--linha);
+  }
+  .ad-col .ad-rotulo{
+    font-size:12px;
+    font-weight:600;
+    color:var(--cinza);
+  }
+  .ad-col .ad-valor{
+    margin-top:4px;
+    font-size:20px;
+    font-weight:700;
+    color:var(--preto);
+    font-variant-numeric:tabular-nums;
+  }
+  .ad-col.depois .ad-valor{color:var(--azul-escuro)}
+  .ad-seta{
+    font-size:20px;
+    font-weight:700;
+    color:var(--cinza);
+  }
+
+  .case-corpo h3{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:4px;
+    color:var(--preto);
+  }
+  .case-meta{
+    font-size:13px;
+    color:var(--cinza);
+    margin-bottom:16px;
+  }
+  .case-etapas{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px;
+  }
+  .etapa-titulo{
+    font-size:13px;
+    font-weight:700;
+    color:var(--preto);
+    margin-bottom:4px;
+  }
+  .etapa-texto{
+    font-size:14px;
+    color:var(--cinza);
+    line-height:1.55;
+  }
+
+  /* Evidência / Print do Insights abaixo do número, em tamanho menor */
+  .evidencia{
+    margin-top:28px;
+    padding-top:20px;
+    border-top:1px solid var(--linha);
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .evidencia-info{
+    font-size:13px;
+    color:var(--cinza);
+    line-height:1.5;
+  }
+  .evidencia-info strong{color:var(--preto);font-weight:600}
+  .evidencia-acoes{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:16px;
+  }
+  .link-discreto{
+    font-size:13px;
+    font-weight:600;
+    color:var(--preto);
+    text-decoration:underline;
+    text-underline-offset:4px;
+    padding:8px 0;
+    min-height:40px;
+    display:inline-flex;
+    align-items:center;
+    white-space:nowrap;
+    transition:color 160ms var(--ease);
+  }
+  .link-discreto:hover{color:var(--vermelho)}
+  .print-preview{
+    margin-top:16px;
+    display:none;
+    align-items:flex-start;
+    gap:16px;
+  }
+  .print-preview.ativo{display:flex}
+  .print-thumb-btn{
+    padding:0;
+    border:1px solid var(--linha);
+    overflow:hidden;
+    flex-shrink:0;
+    transition:opacity 160ms var(--ease);
+  }
+  .print-thumb-btn:hover{opacity:.88}
+  .print-thumb-btn img{
+    display:block;
+    width:180px;
+    height:120px;
+    object-fit:cover;
+  }
+  .print-caption{
+    font-size:13px;
+    color:var(--cinza);
+  }
+  .print-caption button{
+    display:inline-block;
+    margin-top:8px;
+    font-size:13px;
+    font-weight:600;
+    color:var(--vermelho);
+    text-decoration:underline;
+    text-underline-offset:3px;
+    min-height:36px;
+  }
+
+  /* 03 · Bloco escuro: Prova real (Garmin) + Temporada 1 */
+  .temporada{
+    background:var(--preto);
+    color:var(--offwhite);
+    border-top:0;
+  }
+  .temporada .kicker{color:var(--cinza-claro)}
+  .temporada .intro{color:#C8C8C3}
+
+  .garmin-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:32px;
+    margin-top:44px;
+    padding:32px 0;
+    border-top:1px solid var(--linha-escura);
+    border-bottom:1px solid var(--linha-escura);
+  }
+  .garmin-item .valor{
+    font-family:"League Gothic",Impact,sans-serif;
+    font-size:clamp(48px,6vw,72px);
+    line-height:.95;
+    color:var(--azul-sobre-escuro);
+    font-variant-numeric:tabular-nums;
+  }
+  .garmin-item .legenda{
+    margin-top:8px;
+    font-size:13px;
+    color:var(--cinza-claro);
+    line-height:1.45;
+  }
+
+  .provas-lista{
+    margin-top:28px;
+    width:100%;
+    border-collapse:collapse;
+    font-size:15px;
+  }
+  .provas-lista th{
+    text-align:left;
+    font-size:12px;
+    font-weight:600;
+    color:var(--cinza-claro);
+    padding:12px 12px 12px 0;
+    border-bottom:1px solid var(--linha-escura);
+  }
+  .provas-lista td{
+    padding:14px 12px 14px 0;
+    border-bottom:1px solid var(--linha-escura);
+    color:var(--offwhite);
+    font-variant-numeric:tabular-nums;
+  }
+  .provas-lista td.muted{color:var(--cinza-claro)}
+
+  .fases-wrap{margin-top:56px}
+  .fases-wrap h3{
+    font-size:clamp(34px,4.5vw,48px);
+    margin-top:8px;
+  }
+  .fases{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:2px;
+    margin-top:24px;
+  }
+  .fase{
+    background:var(--superficie-escura);
+    padding:24px;
+  }
+  .fase .display{font-size:32px;color:var(--offwhite)}
+  .fase p{font-size:14px;color:#C8C8C3;margin-top:8px;line-height:1.5}
+  .prova-links{
+    margin-top:24px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .prova-link{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    min-height:44px;
+    padding:10px 18px;
+    border:1px solid var(--linha-escura);
+    color:var(--offwhite);
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    white-space:nowrap;
+    transition:background-color 160ms var(--ease),border-color 160ms var(--ease);
+  }
+  .prova-link:hover{background:var(--superficie-escura);border-color:var(--azul-sobre-escuro)}
+
+  /* 04 · Formatos para marcas e Jornada pessoal */
+  .duas-colunas{
+    display:grid;
+    grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
+    gap:64px;
+    margin-top:44px;
+    align-items:start;
+  }
+  .lista-formatos{
+    list-style:none;
+    border-top:1px solid var(--linha);
+  }
+  .lista-formatos li{
+    display:grid;
+    grid-template-columns:44px minmax(0,1fr);
+    gap:16px;
+    padding:20px 0;
+    border-bottom:1px solid var(--linha);
+    align-items:baseline;
+  }
+  .lista-formatos .idx{
+    font-family:"League Gothic",Impact,sans-serif;
+    font-size:30px;
+    color:var(--vermelho);
+    line-height:1;
+    font-variant-numeric:tabular-nums;
+  }
+  .lista-formatos h3{font-size:17px;font-weight:700;color:var(--preto)}
+  .lista-formatos p{font-size:14px;color:var(--cinza);margin-top:4px;line-height:1.55}
+
+  .coluna-sobre{
+    padding-top:20px;
+    border-top:1px solid var(--linha);
+  }
+  .coluna-sobre h3{font-size:20px;font-weight:700;color:var(--preto)}
+  .coluna-sobre p{margin-top:12px;font-size:15px;color:var(--cinza);line-height:1.6}
+  .modalidades-lista{
+    margin-top:24px;
+    padding-top:20px;
+    border-top:1px solid var(--linha);
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .mod-item strong{display:block;font-size:15px;color:var(--preto)}
+  .mod-item span{font-size:14px;color:var(--cinza)}
+  .livro-bloco{
+    margin-top:28px;
+    padding-top:24px;
+    border-top:1px solid var(--linha);
+  }
+  .frase-editorial{
+    margin-top:56px;
+    padding:32px 0;
+    border-top:1px solid var(--linha);
+    border-bottom:1px solid var(--linha);
+    font-size:clamp(22px,3vw,28px);
+    font-weight:600;
+    line-height:1.35;
+    max-width:740px;
+    color:var(--preto);
+  }
+
+  /* 05 · Contato fácil de achar */
+  .contato-grid{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:48px;
+    align-items:start;
+  }
+  .contato-direto{
+    padding-top:24px;
+    border-top:1px solid var(--linha);
+  }
+  .email-destaque{
+    font-size:clamp(22px,3vw,30px);
+    font-weight:700;
+    color:var(--preto);
+    text-decoration:none;
+    word-break:break-word;
+  }
+  .email-destaque:hover{color:var(--vermelho)}
+  .contato-acoes{
+    margin-top:20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+  }
+  .contato-nota{
+    margin-top:16px;
+    font-size:14px;
+    color:var(--cinza);
+  }
+  .redes-bloco{
+    padding-top:24px;
+    border-top:1px solid var(--linha);
+  }
+  .redes{
+    list-style:none;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    margin-top:16px;
+  }
+  .redes a{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    min-height:48px;
+    padding:12px 16px;
+    border:1px solid var(--preto);
+    text-decoration:none;
+    font-size:15px;
+    font-weight:600;
+    transition:background-color 160ms var(--ease),color 160ms var(--ease);
+  }
   .redes a:hover{background:var(--preto);color:var(--offwhite)}
-  footer{padding:32px 0;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha)}
-  blockquote{font-size:24px;font-weight:600;border-left:4px solid var(--vermelho);padding-left:20px;margin-top:32px;max-width:640px}
+  .rede-nome{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    white-space:nowrap;
+  }
+  .rede-icon{
+    width:20px;
+    height:20px;
+    flex-shrink:0;
+    display:block;
+  }
+  .rede-handle{font-size:13px;font-weight:400;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  footer{
+    padding:36px 0;
+    font-size:14px;
+    color:var(--cinza);
+    border-top:1px solid var(--linha);
+  }
+  footer .wrap{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:12px 24px;
+  }
+
+  /* Lightbox para visualização de prints anexados */
+  .lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(11,11,12,.88);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+    z-index:100;
+  }
+  .lightbox.aberto{display:flex}
+  .lightbox-inner{
+    max-width:900px;
+    width:100%;
+    background:var(--preto);
+    border:1px solid var(--linha-escura);
+    padding:20px;
+    color:var(--offwhite);
+  }
+  .lightbox-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:16px;
+    margin-bottom:16px;
+  }
+  .lightbox-close{
+    min-width:44px;
+    min-height:44px;
+    color:var(--offwhite);
+    font-size:20px;
+    font-weight:700;
+    border:1px solid var(--linha-escura);
+  }
+  .lightbox-close:hover{background:var(--vermelho);border-color:var(--vermelho)}
+  .lightbox img{
+    display:block;
+    max-width:100%;
+    max-height:72vh;
+    margin:0 auto;
+    object-fit:contain;
+  }
+
+  @media (max-width:900px){
+    .kpi-grid{grid-template-columns:1fr;gap:36px}
+    .case-topo{grid-template-columns:1fr;gap:28px}
+    .case-etapas{grid-template-columns:1fr;gap:18px}
+    .garmin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .fases{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .duas-colunas,.contato-grid{grid-template-columns:1fr;gap:40px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    header nav{display:none}
+    .hero{padding:56px 0 48px}
+    section{padding:64px 0}
+    .numeros-faixa{padding:56px 0}
+    .case-bloco{padding:24px 20px}
+    .antes-depois{grid-template-columns:1fr;gap:10px}
+    .ad-seta{display:none}
+    .garmin-grid,.fases,.redes{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <strong>@eujoaomarcosbomfim</strong>
-    <nav><a href="#sobre">Sobre</a><a href="#temporada">Temporada</a><a href="#contato">Contato</a></nav>
+    <a class="brand" href="#">@eujoaomarcosbomfim</a>
+    <nav aria-label="Navegação principal">
+      <a href="#numeros">Números</a>
+      <a href="#cases">Cases</a>
+      <a href="#temporada">Prova real</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="nav-cta" href="#contato">Falar comigo</a>
   </div>
 </header>
 
 <main>
   <div class="hero">
     <div class="wrap">
-      <p class="rotulo">Atleta amador de corrida · Rio de Janeiro</p>
+      <p class="kicker">Atleta amador de corrida<span class="sep">·</span>Rio de Janeiro</p>
       <h1 class="display">João <span class="vermelho">Marcos</span></h1>
-      <p class="assinatura">CORRIDA • DISCIPLINA • FÉ</p>
-      <p class="lead">Corro meia maratona, treino CrossFit e estou aprendendo a nadar. Aqui eu documento a jornada com números reais, nos dias bons e nos ruins.</p>
+      <p class="assinatura">Corrida • Disciplina • Fé</p>
+      <p class="hero-lead">Mostro como um corredor amador decide qual tênis comprar, o que levar na prova e em qual corrida se inscrever. Documento a jornada com números reais — um dia de cada vez, no meu ritmo. Sem medo.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#cases">Ver cases e provas</a>
+        <a class="btn-secondary" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Abrir Mídia Kit (PDF)</a>
+      </div>
     </div>
   </div>
 
-  <section id="sobre">
+  <!-- 01 · Faixa de números no topo: 3 métricas-chave (grupo ímpar) -->
+  <section id="numeros" class="numeros-faixa">
     <div class="wrap">
-      <p class="rotulo">01 · Sobre</p>
-      <h2 class="display">Uma jornada <span class="vermelho">real</span></h2>
-      <p>Não sou atleta profissional nem treinador. Sou um cara que concilia trabalho, família e treino, como a maioria de quem me acompanha. É dessa perspectiva que eu falo.</p>
-      <div class="modalidades">
-        <div class="card"><div class="num">01</div><h3>Corrida</h3><p>O centro de tudo. Foco em meia maratona.</p></div>
-        <div class="card"><div class="num">02</div><h3>CrossFit e musculação</h3><p>A base de força que sustenta os quilômetros.</p></div>
-        <div class="card"><div class="num">03</div><h3>Natação</h3><p>A etapa nova. Ainda aprendendo.</p></div>
+      <div class="sec-head">
+        <p class="kicker">01 · Números verificados<span class="sep">·</span>Fonte: Metricool e Instagram Insights (24/09 a 22/12/2026)</p>
+        <h2 class="display">Alcance <span class="vermelho">real</span> em corrida</h2>
       </div>
-      <blockquote>"Não corro para ser melhor que os outros. Corro para ser melhor do que fui ontem."</blockquote>
+
+      <div class="kpi-grid">
+        <article class="kpi">
+          <div class="kpi-valor num">+58%</div>
+          <p class="kpi-legenda">crescimento no Instagram em 17 dias</p>
+          <p class="kpi-medicao">Base subiu de 1.102 para 1.739 seguidores orgânicos entre 04 e 21/12/2026, sem anúncios pagos.</p>
+        </article>
+
+        <article class="kpi">
+          <div class="kpi-valor num">4,9%</div>
+          <p class="kpi-legenda">engajamento médio em corrida</p>
+          <p class="kpi-medicao">442 interações ÷ 8.983 pessoas alcançadas em 7 Reels de corrida (01 a 09/12/2026), somente orgânico.</p>
+        </article>
+
+        <article class="kpi">
+          <div class="kpi-valor num">1.609</div>
+          <p class="kpi-legenda">views médias por Reels de corrida</p>
+          <p class="kpi-medicao">Média de 1.283 pessoas alcançadas nos 7 Reels de corrida do período. Sem contabilizar o vídeo viral de humor (1,58 MI).</p>
+        </article>
+      </div>
+
+      <div class="audiencia-redes">
+        <div>
+          <strong>Audiência por rede:</strong>
+          Instagram <span class="num">1.739</span> (21/12)<span class="sep">·</span>
+          TikTok <span class="num">2.180</span> (20/12, vídeo com 94 mil views)<span class="sep">·</span>
+          YouTube <span class="num">19.065</span> views totais (canal criado em 20/11)
+        </div>
+        <div class="num"><strong>3.945+</strong> contas somadas</div>
+      </div>
     </div>
   </section>
 
+  <!-- 02 · Cases em sequência: número em destaque + antes/depois + evidência abaixo -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">02 · Cases orgânicos<span class="sep">·</span>Objetivo, ação, resultado e aprendizado</p>
+        <h2 class="display">Conteúdo que gera <span class="vermelho">resposta</span></h2>
+        <p class="intro">Cada bloco traz o resultado principal em destaque, o comparativo lado a lado e o registro da fonte no período medido.</p>
+      </div>
+
+      <div class="cases-lista">
+        <!-- Case 1 -->
+        <article class="case-bloco" data-case="crescimento">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">+58%</div>
+              <p class="case-legenda">de crescimento na base do Instagram em 17 dias, 100% orgânico</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 01<span class="sep">·</span>Crescimento de audiência<span class="sep">·</span>04 a 21/12/2026</p>
+              <h3>Retomada editorial com rotina real de corredor</h3>
+
+              <div class="antes-depois" aria-label="Comparativo antes e depois">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Antes (04/12/2026)</div>
+                  <div class="ad-valor num">1.102 seguidores</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Depois (21/12/2026)</div>
+                  <div class="ad-valor num">1.739 seguidores (+637)</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Atrair corredores amadores do RJ com conteúdo útil, sem promessas de performance de elite.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Sequência de Reels de corrida (utilidade, pace real, volta aos longões e prova de rua).</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Falar da rotina real com números transparentes retém o público que corre nos mesmos ritmos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Evidência (Instagram Insights):</strong> período 04/12 a 21/12/2026<span class="sep">·</span>+637 seguidores líquidos<span class="sep">·</span>sem tráfego pago
+            </div>
+            <div class="evidencia-acoes">
+              <button type="button" class="link-discreto btn-anexar" data-target="preview-crescimento">Anexar print do Insights</button>
+              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
+            </div>
+          </div>
+          <div id="preview-crescimento" class="print-preview" aria-live="polite"></div>
+        </article>
+
+        <!-- Case 2 -->
+        <article class="case-bloco" data-case="garmin">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">8,2%</div>
+              <p class="case-legenda">de engajamento e 68 compartilhamentos em 1 Reels de utilidade</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 02<span class="sep">·</span>Utilidade e equipamento<span class="sep">·</span>08/12/2026</p>
+              <h3>Mostrador Garmin de Natal</h3>
+
+              <div class="antes-depois" aria-label="Comparativo em relação à média">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Média dos 7 Reels de corrida</div>
+                  <div class="ad-valor num">4,9% engajamento</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Reels Mostrador Garmin</div>
+                  <div class="ad-valor num">8,2% · 68 envios</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Testar conteúdo prático voltado para quem já usa relógio esportivo no dia a dia.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Reels curto e direto mostrando o mostrador temático no Garmin, sem roteiro publicitário.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Dica prática gera envio direto: foi o maior número de compartilhamentos entre os vídeos de corrida.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Evidência (Metricool &amp; Insights):</strong> publicado em 08/12/2026<span class="sep">·</span><span class="num">1.951</span> views<span class="sep">·</span><span class="num">1.297</span> alcance<span class="sep">·</span><span class="num">68</span> compartilhamentos<span class="sep">·</span><span class="num">4</span> salvamentos
+            </div>
+            <div class="evidencia-acoes">
+              <button type="button" class="link-discreto btn-anexar" data-target="preview-garmin">Anexar print do Insights</button>
+              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
+            </div>
+          </div>
+          <div id="preview-garmin" class="print-preview" aria-live="polite"></div>
+        </article>
+
+        <!-- Case 3 -->
+        <article class="case-bloco" data-case="caixa">
+          <div class="case-topo">
+            <div class="case-destaque">
+              <div class="case-num num">4.031</div>
+              <p class="case-legenda">views em 2 Reels orgânicos de cobertura do Circuito CAIXA Rio</p>
+            </div>
+            <div class="case-corpo">
+              <p class="case-meta">Case 03<span class="sep">·</span>Cobertura de prova<span class="sep">·</span>06/12/2026</p>
+              <h3>Circuito CAIXA Rio: véspera e dia de prova</h3>
+
+              <div class="antes-depois" aria-label="Comparativo com média de um Reels">
+                <div class="ad-col">
+                  <div class="ad-rotulo">Média de 1 Reels de corrida</div>
+                  <div class="ad-valor num">1.609 views · 1.283 alcance</div>
+                </div>
+                <div class="ad-seta" aria-hidden="true">→</div>
+                <div class="ad-col depois">
+                  <div class="ad-rotulo">Cobertura em 2 dias (2 Reels)</div>
+                  <div class="ad-valor num">4.031 views · 3.267 alcance</div>
+                </div>
+              </div>
+
+              <div class="case-etapas">
+                <div>
+                  <p class="etapa-titulo">Objetivo</p>
+                  <p class="etapa-texto">Demonstrar na prática o formato de cobertura de prova (pré, largada e pós) oferecido a marcas.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Ação</p>
+                  <p class="etapa-texto">Registro documental na retirada de kit/véspera e no dia da corrida no Rio, sem contrato.</p>
+                </div>
+                <div>
+                  <p class="etapa-titulo">Aprendizado</p>
+                  <p class="etapa-texto">Narrativa contínua de véspera + largada multiplica o alcance e valida o formato para ativações de prova.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="evidencia">
+            <div class="evidencia-info">
+              <strong>Evidência (Instagram Insights):</strong> publicado em 06/12/2026<span class="sep">·</span><span class="num">2</span> Reels<span class="sep">·</span><span class="num">3.267</span> alcance<span class="sep">·</span><span class="num">115</span> interações<span class="sep">·</span>sem parceria paga ou permuta
+            </div>
+            <div class="evidencia-acoes">
+              <button type="button" class="link-discreto btn-anexar" data-target="preview-caixa">Anexar print do Insights</button>
+              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Ver no PDF</a>
+            </div>
+          </div>
+          <div id="preview-caixa" class="print-preview" aria-live="polite"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · Bloco escuro: Prova real (Garmin) e Temporada 1 -->
   <section id="temporada" class="temporada">
     <div class="wrap">
-      <p class="rotulo">02 · Temporada 1</p>
-      <h2 class="display">O <span class="vermelho">Recomeço</span></h2>
-      <p>Fiquei parado desde setembro. A Temporada 1 é a volta, contada semana a semana no Diário de um Corredor.</p>
-      <div class="fases">
-        <div class="fase"><div class="display">Base</div><p>O retorno. Pace sem filtro.</p></div>
-        <div class="fase"><div class="display">Construção</div><p>Volume, longões e dias ruins.</p></div>
-        <div class="fase"><div class="display">Polimento</div><p>Último treino forte.</p></div>
-        <div class="fase"><div class="display">Largada</div><p>O resultado, com contexto.</p></div>
+      <div class="sec-head">
+        <p class="kicker">03 · Prova real<span class="sep">·</span>Registro Garmin Connect</p>
+        <h2 class="display">Números de <span class="vermelho">asfalto</span></h2>
+        <p class="intro">Não sou atleta de elite nem treinador. Meus tempos são de corredor amador real — o mesmo público que forma a maioria nas largadas de rua.</p>
       </div>
-      <!-- Troque "em breve" pelos dados reais quando tiver (ver conteudo/temporada-1-recomeco.md) -->
-      <div class="dados">
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Prova-alvo</div></div>
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Km na temporada</div></div>
-        <div class="dado"><div class="valor">em breve</div><div class="legenda">Meta de tempo</div></div>
+
+      <div class="garmin-grid">
+        <div class="garmin-item">
+          <div class="valor num">21,3 km</div>
+          <div class="legenda">Meia Maratona do Rio · 06/06/2026 (Garmin)</div>
+        </div>
+        <div class="garmin-item">
+          <div class="valor num">2:49:02</div>
+          <div class="legenda">Tempo registrado no relógio Garmin Connect</div>
+        </div>
+        <div class="garmin-item">
+          <div class="valor num">7:55/km</div>
+          <div class="legenda">Pace médio real na meia maratona</div>
+        </div>
+        <div class="garmin-item">
+          <div class="valor num">138 bpm</div>
+          <div class="legenda">Frequência cardíaca média (máx. 161 bpm)</div>
+        </div>
+      </div>
+
+      <table class="provas-lista">
+        <thead>
+          <tr>
+            <th>Prova</th>
+            <th>Data</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Meia Maratona do Rio, 21 km</td>
+            <td class="num">06/06/2026</td>
+            <td>Concluída</td>
+          </tr>
+          <tr>
+            <td>Circuito CAIXA Rio</td>
+            <td class="num">06/12/2026</td>
+            <td>Concluída</td>
+          </tr>
+          <tr>
+            <td>Corrida de Vera Cruz, Rio de Janeiro, 15 km</td>
+            <td class="num">31/12/2026</td>
+            <td class="muted">Próxima prova</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="prova-links">
+        <a class="prova-link" href="https://connect.garmin.com/modern/profile/52dbbdd1-d24c-44d6-8e2c-c0df96ddc863" target="_blank" rel="noopener">
+          <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3.5 22 20.5H2L12 3.5Z"/>
+          </svg>
+          Ver perfil no Garmin Connect
+        </a>
+        <a class="prova-link" href="https://strava.app.link/VSFW2xmV58b" target="_blank" rel="noopener">
+          <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M10.45 2 4.5 13.7h3.55l2.4-4.73 2.4 4.73h3.55L10.45 2Zm5.6 11.7-1.7 3.35-1.7-3.35H9.95L14.35 22l4.4-8.3h-2.7Z"/>
+          </svg>
+          Ver treinos no Strava
+        </a>
+      </div>
+
+      <div class="fases-wrap">
+        <p class="kicker">Temporada 1 · Diário de um Corredor</p>
+        <h3 class="display">O <span class="vermelho">Recomeço</span></h3>
+        <div class="fases">
+          <div class="fase"><div class="display">Base</div><p>O retorno após meses parado. Pace sem filtro.</p></div>
+          <div class="fase"><div class="display">Construção</div><p>Volume semanal, longões e dias difíceis.</p></div>
+          <div class="fase"><div class="display">Polimento</div><p>Ajuste de carga e último treino forte.</p></div>
+          <div class="fase"><div class="display">Largada</div><p>O resultado oficial, sempre com contexto.</p></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="livro">
-    <div class="wrap livro">
-      <div class="texto">
-        <p class="rotulo">03 · Além da corrida</p>
-        <h2 class="display">Entre Luzes <span class="vermelho">e Sombras</span></h2>
-        <p>Também escrevo. <em>Entre Luzes e Sombras: A Jornada de Lia</em> é o meu livro.</p>
-        <a class="botao" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">Ver na Amazon</a>
+  <!-- 04 · Formatos para marcas + Jornada e Livro -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">04 · Parcerias e jornada</p>
+        <h2 class="display">Como trabalhar <span class="vermelho">juntos</span></h2>
       </div>
+
+      <div class="duas-colunas">
+        <div>
+          <ul class="lista-formatos">
+            <li>
+              <div class="idx num">01</div>
+              <div>
+                <h3>Piloto</h3>
+                <p>1 Reels + 3 stories com link ou cupom rastreável para testar resposta da audiência.</p>
+              </div>
+            </li>
+            <li>
+              <div class="idx num">02</div>
+              <div>
+                <h3>Review real</h3>
+                <p>Teste em quilômetros rodados com ficha fixa (conforto, durabilidade, custo-benefício), vídeo e carrossel.</p>
+              </div>
+            </li>
+            <li>
+              <div class="idx num">03</div>
+              <div>
+                <h3>Cobertura de prova</h3>
+                <p>Pré, dia e pós-prova em Reels, stories e carrossel — formato já validado no Circuito CAIXA Rio.</p>
+              </div>
+            </li>
+            <li>
+              <div class="idx num">04</div>
+              <div>
+                <h3>UGC</h3>
+                <p>Vídeos de corredor amador real para a marca utilizar nos próprios canais e campanhas.</p>
+              </div>
+            </li>
+            <li>
+              <div class="idx num">05</div>
+              <div>
+                <h3>Calendário de Corridas do RJ</h3>
+                <p>Projeto próprio com 589 provas levantadas (edição jan/2027 em revisão). Espaços para "Prova do mês" e "Kit de largada".</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="coluna-sobre">
+          <h3>Uma jornada real</h3>
+          <p>Concilio trabalho, família e treino com acompanhamento de treinador, como a maioria de quem me acompanha. Todo conteúdo pago leva identificação clara de publicidade.</p>
+
+          <div class="modalidades-lista">
+            <div class="mod-item">
+              <strong>Corrida de rua</strong>
+              <span>O centro de tudo, com foco em 10 km e meia maratona.</span>
+            </div>
+            <div class="mod-item">
+              <strong>CrossFit e musculação</strong>
+              <span>A base de força que sustenta o volume de quilômetros.</span>
+            </div>
+            <div class="mod-item">
+              <strong>Natação</strong>
+              <span>Etapa nova na rotina, aprendendo um passo de cada vez.</span>
+            </div>
+          </div>
+
+          <div class="livro-bloco">
+            <p class="kicker">Além da corrida</p>
+            <h3 style="margin-top:6px">Entre Luzes e Sombras</h3>
+            <p>Também escrevo. <em>Entre Luzes e Sombras: A Jornada de Lia</em> é o meu livro publicado na Amazon.</p>
+            <a class="btn-secondary" style="margin-top:16px" href="https://a.co/d/4Qgg5Ty" target="_blank" rel="noopener">Ver livro na Amazon</a>
+          </div>
+        </aside>
+      </div>
+
+      <p class="frase-editorial">“Não corro para ser melhor que os outros. Corro para ser melhor do que fui ontem.”</p>
     </div>
   </section>
 
+  <!-- 05 · Contato fácil de achar -->
   <section id="contato">
     <div class="wrap">
-      <p class="rotulo">04 · Acompanhe</p>
-      <h2 class="display">Vem <span class="vermelho">junto</span></h2>
-      <ul class="redes">
-        <li><a href="https://instagram.com/eujoaomarcosbomfim" target="_blank" rel="noopener">Instagram</a></li>
-        <!-- Atualize os links abaixo se o @ mudar também nessas redes -->
-        <li><a href="https://youtube.com/@bomfim1710" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://tiktok.com/@bomfim1710" target="_blank" rel="noopener">TikTok</a></li>
-        <li><a href="https://threads.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">Threads</a></li>
-      </ul>
+      <div class="sec-head">
+        <p class="kicker">05 · Contato e redes</p>
+        <h2 class="display">Vem <span class="vermelho">junto</span></h2>
+      </div>
+
+      <div class="contato-grid">
+        <div class="contato-direto">
+          <p class="kicker">Parcerias, pilotos e imprensa</p>
+          <p style="margin-top:12px">
+            <a class="email-destaque" href="mailto:joaomarcosbomfim@icloud.com">joaomarcosbomfim@icloud.com</a>
+          </p>
+          <div class="contato-acoes">
+            <button type="button" id="btn-copiar-email" class="btn-primary">Copiar e-mail</button>
+            <a class="btn-secondary" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Baixar Mídia Kit (PDF)</a>
+          </div>
+          <p class="contato-nota">Aberto a entregas-piloto e parcerias alinhadas à rotina real de corrida de rua.</p>
+        </div>
+
+        <div class="redes-bloco">
+          <p class="kicker">Acompanhe o dia a dia</p>
+          <ul class="redes">
+            <li>
+              <a href="https://instagram.com/eujoaomarcosbomfim" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                    <circle cx="12" cy="12" r="4.5" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                  Instagram
+                </span>
+                <span class="rede-handle">@eujoaomarcosbomfim</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtube.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 0 0 2.12-2.14C24 15.9 24 12 24 12s0-3.9-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/>
+                  </svg>
+                  YouTube
+                </span>
+                <span class="rede-handle">@eujoaomarcosbomfim</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://tiktok.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.3 0 .59.04.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1Z"/>
+                  </svg>
+                  TikTok
+                </span>
+                <span class="rede-handle">@eujoaomarcosbomfim</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://threads.com/@eujoaomarcosbomfim" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.85 13.85 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32l-1.757-1.18c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z"/>
+                  </svg>
+                  Threads
+                </span>
+                <span class="rede-handle">@eujoaomarcosbomfim</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://strava.app.link/VSFW2xmV58b" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M10.45 2 4.5 13.7h3.55l2.4-4.73 2.4 4.73h3.55L10.45 2Zm5.6 11.7-1.7 3.35-1.7-3.35H9.95L14.35 22l4.4-8.3h-2.7Z"/>
+                  </svg>
+                  Strava
+                </span>
+                <span class="rede-handle">Treinos e provas</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://connect.garmin.com/modern/profile/52dbbdd1-d24c-44d6-8e2c-c0df96ddc863" target="_blank" rel="noopener">
+                <span class="rede-nome">
+                  <svg class="rede-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 3.5 22 20.5H2L12 3.5Z"/>
+                  </svg>
+                  Garmin Connect
+                </span>
+                <span class="rede-handle">Dados oficiais</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">João Marcos · CORRIDA • DISCIPLINA • FÉ · Não é sobre chegar primeiro. É sobre continuar evoluindo.</div>
+  <div class="wrap">
+    <span>João Marcos · Corrida • Disciplina • Fé</span>
+    <span>Um dia de cada vez, no meu ritmo. Sem medo.</span>
+  </div>
 </footer>
+
+<!-- Input oculto para anexar prints reais do Insights em prévia local -->
+<input type="file" id="input-print" accept="image/*" hidden>
+
+<!-- Lightbox para visualizar print anexado em tela cheia -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização do print">
+  <div class="lightbox-inner">
+    <div class="lightbox-head">
+      <span id="lightbox-titulo" class="kicker" style="color:#E5E5E0">Print do Insights</span>
+      <button type="button" id="lightbox-fechar" class="lightbox-close" aria-label="Fechar visualização">✕</button>
+    </div>
+    <img id="lightbox-img" src="" alt="Print anexado do Insights">
+  </div>
+</div>
+
+<script>
+  // Copiar e-mail com feedback imediato
+  const btnCopiar = document.getElementById('btn-copiar-email');
+  if (btnCopiar) {
+    btnCopiar.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('joaomarcosbomfim@icloud.com');
+        btnCopiar.textContent = 'E-mail copiado';
+        setTimeout(() => { btnCopiar.textContent = 'Copiar e-mail'; }, 2200);
+      } catch {
+        window.location.href = 'mailto:joaomarcosbomfim@icloud.com';
+      }
+    });
+  }
+
+  // Prévia local de prints do Insights abaixo de cada case
+  const inputPrint = document.getElementById('input-print');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxTitulo = document.getElementById('lightbox-titulo');
+  const lightboxFechar = document.getElementById('lightbox-fechar');
+  let activePreviewId = null;
+
+  document.querySelectorAll('.btn-anexar').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activePreviewId = btn.getAttribute('data-target');
+      inputPrint.value = '';
+      inputPrint.click();
+    });
+  });
+
+  inputPrint.addEventListener('change', () => {
+    const file = inputPrint.files && inputPrint.files[0];
+    if (!file || !activePreviewId) return;
+    const container = document.getElementById(activePreviewId);
+    if (!container) return;
+
+    const url = URL.createObjectURL(file);
+    container.innerHTML = '';
+
+    const thumbBtn = document.createElement('button');
+    thumbBtn.type = 'button';
+    thumbBtn.className = 'print-thumb-btn';
+    thumbBtn.setAttribute('aria-label', 'Ampliar print anexado');
+
+    const img = document.createElement('img');
+    img.src = url;
+    img.alt = 'Print do Insights anexado para prévia';
+    thumbBtn.appendChild(img);
+
+    thumbBtn.addEventListener('click', () => {
+      lightboxImg.src = url;
+      lightboxTitulo.textContent = file.name;
+      lightbox.classList.add('aberto');
+      lightboxFechar.focus();
+    });
+
+    const caption = document.createElement('div');
+    caption.className = 'print-caption';
+    const nome = document.createElement('div');
+    nome.textContent = 'Print anexado (prévia local): ' + file.name + ' — clique na imagem para ampliar.';
+    const btnRemover = document.createElement('button');
+    btnRemover.type = 'button';
+    btnRemover.textContent = 'Remover print';
+    btnRemover.addEventListener('click', () => {
+      URL.revokeObjectURL(url);
+      container.innerHTML = '';
+      container.classList.remove('ativo');
+    });
+
+    caption.appendChild(nome);
+    caption.appendChild(btnRemover);
+    container.appendChild(thumbBtn);
+    container.appendChild(caption);
+    container.classList.add('ativo');
+  });
+
+  function fecharLightbox() {
+    lightbox.classList.remove('aberto');
+  }
+
+  lightboxFechar.addEventListener('click', fecharLightbox);
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) fecharLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('aberto')) {
+      fecharLightbox();
+    }
+  });
+</script>
 
 </body>
 </html>

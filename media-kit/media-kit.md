@@ -68,10 +68,12 @@ Formatos e valores sob consulta.
 ## 8. Contato
 - E-mail: joaomarcosbomfim@icloud.com
 - WhatsApp: está no kit original (não repetido aqui)
-- Instagram: @eujoaomarcosbomfim
+- Instagram / YouTube / TikTok / Threads: @eujoaomarcosbomfim
+- Strava: https://strava.app.link/VSFW2xmV58b
+- Garmin Connect: https://connect.garmin.com/modern/profile/52dbbdd1-d24c-44d6-8e2c-c0df96ddc863
 
 ## Pendências para o kit ficar pronto
-- [ ] Trocar os links `@bomfim1710` (Instagram, Threads, TikTok, Strava) pelos atuais
+- [x] Trocar todos os links antigos por `@eujoaomarcosbomfim` (Instagram, YouTube, TikTok, Threads)
 - [ ] Trocar o botão "Mídia Kit 2024" por 2026
 - [ ] Separar seguidores por rede e dizer o período do +5,3%
 - [ ] Tempo oficial da Meia do Rio
