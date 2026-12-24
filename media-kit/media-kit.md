@@ -29,16 +29,8 @@ Sem soma entre redes: parte das pessoas segue em mais de uma.
 | 06/12/2026 | Circuito CAIXA Rio | | Concluída |
 | 31/12/2026 | Corrida de Vera Cruz, Rio de Janeiro | 15 km | Inscrito |
 
-## 4. Para marcas: como trabalhar juntos
-**Para a minha audiência**
-- Piloto: 1 Reel + 3 stories com link ou cupom rastreável.
-- Review real: teste em km rodados com ficha fixa (conforto, durabilidade, custo-benefício), vídeo e carrossel.
-- Cobertura de prova: pré, dia e pós-prova. Testada em 2 Reels no Circuito CAIXA Rio, sem parceria.
-
-**Para os canais da marca**
-- UGC: vídeos de corredor amador real para a marca usar nos próprios canais. Direitos de uso, prazo e revisões definidos na proposta.
-
-Valores sob consulta. Nenhuma parceria ou permuta anterior. Todo conteúdo pago leva identificação de publicidade.
+## 4. Parcerias
+Quem quiser trabalhar comigo envia a proposta por e-mail. Eu avalio e respondo. Nenhuma parceria ou permuta anterior, aberto a entregas-piloto. Todo conteúdo pago leva identificação de publicidade.
 
 ## 5. Calendário de Corridas do RJ
 Projeto próprio em desenvolvimento: 589 provas mapeadas, edição de janeiro de 2027 em revisão. Ainda não publicado, sem dados de acesso.
