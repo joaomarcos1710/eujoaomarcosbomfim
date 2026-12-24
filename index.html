@@ -619,6 +619,179 @@
   }
   .rede-handle{font-size:13px;font-weight:400;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+  /* 05 · Prévias completas (PDF, Carrosséis e Documentos) */
+  .previas{
+    background:var(--papel);
+  }
+  .previas-tabs{
+    margin-top:32px;
+    display:inline-flex;
+    flex-wrap:wrap;
+    gap:4px;
+    padding:4px;
+    background:var(--offwhite);
+    border:1px solid var(--linha);
+  }
+  .previa-tab{
+    min-height:42px;
+    padding:8px 18px;
+    font-size:14px;
+    font-weight:600;
+    color:var(--cinza);
+    white-space:nowrap;
+    transition:background-color 160ms var(--ease),color 160ms var(--ease);
+  }
+  .previa-tab:hover{color:var(--preto)}
+  .previa-tab[aria-selected="true"]{
+    background:var(--preto);
+    color:var(--offwhite);
+  }
+  .previa-painel{
+    display:none;
+    margin-top:28px;
+  }
+  .previa-painel.ativo{display:block}
+  .previa-barra{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px 24px;
+    padding:14px 18px;
+    background:var(--offwhite);
+    border:1px solid var(--linha);
+    border-bottom:0;
+    font-size:14px;
+    color:var(--cinza);
+  }
+  .previa-barra strong{color:var(--preto)}
+  .previa-barra-acoes{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:16px;
+  }
+  .pdf-viewer{
+    border:1px solid var(--linha);
+    background:#E9E8E5;
+  }
+  .pdf-viewer iframe{
+    display:block;
+    width:100%;
+    height:760px;
+    border:0;
+  }
+  .carrosseis-lista{
+    display:flex;
+    flex-direction:column;
+    gap:32px;
+  }
+  .carrossel-card{
+    border:1px solid var(--linha);
+    background:#E9E8E5;
+  }
+  .carrossel-frame{
+    display:block;
+    width:100%;
+    height:492px;
+    border:0;
+    background:#E9E8E5;
+  }
+  .docs-layout{
+    display:grid;
+    grid-template-columns:280px minmax(0,1fr);
+    border:1px solid var(--linha);
+    background:var(--papel);
+  }
+  .docs-lista{
+    list-style:none;
+    border-right:1px solid var(--linha);
+    background:var(--offwhite);
+    max-height:620px;
+    overflow-y:auto;
+  }
+  .docs-grupo{
+    padding:14px 16px 6px;
+    font-size:12px;
+    font-weight:700;
+    color:var(--cinza);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  .doc-btn{
+    width:100%;
+    text-align:left;
+    padding:10px 16px;
+    font-size:14px;
+    font-weight:600;
+    color:var(--preto);
+    border-top:1px solid rgba(0,0,0,.04);
+    transition:background-color 140ms var(--ease),color 140ms var(--ease);
+  }
+  .doc-btn:hover{background:#EAEAE4}
+  .doc-btn[aria-current="true"]{
+    background:var(--preto);
+    color:var(--offwhite);
+  }
+  .doc-btn small{
+    display:block;
+    font-size:12px;
+    font-weight:400;
+    opacity:.72;
+    margin-top:2px;
+  }
+  .docs-leitor{
+    display:flex;
+    flex-direction:column;
+    min-width:0;
+  }
+  .docs-leitor-head{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:14px 20px;
+    border-bottom:1px solid var(--linha);
+    background:var(--papel);
+  }
+  .docs-leitor-acoes{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .btn-compact{
+    min-height:38px;
+    padding:6px 14px;
+    border:1px solid var(--preto);
+    font-size:13px;
+    font-weight:600;
+    color:var(--preto);
+    background:var(--papel);
+    white-space:nowrap;
+    transition:background-color 160ms var(--ease),color 160ms var(--ease);
+  }
+  .btn-compact:hover{background:var(--preto);color:var(--offwhite)}
+  .btn-compact.primario{
+    background:var(--preto);
+    color:var(--offwhite);
+  }
+  .btn-compact.primario:hover{
+    background:var(--vermelho);
+    border-color:var(--vermelho);
+  }
+  .docs-conteudo{
+    padding:24px;
+    max-height:550px;
+    overflow-y:auto;
+    font-size:14px;
+    line-height:1.65;
+    color:#262628;
+    white-space:pre-wrap;
+    word-break:break-word;
+    font-family:"Hanken Grotesk",system-ui,sans-serif;
+  }
+
   footer{
     padding:36px 0;
     font-size:14px;
@@ -682,7 +855,9 @@
     .case-etapas{grid-template-columns:1fr;gap:18px}
     .garmin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .fases{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .duas-colunas,.contato-grid{grid-template-columns:1fr;gap:40px}
+    .duas-colunas,.contato-grid,.docs-layout{grid-template-columns:1fr;gap:40px}
+    .docs-lista{border-right:0;border-bottom:1px solid var(--linha);max-height:260px}
+    .pdf-viewer iframe{height:520px}
   }
   @media (max-width:640px){
     .wrap{padding:0 20px}
@@ -710,6 +885,7 @@
       <a href="#numeros">Números</a>
       <a href="#cases">Cases</a>
       <a href="#temporada">Prova real</a>
+      <a href="#previas">Prévias</a>
       <a href="#contato">Contato</a>
     </nav>
     <a class="nav-cta" href="#contato">Falar comigo</a>
@@ -725,7 +901,7 @@
       <p class="hero-lead">Mostro como um corredor amador decide qual tênis comprar, o que levar na prova e em qual corrida se inscrever. Documento a jornada com números reais — um dia de cada vez, no meu ritmo. Sem medo.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="#cases">Ver cases e provas</a>
-        <a class="btn-secondary" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Abrir Mídia Kit (PDF)</a>
+        <a class="btn-secondary" href="#previas">Ver prévia de tudo</a>
       </div>
     </div>
   </div>
@@ -1103,11 +1279,112 @@
     </div>
   </section>
 
-  <!-- 05 · Contato fácil de achar -->
+  <!-- 05 · Prévias completas: PDF, Carrosséis e Documentos da Marca -->
+  <section id="previas" class="previas">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">05 · Acervo completo<span class="sep">·</span>Visualização direta no site</p>
+        <h2 class="display">Prévias de <span class="vermelho">tudo</span></h2>
+        <p class="intro">Veja aqui o Mídia Kit em PDF, os 3 modelos de carrossel do Instagram e todos os arquivos de marca e conteúdo, prontos para revisar ou copiar para outras IAs.</p>
+      </div>
+
+      <div class="previas-tabs" role="tablist" aria-label="Categorias de prévia">
+        <button type="button" class="previa-tab" role="tab" aria-selected="true" aria-controls="painel-carrosseis" id="tab-carrosseis">Carrosséis (3 modelos)</button>
+        <button type="button" class="previa-tab" role="tab" aria-selected="false" aria-controls="painel-pdf" id="tab-pdf">Mídia Kit (PDF)</button>
+        <button type="button" class="previa-tab" role="tab" aria-selected="false" aria-controls="painel-docs" id="tab-docs">Documentos &amp; Pautas (13)</button>
+      </div>
+
+      <!-- Painel 1: Carrosséis -->
+      <div id="painel-carrosseis" class="previa-painel ativo" role="tabpanel" aria-labelledby="tab-carrosseis">
+        <div class="carrosseis-lista">
+          <div class="carrossel-card">
+            <div class="previa-barra">
+              <div><strong>Modelo 1 · Texto</strong> — capa, conteúdo com caixa de seleção e fechamento</div>
+              <div class="previa-barra-acoes">
+                <a class="link-discreto" href="/marca/carrossel/texto.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+              </div>
+            </div>
+            <iframe class="carrossel-frame" src="/marca/carrossel/texto.html" title="Prévia do carrossel modelo Texto" loading="lazy"></iframe>
+          </div>
+
+          <div class="carrossel-card">
+            <div class="previa-barra">
+              <div><strong>Modelo 2 · Editorial</strong> — capa P&amp;B e passo numerado</div>
+              <div class="previa-barra-acoes">
+                <a class="link-discreto" href="/marca/carrossel/editorial.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+              </div>
+            </div>
+            <iframe class="carrossel-frame" src="/marca/carrossel/editorial.html" title="Prévia do carrossel modelo Editorial" loading="lazy"></iframe>
+          </div>
+
+          <div class="carrossel-card">
+            <div class="previa-barra">
+              <div><strong>Modelo 3 · Apresentação</strong> — Quem é João Marcos (com anotações)</div>
+              <div class="previa-barra-acoes">
+                <a class="link-discreto" href="/marca/carrossel/apresentacao.html" target="_blank" rel="noopener">Abrir em tela cheia</a>
+              </div>
+            </div>
+            <iframe class="carrossel-frame" src="/marca/carrossel/apresentacao.html" title="Prévia do carrossel modelo Apresentação" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Painel 2: PDF embutido -->
+      <div id="painel-pdf" class="previa-painel" role="tabpanel" aria-labelledby="tab-pdf">
+        <div class="pdf-viewer">
+          <div class="previa-barra">
+            <div><strong>Mídia Kit Corrida (PDF)</strong> — visualização embutida</div>
+            <div class="previa-barra-acoes">
+              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" target="_blank" rel="noopener">Abrir PDF em nova aba</a>
+              <a class="link-discreto" href="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf" download="midia-kit-joao-marcos.pdf">Baixar PDF</a>
+            </div>
+          </div>
+          <iframe src="/public/assets/aistudio/midia-kit-corrida_1fd6b4bb.pdf#view=FitH" title="Prévia do Mídia Kit em PDF"></iframe>
+        </div>
+      </div>
+
+      <!-- Painel 3: Documentos & Pautas -->
+      <div id="painel-docs" class="previa-painel" role="tabpanel" aria-labelledby="tab-docs">
+        <div class="docs-layout">
+          <ul class="docs-lista" aria-label="Lista de documentos do projeto">
+            <li class="docs-grupo">Marca &amp; Estratégia</li>
+            <li><button type="button" class="doc-btn" data-doc="marca/identidade-visual.md" aria-current="true">Identidade visual<small>marca/identidade-visual.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="marca/posicionamento.md">Posicionamento<small>marca/posicionamento.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="marca/briefing.md">Briefing completo<small>marca/briefing.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="marca/carrossel/README.md">Regras dos carrosséis<small>marca/carrossel/README.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="media-kit/media-kit.md">Mídia kit (rascunho md)<small>media-kit/media-kit.md</small></button></li>
+
+            <li class="docs-grupo">Conteúdo &amp; Roteiros</li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/lancamento.md">Lançamento do perfil<small>conteudo/lancamento.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/temporada-1-recomeco.md">Temporada 1: O Recomeço<small>conteudo/temporada-1-recomeco.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/banco-de-ideias.md">Banco de ideias (50)<small>conteudo/banco-de-ideias.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/ganchos.md">Ganchos para Reels<small>conteudo/ganchos.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/guia-de-aprendizados.md">Guia de aprendizados<small>conteudo/guia-de-aprendizados.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/fe/README.md">Pilar de fé<small>conteudo/fe/README.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="conteudo/fe/ideias-bom-dia-amigo.md">Ideias Bom Dia Amigo<small>conteudo/fe/ideias-bom-dia-amigo.md</small></button></li>
+            <li><button type="button" class="doc-btn" data-doc="README.md">Índice do projeto<small>README.md</small></button></li>
+          </ul>
+
+          <div class="docs-leitor">
+            <div class="docs-leitor-head">
+              <span id="doc-caminho" class="kicker">marca/identidade-visual.md</span>
+              <div class="docs-leitor-acoes">
+                <button type="button" id="btn-copiar-doc" class="btn-compact">Copiar este arquivo</button>
+                <button type="button" id="btn-copiar-pacote-ia" class="btn-compact primario">Copiar pacote completo para IA</button>
+              </div>
+            </div>
+            <pre id="doc-conteudo" class="docs-conteudo">Carregando documento...</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 · Contato fácil de achar -->
   <section id="contato">
     <div class="wrap">
       <div class="sec-head">
-        <p class="kicker">05 · Contato e redes</p>
+        <p class="kicker">06 · Contato e redes</p>
         <h2 class="display">Vem <span class="vermelho">junto</span></h2>
       </div>
 
@@ -1313,6 +1590,95 @@
       fecharLightbox();
     }
   });
+
+  // Abas de prévias completas (Carrosséis, PDF e Documentos)
+  const previaTabs = document.querySelectorAll('.previa-tab');
+  const previaPaineis = document.querySelectorAll('.previa-painel');
+
+  previaTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const targetId = tab.getAttribute('aria-controls');
+      previaTabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+      previaPaineis.forEach((p) => p.classList.toggle('ativo', p.id === targetId));
+    });
+  });
+
+  // Leitor de documentos markdown e cópia rápida para outras IAs
+  const docBtns = document.querySelectorAll('.doc-btn');
+  const docCaminhoEl = document.getElementById('doc-caminho');
+  const docConteudoEl = document.getElementById('doc-conteudo');
+  const btnCopiarDoc = document.getElementById('btn-copiar-doc');
+  const btnCopiarPacote = document.getElementById('btn-copiar-pacote-ia');
+  let docAtualTexto = '';
+
+  async function carregarDocumento(caminho) {
+    if (!docConteudoEl || !docCaminhoEl) return;
+    docCaminhoEl.textContent = caminho;
+    docConteudoEl.textContent = 'Carregando ' + caminho + '...';
+    try {
+      const res = await fetch('/' + caminho);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      docAtualTexto = await res.text();
+      docConteudoEl.textContent = docAtualTexto;
+    } catch {
+      docAtualTexto = '';
+      docConteudoEl.textContent = 'Não foi possível carregar o arquivo ' + caminho + '.';
+    }
+  }
+
+  docBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      docBtns.forEach((b) => b.removeAttribute('aria-current'));
+      btn.setAttribute('aria-current', 'true');
+      carregarDocumento(btn.getAttribute('data-doc'));
+    });
+  });
+
+  if (btnCopiarDoc) {
+    btnCopiarDoc.addEventListener('click', async () => {
+      if (!docAtualTexto) return;
+      try {
+        await navigator.clipboard.writeText(docAtualTexto);
+        btnCopiarDoc.textContent = 'Copiado!';
+        setTimeout(() => { btnCopiarDoc.textContent = 'Copiar este arquivo'; }, 2000);
+      } catch {
+        btnCopiarDoc.textContent = 'Erro ao copiar';
+      }
+    });
+  }
+
+  if (btnCopiarPacote) {
+    btnCopiarPacote.addEventListener('click', async () => {
+      btnCopiarPacote.textContent = 'Preparando pacote...';
+      try {
+        const arquivos = [
+          'marca/identidade-visual.md',
+          'marca/posicionamento.md',
+          'media-kit/media-kit.md',
+          'index.html'
+        ];
+        const partes = await Promise.all(
+          arquivos.map(async (arq) => {
+            const r = await fetch('/' + arq);
+            const txt = r.ok ? await r.text() : '';
+            return '=== ' + arq + ' ===\n' + txt;
+          })
+        );
+        const prompt =
+          'Avalie o projeto João Marcos (@eujoaomarcosbomfim) — site, mídia kit e identidade visual em anexo.\n' +
+          'Critique com foco em clareza para marcas patrocinadoras, hierarquia visual dos números e coerência com o manual da marca.\n\n' +
+          partes.join('\n\n');
+        await navigator.clipboard.writeText(prompt);
+        btnCopiarPacote.textContent = 'Pacote copiado!';
+        setTimeout(() => { btnCopiarPacote.textContent = 'Copiar pacote completo para IA'; }, 2600);
+      } catch {
+        btnCopiarPacote.textContent = 'Erro ao copiar';
+        setTimeout(() => { btnCopiarPacote.textContent = 'Copiar pacote completo para IA'; }, 2200);
+      }
+    });
+  }
+
+  carregarDocumento('marca/identidade-visual.md');
 </script>
 
 </body>
